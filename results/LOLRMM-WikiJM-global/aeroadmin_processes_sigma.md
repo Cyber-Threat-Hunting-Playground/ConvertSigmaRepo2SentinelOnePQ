@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 06:35:14):
+// Translated content (automatically translated on 29-11-2026 05:55:51):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "aeroadmin.exe" or src.process.image.path contains "AeroAdmin.exe"))
 ```
 

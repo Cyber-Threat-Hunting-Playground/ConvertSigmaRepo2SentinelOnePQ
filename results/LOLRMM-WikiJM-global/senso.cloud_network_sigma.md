@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 06:35:14):
+// Translated content (automatically translated on 29-11-2026 05:55:51):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".senso.cloud" or url.address contains "senso.cloud") or (event.dns.request contains ".senso.cloud" or event.dns.request contains "senso.cloud")))
 ```
 
