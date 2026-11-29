@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 06:49:41):
+// Translated content (automatically translated on 29-11-2026 06:11:39):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\pnrpnsp.dll" and (not (module.path contains "c:\\windows\\system32\\" or module.path contains "c:\\windows\\syswow64\\"))))
 ```
 
