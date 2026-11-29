@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 07:26:13):
+// Translated content (automatically translated on 29-11-2026 06:58:05):
 event.type="Process Creation" and (endpoint.os="windows" and tgt.process.image.path contains "\\HOSTNAME.EXE")
 ```
 
