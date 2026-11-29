@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 07:23:48):
+// Translated content (automatically translated on 29-11-2026 06:56:03):
 event.category="dns" and (endpoint.os="windows" and (event.dns.request contains ".1u.ms" or event.dns.request contains ".backname.io" or event.dns.request contains ".nip.io" or event.dns.request contains ".sslip.io" or event.dns.request contains ".traefik.me" or event.dns.request contains ".xip.io"))
 ```
 

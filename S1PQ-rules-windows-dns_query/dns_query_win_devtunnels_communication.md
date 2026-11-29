@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 07:23:48):
+// Translated content (automatically translated on 29-11-2026 06:56:03):
 event.category="dns" and (endpoint.os="windows" and event.dns.request contains ".devtunnels.ms")
 ```
 
