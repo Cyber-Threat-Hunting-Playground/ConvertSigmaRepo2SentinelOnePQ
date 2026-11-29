@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 05:25:37):
+// Translated content (automatically translated on 29-11-2026 04:28:54):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Cloudflared" or registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\EventLog\\Application\\Cloudflared"))
 ```
 

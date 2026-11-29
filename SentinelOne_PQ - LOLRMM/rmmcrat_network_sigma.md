@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-11-2026 05:25:37):
+// Translated content (automatically translated on 29-11-2026 04:28:54):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".softbymade.top" or url.address contains ".softbymade.top." or url.address="softbymade.top" or url.address="softbymade.top.") or (event.dns.request contains ".softbymade.top" or event.dns.request contains ".softbymade.top." or event.dns.request="softbymade.top" or event.dns.request="softbymade.top.")))
 ```
 
