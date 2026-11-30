@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 05:55:51):
+// Translated content (automatically translated on 30-11-2026 06:34:55):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "mikogo.exe" or src.process.image.path contains "mikogo-starter.exe" or src.process.image.path contains "mikogo-service.exe" or src.process.image.path contains "mikogolauncher.exe" or src.process.image.path contains "\\Mikogo-Service.exe" or src.process.image.path contains "\\Mikogo-Screen-Service.exe"))
 ```
 

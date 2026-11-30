@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 05:55:51):
+// Translated content (automatically translated on 30-11-2026 06:34:55):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path="*C:\\Program Files*\\ScreenConnect\\App_Data\\Session.db" or tgt.file.path="*C:\\Program Files*\\ScreenConnect\\App_Data\\User.xml" or tgt.file.path="*C:\\ProgramData\\ScreenConnect Client*\\user.config"))
 ```
 

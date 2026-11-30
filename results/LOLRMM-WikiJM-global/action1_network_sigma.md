@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 05:55:51):
+// Translated content (automatically translated on 30-11-2026 06:34:55):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".action1.com" or url.address contains "a1-backend-packages.s3.amazonaws.com") or (event.dns.request contains ".action1.com" or event.dns.request contains "a1-backend-packages.s3.amazonaws.com")))
 ```
 
