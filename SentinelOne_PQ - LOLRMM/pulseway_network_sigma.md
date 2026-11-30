@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 04:28:54):
+// Translated content (automatically translated on 30-11-2026 04:58:49):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".pulseway.com" or url.address contains ".pulseway.com." or url.address="pulseway.com" or url.address="pulseway.com.") or (event.dns.request contains ".pulseway.com" or event.dns.request contains ".pulseway.com." or event.dns.request="pulseway.com" or event.dns.request="pulseway.com.")))
 ```
 

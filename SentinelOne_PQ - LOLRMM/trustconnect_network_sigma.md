@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 04:28:54):
+// Translated content (automatically translated on 30-11-2026 04:58:49):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".trustconnectsoftware.com" or url.address contains ".trustconnectsoftware.com." or url.address="trustconnectsoftware.com" or url.address="trustconnectsoftware.com." or url.address contains ".networkservice.cyou" or url.address contains ".networkservice.cyou." or url.address="networkservice.cyou" or url.address="networkservice.cyou.") or (event.dns.request contains ".trustconnectsoftware.com" or event.dns.request contains ".trustconnectsoftware.com." or event.dns.request="trustconnectsoftware.com" or event.dns.request="trustconnectsoftware.com." or event.dns.request contains ".networkservice.cyou" or event.dns.request contains ".networkservice.cyou." or event.dns.request="networkservice.cyou" or event.dns.request="networkservice.cyou.")))
 ```
 

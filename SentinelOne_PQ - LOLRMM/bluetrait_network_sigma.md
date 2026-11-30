@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 04:28:54):
+// Translated content (automatically translated on 30-11-2026 04:58:49):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".bluetrait.io" or url.address contains ".bluetrait.io." or url.address="bluetrait.io" or url.address="bluetrait.io.") or (event.dns.request contains ".bluetrait.io" or event.dns.request contains ".bluetrait.io." or event.dns.request="bluetrait.io" or event.dns.request="bluetrait.io.")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 04:28:54):
+// Translated content (automatically translated on 30-11-2026 04:58:49):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\zerotier*.exe" or src.process.image.path contains "\\zero-powershell.exe") or (tgt.process.image.path="*\\zerotier*.exe" or tgt.process.image.path contains "\\zero-powershell.exe")))
 ```
 
