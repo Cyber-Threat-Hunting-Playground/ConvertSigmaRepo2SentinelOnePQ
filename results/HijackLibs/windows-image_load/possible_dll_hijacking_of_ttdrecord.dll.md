@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 06:11:39):
+// Translated content (automatically translated on 30-11-2026 06:52:44):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\ttdrecord.dll" and (not (module.path contains "c:\\windows\\system32\\" or module.path contains "c:\\windows\\syswow64\\"))))
 ```
 
