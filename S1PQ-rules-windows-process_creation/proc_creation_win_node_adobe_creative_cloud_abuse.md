@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 06:58:05):
+// Translated content (automatically translated on 30-11-2026 07:45:40):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\Adobe Creative Cloud Experience\\libs\\node.exe" and (not tgt.process.cmdline contains "Adobe Creative Cloud Experience\\js")))
 ```
 
