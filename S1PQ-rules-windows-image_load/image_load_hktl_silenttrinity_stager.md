@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 05:28:23):
+// Translated content (automatically translated on 30-11-2026 05:59:19):
 event.type="Module Load" and (endpoint.os="windows" and Description contains "st2stager")
 ```
 

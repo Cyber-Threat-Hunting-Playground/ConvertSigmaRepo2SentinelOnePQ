@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-11-2026 05:28:23):
+// Translated content (automatically translated on 30-11-2026 05:59:19):
 event.type="Module Load" and (endpoint.os="windows" and (Description="Python Core" and (not (src.process.image.path contains "Python" or (src.process.image.path contains "C:\\Program Files\\" or src.process.image.path contains "C:\\Program Files (x86)\\" or src.process.image.path contains "C:\\ProgramData\\Anaconda3\\"))) and (not not (src.process.image.path matches "\.*"))))
 ```
 
