@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 05:59:19):
+// Translated content (automatically translated on 01-12-2026 14:05:38):
 event.type="Module Load" and (endpoint.os="windows" and ((module.path contains "\\RjvPlatform.dll" and src.process.image.path contains "\\SystemResetPlatform.exe") and (not src.process.image.path contains "C:\\Windows\\System32\\SystemResetPlatform\\")))
 ```
 

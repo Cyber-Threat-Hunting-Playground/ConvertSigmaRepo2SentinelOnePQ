@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 05:59:19):
+// Translated content (automatically translated on 01-12-2026 14:05:38):
 event.type="Module Load" and (endpoint.os="windows" and module.path contains "\\AppData\\Local\\Temp\\ba9ea7344a4a5f591d6e5dc32a13494b\\")
 ```
 
