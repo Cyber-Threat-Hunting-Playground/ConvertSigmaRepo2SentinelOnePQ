@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 06:52:44):
+// Translated content (automatically translated on 01-12-2026 14:54:36):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\archive.dll" and (not (module.path contains "c:\\program files\\Siemens\\SoftwareCenter\\" or module.path contains "c:\\program files (x86)\\Siemens\\SoftwareCenter\\" or module.path="c:\\users\\*\\appdata\\local\\Programs\\Siemens\\SoftwareCenter\\*"))))
 ```
 

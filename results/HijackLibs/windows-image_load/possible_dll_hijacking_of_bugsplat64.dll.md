@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 06:52:44):
+// Translated content (automatically translated on 01-12-2026 14:54:36):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\bugsplat64.dll" and (not (module.path contains "c:\\program files\\Nitro\\PDF Pro\\" or module.path contains "c:\\program files (x86)\\Nitro\\PDF Pro\\" or module.path contains "c:\\program files\\Nitro\\Pro\\" or module.path contains "c:\\program files (x86)\\Nitro\\Pro\\"))))
 ```
 
