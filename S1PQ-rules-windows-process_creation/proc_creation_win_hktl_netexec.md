@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 07:45:40):
+// Translated content (automatically translated on 01-12-2026 15:38:54):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\nxc.exe" and (tgt.process.cmdline contains " ftp " or tgt.process.cmdline contains " ldap " or tgt.process.cmdline contains " mssql " or tgt.process.cmdline contains " nfs " or tgt.process.cmdline contains " rdp " or tgt.process.cmdline contains " smb " or tgt.process.cmdline contains " ssh " or tgt.process.cmdline contains " vnc " or tgt.process.cmdline contains " winrm " or tgt.process.cmdline contains " wmi ")))
 ```
 

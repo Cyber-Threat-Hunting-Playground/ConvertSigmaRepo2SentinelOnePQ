@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 07:45:40):
+// Translated content (automatically translated on 01-12-2026 15:38:54):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains " -name IEHarden " and tgt.process.cmdline contains " -value 0 ") or (tgt.process.cmdline contains " -name DEPOff " and tgt.process.cmdline contains " -value 1 ") or (tgt.process.cmdline contains " -name DisableFirstRunCustomize " and tgt.process.cmdline contains " -value 2 ")))
 ```
 

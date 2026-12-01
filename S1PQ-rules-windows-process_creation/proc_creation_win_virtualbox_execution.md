@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 07:45:40):
+// Translated content (automatically translated on 01-12-2026 15:38:54):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains "VBoxRT.dll,RTR3Init" or tgt.process.cmdline contains "VBoxC.dll" or tgt.process.cmdline contains "VBoxDrv.sys") or (tgt.process.cmdline contains "startvm" or tgt.process.cmdline contains "controlvm")))
 ```
 
