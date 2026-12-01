@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 07:42:37):
+// Translated content (automatically translated on 01-12-2026 15:35:59):
 event.category="dns" and (endpoint.os="windows" and ((event.dns.request in ("taf.teamviewer.com","udp.ping.teamviewer.com")) and (not src.process.image.path contains "TeamViewer")))
 ```
 
