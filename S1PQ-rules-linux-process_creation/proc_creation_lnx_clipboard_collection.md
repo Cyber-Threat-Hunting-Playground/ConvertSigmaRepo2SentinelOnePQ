@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 05:09:00):
+// Translated content (automatically translated on 01-12-2026 13:03:32):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "xclip" and (tgt.process.cmdline contains "-sel" and tgt.process.cmdline contains "clip" and tgt.process.cmdline contains "-o")))
 ```
 
