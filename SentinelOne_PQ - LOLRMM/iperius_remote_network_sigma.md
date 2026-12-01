@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 04:58:49):
+// Translated content (automatically translated on 01-12-2026 12:53:15):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".iperius-rs.com" or url.address contains ".iperius-rs.com." or url.address contains ".iperius.com" or url.address contains ".iperius.com." or url.address contains ".iperiusremote.com" or url.address contains ".iperiusremote.com." or url.address="iperiusremote.com" or url.address="iperiusremote.com.") or (event.dns.request contains ".iperius-rs.com" or event.dns.request contains ".iperius-rs.com." or event.dns.request contains ".iperius.com" or event.dns.request contains ".iperius.com." or event.dns.request contains ".iperiusremote.com" or event.dns.request contains ".iperiusremote.com." or event.dns.request="iperiusremote.com" or event.dns.request="iperiusremote.com.")))
 ```
 

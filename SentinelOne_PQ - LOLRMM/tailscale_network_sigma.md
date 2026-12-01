@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-11-2026 04:58:49):
+// Translated content (automatically translated on 01-12-2026 12:53:15):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".tailscale.com" or url.address contains ".tailscale.com." or url.address contains ".tailscale.io" or url.address contains ".tailscale.io." or url.address="tailscale.com" or url.address="tailscale.com.") or (event.dns.request contains ".tailscale.com" or event.dns.request contains ".tailscale.com." or event.dns.request contains ".tailscale.io" or event.dns.request contains ".tailscale.io." or event.dns.request="tailscale.com" or event.dns.request="tailscale.com.")))
 ```
 
