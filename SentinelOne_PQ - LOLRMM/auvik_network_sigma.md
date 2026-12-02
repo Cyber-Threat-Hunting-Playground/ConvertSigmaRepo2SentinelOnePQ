@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 12:53:15):
+// Translated content (automatically translated on 02-12-2026 19:01:40):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".auvik.com" or url.address contains ".auvik.com." or url.address contains ".my.auvik.com" or url.address contains ".my.auvik.com." or url.address="auvik.com" or url.address="auvik.com.") or (event.dns.request contains ".auvik.com" or event.dns.request contains ".auvik.com." or event.dns.request contains ".my.auvik.com" or event.dns.request contains ".my.auvik.com." or event.dns.request="auvik.com" or event.dns.request="auvik.com.")))
 ```
 

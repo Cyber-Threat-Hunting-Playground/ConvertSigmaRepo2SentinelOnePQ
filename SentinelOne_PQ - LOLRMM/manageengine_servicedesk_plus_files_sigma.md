@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 12:53:15):
+// Translated content (automatically translated on 02-12-2026 19:01:40):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Program Files\\ManageEngine\\ServiceDesk\*" or tgt.file.path="*C:\\Users\*\\AppData\\Local\\Temp\\{*}\\ManageEngine_ServiceDesk_Plus.exe"))
 ```
 

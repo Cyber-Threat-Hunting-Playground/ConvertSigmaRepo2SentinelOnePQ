@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 12:53:15):
+// Translated content (automatically translated on 02-12-2026 19:01:40):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Borealis\\Agent.exe" or tgt.file.path contains "C:\\Borealis\\agent.json" or tgt.file.path contains "C:\\Borealis\\Logs\\Agent\\agent.log"))
 ```
 

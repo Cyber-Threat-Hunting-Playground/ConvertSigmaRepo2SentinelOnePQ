@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 12:53:15):
+// Translated content (automatically translated on 02-12-2026 19:01:40):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".fastviewer.com" or url.address contains ".fastviewer.com." or url.address="fastviewer.com" or url.address="fastviewer.com.") or (event.dns.request contains ".fastviewer.com" or event.dns.request contains ".fastviewer.com." or event.dns.request="fastviewer.com" or event.dns.request="fastviewer.com.")))
 ```
 

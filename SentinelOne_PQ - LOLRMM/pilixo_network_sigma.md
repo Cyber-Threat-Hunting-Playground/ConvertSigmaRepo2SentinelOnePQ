@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 12:53:15):
+// Translated content (automatically translated on 02-12-2026 19:01:40):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".download.pilixo.com" or url.address contains ".download.pilixo.com." or url.address contains ".pilixo.com" or url.address contains ".pilixo.com." or url.address="download.pilixo.com" or url.address="download.pilixo.com." or url.address="pilixo.com" or url.address="pilixo.com.") or (event.dns.request contains ".download.pilixo.com" or event.dns.request contains ".download.pilixo.com." or event.dns.request contains ".pilixo.com" or event.dns.request contains ".pilixo.com." or event.dns.request="download.pilixo.com" or event.dns.request="download.pilixo.com." or event.dns.request="pilixo.com" or event.dns.request="pilixo.com.")))
 ```
 

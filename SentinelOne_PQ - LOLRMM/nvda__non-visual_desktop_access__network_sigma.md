@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 12:53:15):
+// Translated content (automatically translated on 02-12-2026 19:01:40):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".nvaccess.org" or url.address contains ".nvaccess.org." or url.address="nvaccess.org" or url.address="nvaccess.org.") or (event.dns.request contains ".nvaccess.org" or event.dns.request contains ".nvaccess.org." or event.dns.request="nvaccess.org" or event.dns.request="nvaccess.org.")))
 ```
 

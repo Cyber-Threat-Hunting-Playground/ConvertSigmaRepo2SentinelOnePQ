@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 12:53:15):
+// Translated content (automatically translated on 02-12-2026 19:01:40):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\ltsvc.exe" or src.process.image.path contains "\\ltsvcmon.exe" or src.process.image.path contains "\\lttray.exe") or (tgt.process.image.path contains "\\ltsvc.exe" or tgt.process.image.path contains "\\ltsvcmon.exe" or tgt.process.image.path contains "\\lttray.exe")))
 ```
 
