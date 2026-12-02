@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 14:54:36):
+// Translated content (automatically translated on 02-12-2026 20:37:50):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\datastate.dll" and (not module.path contains "C:\\Program Files (x86)\\IObit\\AdvancedSystemCare\\")))
 ```
 
