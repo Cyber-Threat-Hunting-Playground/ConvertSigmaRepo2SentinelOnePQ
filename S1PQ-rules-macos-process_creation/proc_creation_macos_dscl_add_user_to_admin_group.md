@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 14:07:00):
+// Translated content (automatically translated on 02-12-2026 19:57:51):
 event.type="Process Creation" and (endpoint.os="osx" and (tgt.process.image.path contains "/dscl" and (tgt.process.cmdline contains " -append " and tgt.process.cmdline contains " /Groups/admin " and tgt.process.cmdline contains " GroupMembership ")))
 ```
 

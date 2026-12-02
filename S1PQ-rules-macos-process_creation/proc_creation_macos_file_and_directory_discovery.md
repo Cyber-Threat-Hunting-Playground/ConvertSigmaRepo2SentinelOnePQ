@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 14:07:00):
-event.type="Process Creation" and (endpoint.os="osx" and ((tgt.process.image.path="/usr/bin/file" and tgt.process.cmdline matches "(.){200,}") or (tgt.process.image.path="/bin/ls" and tgt.process.cmdline contains "-R") or tgt.process.image.path="/usr/bin/find" or tgt.process.image.path="/usr/bin/mdfind" or tgt.process.image.path="/tree"))
+// Translated content (automatically translated on 02-12-2026 19:57:51):
+event.type="Process Creation" and (endpoint.os="osx" and ((tgt.process.image.path="/usr/bin/file" and tgt.process.cmdline matches "(.){200,}") or (tgt.process.image.path="/bin/ls" and tgt.process.cmdline contains "-R") or tgt.process.image.path="/usr/bin/find" or tgt.process.image.path="/usr/bin/mdfind" or tgt.process.image.path contains "/tree"))
 ```
 
 
@@ -14,7 +14,7 @@ references:
     - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1083/T1083.md
 author: Daniil Yugoslavskiy, oscd.community
 date: 2020-10-19
-modified: 2022-11-25
+modified: 2026-12-01
 tags:
     - attack.discovery
     - attack.t1083
@@ -32,8 +32,8 @@ detection:
         Image: '/usr/bin/find'
     select_mdfind_execution:
         Image: '/usr/bin/mdfind'
-    select_tree_execution|endswith:
-        Image: '/tree'
+    select_tree_execution:
+        Image|endswith: '/tree'
     condition: 1 of select*
 falsepositives:
     - Legitimate activities
