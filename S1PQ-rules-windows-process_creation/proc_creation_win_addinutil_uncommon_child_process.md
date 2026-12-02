@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 15:38:54):
+// Translated content (automatically translated on 02-12-2026 21:13:40):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\addinutil.exe" and (not (tgt.process.image.path contains ":\\Windows\\System32\\conhost.exe" or tgt.process.image.path contains ":\\Windows\\System32\\werfault.exe" or tgt.process.image.path contains ":\\Windows\\SysWOW64\\werfault.exe"))))
 ```
 

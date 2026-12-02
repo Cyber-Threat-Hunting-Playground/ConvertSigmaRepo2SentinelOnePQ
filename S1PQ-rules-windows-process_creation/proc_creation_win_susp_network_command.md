@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-12-2026 15:38:54):
+// Translated content (automatically translated on 02-12-2026 21:13:40):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline matches "ipconfig\\s+/all" or tgt.process.cmdline matches "netsh\\s+interface show interface" or tgt.process.cmdline matches "arp\\s+-a" or tgt.process.cmdline matches "nbtstat\\s+-n" or tgt.process.cmdline matches "net\\s+config" or tgt.process.cmdline matches "route\\s+print"))
 ```
 
@@ -14,7 +14,7 @@ references:
     - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1016/T1016.md#atomic-test-1---system-network-configuration-discovery-on-windows
 author: frack113, Christopher Peacock '@securepeacock', SCYTHE '@scythe_io'
 date: 2021-12-07
-modified: 2025-10-19
+modified: 2026-12-01
 tags:
     - attack.discovery
     - attack.t1016
@@ -23,7 +23,7 @@ logsource:
     product: windows
 detection:
     selection:
-        CommandLine|re:
+        CommandLine|re|i:
             - 'ipconfig\s+/all'
             - 'netsh\s+interface show interface'
             - 'arp\s+-a'
