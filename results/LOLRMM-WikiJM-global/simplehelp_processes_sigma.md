@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 20:23:28):
+// Translated content (automatically translated on 03-12-2026 23:59:27):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "simplehelpcustomer.exe" or src.process.image.path contains "simpleservice.exe" or src.process.image.path contains "simplegatewayservice.exe" or src.process.image.path contains "remote access.exe" or src.process.image.path contains "windowslauncher.exe"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 20:23:28):
+// Translated content (automatically translated on 03-12-2026 23:59:27):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Users\*\\AppData\\Roaming\\mRemoteNG\\mRemoteNG.log" or tgt.file.path contains "C:\\Users\*\\AppData\\Roaming\\mRemoteNG\\confCons.xml" or tgt.file.path="*C:\\Users\*\\AppData\*\\mRemoteNG\**10\\user.config"))
 ```
 
