@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 19:01:40):
+// Translated content (automatically translated on 03-12-2026 22:43:39):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "ITAgentRMMSender.exe" or tgt.file.path contains "ITAgentRMMSenderSL.exe" or tgt.file.path contains "ITAgentRMMSenderUpdater.exe" or tgt.file.path contains "ITAgentSender.aiui"))
 ```
 

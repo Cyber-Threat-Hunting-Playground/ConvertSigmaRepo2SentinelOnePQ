@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 19:01:40):
+// Translated content (automatically translated on 03-12-2026 22:43:39):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKLM\\SOFTWARE\\NSecsoft\\Debug" or registry.keyPath contains "HKLM\\SOFTWARE\\NSecsoft\\NSecAgent" or registry.keyPath contains "HKLM\\SOFTWARE\\WOW6432Node\\NSecsoft\\NSecAgent"))
 ```
 

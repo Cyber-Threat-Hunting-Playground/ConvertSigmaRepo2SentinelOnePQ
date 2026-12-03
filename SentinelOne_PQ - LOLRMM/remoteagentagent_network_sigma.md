@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 19:01:40):
+// Translated content (automatically translated on 03-12-2026 22:43:39):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".app-af-agent-prod-009.azurewebsites.net" or url.address contains ".app-af-agent-prod-009.azurewebsites.net." or url.address="app-af-agent-prod-009.azurewebsites.net" or url.address="app-af-agent-prod-009.azurewebsites.net.") or (event.dns.request contains ".app-af-agent-prod-009.azurewebsites.net" or event.dns.request contains ".app-af-agent-prod-009.azurewebsites.net." or event.dns.request="app-af-agent-prod-009.azurewebsites.net" or event.dns.request="app-af-agent-prod-009.azurewebsites.net.")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 19:01:40):
+// Translated content (automatically translated on 03-12-2026 22:43:39):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\ScreenConnect.ClientService.exe" or src.process.image.path contains "\\Remote Workforce Client.exe" or src.process.image.path contains "\\ScreenConnect.WindowsClient.exe" or src.process.image.path="*\\screenconnect*.exe" or src.process.image.path="*\\ConnectWiseControl*.exe" or src.process.image.path="*\\connectwise*.exe") or (tgt.process.image.path contains "\\ScreenConnect.ClientService.exe" or tgt.process.image.path contains "\\Remote Workforce Client.exe" or tgt.process.image.path contains "\\ScreenConnect.WindowsClient.exe" or tgt.process.image.path="*\\screenconnect*.exe" or tgt.process.image.path="*\\ConnectWiseControl*.exe" or tgt.process.image.path="*\\connectwise*.exe")))
 ```
 
