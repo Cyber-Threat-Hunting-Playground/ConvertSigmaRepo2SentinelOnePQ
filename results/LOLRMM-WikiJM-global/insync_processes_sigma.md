@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 23:59:27):
+// Translated content (automatically translated on 04-12-2026 13:23:07):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "C:\\Users\\USERNAME\\AppData\\Roaming\\Insync\\App\\Insync.exe" or src.process.image.path contains "Users\*\\AppData\\Roaming\\Insync\\App\\Insync.exe" or src.process.image.path contains "\\Insync.exe"))
 ```
 

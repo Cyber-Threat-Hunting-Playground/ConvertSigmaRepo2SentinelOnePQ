@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 23:59:27):
+// Translated content (automatically translated on 04-12-2026 13:23:07):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "ir_agent.exe" or src.process.image.path contains "rapid7_agent_core.exe" or src.process.image.path contains "rapid7_endpoint_broker.exe"))
 ```
 
