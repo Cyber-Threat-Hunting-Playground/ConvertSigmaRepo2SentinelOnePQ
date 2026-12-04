@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 23:35:41):
+// Translated content (automatically translated on 04-12-2026 12:50:56):
 event.type="Module Load" and (endpoint.os="windows" and (src.process.image.path="C:\\Windows\\System32\\wbem\\WmiPrvSE.exe" and module.path contains "\\wbemcons.dll"))
 ```
 
