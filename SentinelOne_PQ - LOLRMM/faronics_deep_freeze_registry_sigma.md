@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 22:43:39):
+// Translated content (automatically translated on 04-12-2026 11:57:41):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKLM\\SOFTWARE\\Faronics\\Deep Freeze" or registry.keyPath contains "HKLM\\SOFTWARE\\Faronics" or registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\DFServ"))
 ```
 

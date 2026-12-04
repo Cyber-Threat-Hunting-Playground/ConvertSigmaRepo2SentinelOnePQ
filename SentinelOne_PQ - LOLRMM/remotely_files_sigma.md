@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 22:43:39):
+// Translated content (automatically translated on 04-12-2026 11:57:41):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Program Files\\Remotely\\Remotely_Agent.exe" or tgt.file.path contains "C:\\Program Files\\Remotely\\Desktop\\Remotely_Desktop.exe" or tgt.file.path contains "C:\\Program Files\\Remotely\\ConnectionInfo.json" or tgt.file.path contains "C:\\Program Files\\Remotely\\etag.txt"))
 ```
 

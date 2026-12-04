@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 22:43:39):
+// Translated content (automatically translated on 04-12-2026 11:57:41):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "\\ProgramData\\GxM\\agent\\GxM.Agent.exe" or tgt.file.path contains "\\ProgramData\\GxM\\enrollment.json" or tgt.file.path contains "\\ProgramData\\GxM\\install.log"))
 ```
 

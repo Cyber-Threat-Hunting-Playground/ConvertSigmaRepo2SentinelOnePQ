@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 22:43:39):
+// Translated content (automatically translated on 04-12-2026 11:57:41):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "\\Zecurit\\Agent\\ZecuritAgentService.exe" or tgt.file.path contains "\\Zecurit\\Agent\\ZecuritAgentRegister.exe" or tgt.file.path contains "\\Zecurit\\Agent\\ZecuritRemoteTools.exe" or tgt.file.path contains "\\Zecurit\\Agent\\ZecuritScreenReaderService.exe" or tgt.file.path contains "\\Zecurit\\Agent\\Logs\\agent_service.log" or tgt.file.path contains "\\Zecurit\\Agent\\Logs\\agent_cmd_handler.log" or tgt.file.path contains "\\Zecurit\\Agent\\Storage\\AgentSettings.json" or tgt.file.path contains "\\Zecurit\\ZecuritAgentUpgrader.exe" or tgt.file.path contains "\\Zecurit\\zecurit_windows_agent.exe" or tgt.file.path contains "\\ZecuritAgentInstaller.msi"))
 ```
 

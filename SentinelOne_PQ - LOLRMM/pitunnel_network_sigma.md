@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 22:43:39):
+// Translated content (automatically translated on 04-12-2026 11:57:41):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".pitunnel.com" or url.address contains ".pitunnel.com." or url.address contains ".www.pitunnel.com" or url.address contains ".www.pitunnel.com." or url.address="pitunnel.com" or url.address="pitunnel.com." or url.address="www.pitunnel.com" or url.address="www.pitunnel.com.") or (event.dns.request contains ".pitunnel.com" or event.dns.request contains ".pitunnel.com." or event.dns.request contains ".www.pitunnel.com" or event.dns.request contains ".www.pitunnel.com." or event.dns.request="pitunnel.com" or event.dns.request="pitunnel.com." or event.dns.request="www.pitunnel.com" or event.dns.request="www.pitunnel.com.")))
 ```
 

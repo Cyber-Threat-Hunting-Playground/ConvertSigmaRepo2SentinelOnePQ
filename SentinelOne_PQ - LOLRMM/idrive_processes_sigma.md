@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 22:43:39):
+// Translated content (automatically translated on 04-12-2026 11:57:41):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\IDriveWinSetup.exe" or src.process.image.path contains "\\IDriveEClassic.exe" or src.process.image.path contains "\\id_tray.exe") or (tgt.process.image.path contains "\\IDriveWinSetup.exe" or tgt.process.image.path contains "\\IDriveEClassic.exe" or tgt.process.image.path contains "\\id_tray.exe")))
 ```
 

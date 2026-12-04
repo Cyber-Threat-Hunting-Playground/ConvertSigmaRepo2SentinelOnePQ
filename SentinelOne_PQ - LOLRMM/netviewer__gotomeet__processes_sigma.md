@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 03-12-2026 22:43:39):
+// Translated content (automatically translated on 04-12-2026 11:57:41):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\NetViewer.exe" or src.process.image.path contains "\\nvClient.exe" or src.process.image.path contains "\\nvConsole.exe") or (tgt.process.image.path contains "\\NetViewer.exe" or tgt.process.image.path contains "\\nvClient.exe" or tgt.process.image.path contains "\\nvConsole.exe")))
 ```
 
