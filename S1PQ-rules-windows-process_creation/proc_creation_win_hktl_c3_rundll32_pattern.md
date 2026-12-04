@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 21:13:40):
+// Translated content (automatically translated on 04-12-2026 00:48:16):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "rundll32.exe" and tgt.process.cmdline contains ".dll" and tgt.process.cmdline contains "StartNodeRelay"))
 ```
 

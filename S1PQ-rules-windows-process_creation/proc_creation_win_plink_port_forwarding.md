@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 21:13:40):
+// Translated content (automatically translated on 04-12-2026 00:48:16):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.displayName="Command-line SSH, Telnet, and Rlogin client" and tgt.process.cmdline contains " -R "))
 ```
 
