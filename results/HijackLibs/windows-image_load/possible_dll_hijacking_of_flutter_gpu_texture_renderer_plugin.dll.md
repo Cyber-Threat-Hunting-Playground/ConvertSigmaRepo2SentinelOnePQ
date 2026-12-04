@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 20:37:50):
+// Translated content (automatically translated on 04-12-2026 00:12:35):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\flutter_gpu_texture_renderer_plugin.dll" and (not (module.path="c:\\users\\*\\appdata\\local\\rustdesk\\*" or module.path contains "c:\\program files\\RustDesk\\" or module.path contains "c:\\program files (x86)\\RustDesk\\"))))
 ```
 
