@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 02-12-2026 21:11:11):
+// Translated content (automatically translated on 04-12-2026 00:46:45):
 event.category="dns" and (endpoint.os="windows" and (event.dns.request contains ".v2.argotunnel.com" or event.dns.request contains "protocol-v2.argotunnel.com" or event.dns.request contains "trycloudflare.com" or event.dns.request contains "update.argotunnel.com"))
 ```
 
