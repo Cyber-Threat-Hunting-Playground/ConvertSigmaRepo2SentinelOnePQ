@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 13:23:07):
+// Translated content (automatically translated on 05-12-2026 06:21:09):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains " .ultraviewer.net" or url.address contains "ultraviewer.net") or (event.dns.request contains " .ultraviewer.net" or event.dns.request contains "ultraviewer.net")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 13:23:07):
+// Translated content (automatically translated on 05-12-2026 06:21:09):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "zaservice.exe" or src.process.image.path contains "ZMAgent.exe" or src.process.image.path contains "C:\*\\ZA_Access.exe" or src.process.image.path contains "ZohoMeeting.exe" or src.process.image.path contains "Zohours.exe" or src.process.image.path contains "zohotray.exe" or src.process.image.path contains "ZohoURSService.exe" or src.process.image.path contains "\\ZA_Access.exe" or src.process.image.path contains "Zaservice.exe" or src.process.image.path contains "za_connect.exe"))
 ```
 
