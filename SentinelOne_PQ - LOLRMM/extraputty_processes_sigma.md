@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 11:57:41):
+// Translated content (automatically translated on 05-12-2026 05:04:34):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\ExtraPuTTY-0.30-2016-01-28-installer.exe" or tgt.process.image.path contains "\\ExtraPuTTY-0.30-2016-01-28-installer.exe"))
 ```
 

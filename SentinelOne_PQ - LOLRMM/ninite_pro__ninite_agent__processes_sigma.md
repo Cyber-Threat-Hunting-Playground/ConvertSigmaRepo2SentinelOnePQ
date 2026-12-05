@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 11:57:41):
+// Translated content (automatically translated on 05-12-2026 05:04:34):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\NiniteOne.exe" or src.process.image.path contains "\\NinitePro.exe" or src.process.image.path contains "\\NiniteAgent.exe" or src.process.image.path contains "\\Ninite.exe") or (tgt.process.image.path contains "\\NiniteOne.exe" or tgt.process.image.path contains "\\NinitePro.exe" or tgt.process.image.path contains "\\NiniteAgent.exe" or tgt.process.image.path contains "\\Ninite.exe")))
 ```
 

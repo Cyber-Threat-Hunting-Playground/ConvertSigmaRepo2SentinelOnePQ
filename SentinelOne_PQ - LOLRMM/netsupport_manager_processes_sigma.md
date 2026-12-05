@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 11:57:41):
+// Translated content (automatically translated on 05-12-2026 05:04:34):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\pcictlui.exe" or src.process.image.path contains "\\pcicfgui.exe" or src.process.image.path contains "\\client32.exe" or src.process.image.path contains "\\remcmdstub.exe") or (tgt.process.image.path contains "\\pcictlui.exe" or tgt.process.image.path contains "\\pcicfgui.exe" or tgt.process.image.path contains "\\client32.exe" or tgt.process.image.path contains "\\remcmdstub.exe")))
 ```
 
