@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 00:48:16):
+// Translated content (automatically translated on 05-12-2026 07:16:45):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\node.exe" or src.process.image.path contains "\\bun.exe") and ((tgt.process.image.path contains "trufflehog.exe" or tgt.process.image.path contains "gitleaks.exe") or (tgt.process.cmdline contains "trufflehog" or tgt.process.cmdline contains "gitleaks"))))
 ```
 

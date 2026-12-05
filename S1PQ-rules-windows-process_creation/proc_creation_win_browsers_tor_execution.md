@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 00:48:16):
+// Translated content (automatically translated on 05-12-2026 07:16:45):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.displayName="Tor Browser" or tgt.process.displayName="Tor Browser" or (tgt.process.image.path contains "\\tor.exe" or tgt.process.image.path contains "\\Tor Browser\\Browser\\firefox.exe")))
 ```
 
