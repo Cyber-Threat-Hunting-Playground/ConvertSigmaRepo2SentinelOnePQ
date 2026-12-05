@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 00:12:35):
+// Translated content (automatically translated on 05-12-2026 06:36:34):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\vim64.dll" and (not (module.path contains "c:\\program files\\Vim\\" or module.path contains "c:\\program files (x86)\\Vim\\" or module.path="c:\\program files\\Vim\\vim*\\*" or module.path="c:\\program files (x86)\\Vim\\vim*\\*"))))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 04-12-2026 00:12:35):
+// Translated content (automatically translated on 05-12-2026 06:36:34):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\bootmenuux.dll" and (not module.path contains "c:\\windows\\system32\\")))
 ```
 
