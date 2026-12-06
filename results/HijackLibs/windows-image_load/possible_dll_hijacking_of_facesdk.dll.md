@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 06:36:34):
+// Translated content (automatically translated on 06-12-2026 06:23:37):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\facesdk.dll" and (not (module.path contains "c:\\program files\\luxand\\facesdk\\bin\\win64\\" or module.path contains "c:\\program files (x86)\\luxand\\facesdk\\bin\\win64\\"))))
 ```
 
