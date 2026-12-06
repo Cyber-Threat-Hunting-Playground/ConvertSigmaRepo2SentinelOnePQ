@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 05:04:34):
+// Translated content (automatically translated on 06-12-2026 04:44:57):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\BASupSrvc.exe" or src.process.image.path contains "\\winagent.exe" or src.process.image.path contains "\\BASupApp.exe" or src.process.image.path contains "\\BASupTSHelper.exe" or src.process.image.path="*\\Agent_*_RW.exe" or src.process.image.path contains "\\BASEClient.exe" or src.process.image.path contains "\\BASupSrvcCnfg.exe") or (tgt.process.image.path contains "\\BASupSrvc.exe" or tgt.process.image.path contains "\\winagent.exe" or tgt.process.image.path contains "\\BASupApp.exe" or tgt.process.image.path contains "\\BASupTSHelper.exe" or tgt.process.image.path="*\\Agent_*_RW.exe" or tgt.process.image.path contains "\\BASEClient.exe" or tgt.process.image.path contains "\\BASupSrvcCnfg.exe")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 05:04:34):
+// Translated content (automatically translated on 06-12-2026 04:44:57):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\xeox-agent_x64.exe" or src.process.image.path contains "\\xeox_service_windows.exe" or src.process.image.path="*\\xeox-agent_*.exe" or src.process.image.path contains "\\xeox-agent_x86.exe") or (tgt.process.image.path contains "\\xeox-agent_x64.exe" or tgt.process.image.path contains "\\xeox_service_windows.exe" or tgt.process.image.path="*\\xeox-agent_*.exe" or tgt.process.image.path contains "\\xeox-agent_x86.exe")))
 ```
 

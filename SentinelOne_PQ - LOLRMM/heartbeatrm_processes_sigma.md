@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 05:04:34):
+// Translated content (automatically translated on 06-12-2026 04:44:57):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\agent-installer-any.exe" or src.process.image.path contains "\\hbrm-x64.exe" or src.process.image.path contains "\\hbrm-updater-x64.exe") or (tgt.process.image.path contains "\\agent-installer-any.exe" or tgt.process.image.path contains "\\hbrm-x64.exe" or tgt.process.image.path contains "\\hbrm-updater-x64.exe")))
 ```
 

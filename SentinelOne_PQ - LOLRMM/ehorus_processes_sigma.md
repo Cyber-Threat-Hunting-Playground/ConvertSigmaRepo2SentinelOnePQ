@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 05:04:34):
+// Translated content (automatically translated on 06-12-2026 04:44:57):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\ehorus standalone.exe" or src.process.image.path contains "\\ehorus_agent.exe" or src.process.image.path contains "\\ehorus_cmd.exe" or src.process.image.path contains "\\ehorus_launcher.exe" or src.process.image.path contains "\\ehorus_uit.exe") or (tgt.process.image.path contains "\\ehorus standalone.exe" or tgt.process.image.path contains "\\ehorus_agent.exe" or tgt.process.image.path contains "\\ehorus_cmd.exe" or tgt.process.image.path contains "\\ehorus_launcher.exe" or tgt.process.image.path contains "\\ehorus_uit.exe")))
 ```
 
