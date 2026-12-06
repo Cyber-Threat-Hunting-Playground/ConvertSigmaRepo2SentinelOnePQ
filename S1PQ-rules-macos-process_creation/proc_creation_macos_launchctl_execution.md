@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 05:54:40):
+// Translated content (automatically translated on 06-12-2026 05:42:05):
 event.type="Process Creation" and (endpoint.os="osx" and (tgt.process.image.path contains "/launchctl" and (tgt.process.cmdline contains "submit" or tgt.process.cmdline contains "load" or tgt.process.cmdline contains "start")))
 ```
 
