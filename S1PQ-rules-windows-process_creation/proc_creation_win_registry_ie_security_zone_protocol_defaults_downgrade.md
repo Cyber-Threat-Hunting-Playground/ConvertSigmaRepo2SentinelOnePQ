@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 07:16:45):
+// Translated content (automatically translated on 06-12-2026 07:02:57):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProtocolDefaults" and tgt.process.cmdline contains "http" and tgt.process.cmdline contains " 0"))
 ```
 
