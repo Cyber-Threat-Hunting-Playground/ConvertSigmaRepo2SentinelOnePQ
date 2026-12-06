@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 05-12-2026 07:13:24):
+// Translated content (automatically translated on 06-12-2026 07:00:04):
 event.category="dns" and (endpoint.os="windows" and src.process.image.path contains "\\finger.exe")
 ```
 
