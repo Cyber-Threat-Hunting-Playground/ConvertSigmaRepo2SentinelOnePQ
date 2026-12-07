@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 04:44:57):
+// Translated content (automatically translated on 07-12-2026 05:02:56):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".opsbridge.digital" or url.address contains ".opsbridge.digital." or url.address="opsbridge.digital" or url.address="opsbridge.digital.") or (event.dns.request contains ".opsbridge.digital" or event.dns.request contains ".opsbridge.digital." or event.dns.request="opsbridge.digital" or event.dns.request="opsbridge.digital.")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 04:44:57):
+// Translated content (automatically translated on 07-12-2026 05:02:56):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".cloud.shellhub.io" or url.address contains ".cloud.shellhub.io." or url.address contains ".shellhub.io" or url.address contains ".shellhub.io." or url.address contains ".www.shellhub.io" or url.address contains ".www.shellhub.io." or url.address="cloud.shellhub.io" or url.address="cloud.shellhub.io." or url.address="shellhub.io" or url.address="shellhub.io." or url.address="www.shellhub.io" or url.address="www.shellhub.io.") or (event.dns.request contains ".cloud.shellhub.io" or event.dns.request contains ".cloud.shellhub.io." or event.dns.request contains ".shellhub.io" or event.dns.request contains ".shellhub.io." or event.dns.request contains ".www.shellhub.io" or event.dns.request contains ".www.shellhub.io." or event.dns.request="cloud.shellhub.io" or event.dns.request="cloud.shellhub.io." or event.dns.request="shellhub.io" or event.dns.request="shellhub.io." or event.dns.request="www.shellhub.io" or event.dns.request="www.shellhub.io.")))
 ```
 

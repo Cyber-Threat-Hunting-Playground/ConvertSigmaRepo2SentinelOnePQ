@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 04:44:57):
+// Translated content (automatically translated on 07-12-2026 05:02:56):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "\\LightRmmAgent\\LightRmmAgentService.exe" or tgt.file.path contains "C:\\ProgramData\\LightRmmAgent\\machine.id" or tgt.file.path contains "C:\\Windows\\Temp\\MonitoringPanel.msi"))
 ```
 

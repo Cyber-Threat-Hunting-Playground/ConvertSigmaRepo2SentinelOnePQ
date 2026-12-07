@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 04:44:57):
+// Translated content (automatically translated on 07-12-2026 05:02:56):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path="*\\Beinsync*.exe" or tgt.process.image.path="*\\Beinsync*.exe"))
 ```
 
