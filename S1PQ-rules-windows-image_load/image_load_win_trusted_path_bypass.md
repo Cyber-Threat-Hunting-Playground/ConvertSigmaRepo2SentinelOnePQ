@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 05:40:54):
+// Translated content (automatically translated on 07-12-2026 06:01:03):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains ":\\Windows \\System32\\" or module.path contains ":\\Windows \\SysWOW64\\"))
 ```
 
