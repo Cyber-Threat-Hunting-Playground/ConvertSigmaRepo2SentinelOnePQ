@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 05:42:05):
+// Translated content (automatically translated on 07-12-2026 06:02:59):
 event.type="Process Creation" and (endpoint.os="osx" and (tgt.process.image.path contains "/hdiutil" and tgt.process.cmdline contains "create"))
 ```
 
