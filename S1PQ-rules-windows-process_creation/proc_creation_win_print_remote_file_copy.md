@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 07:02:57):
+// Translated content (automatically translated on 07-12-2026 07:40:23):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\print.exe" and tgt.process.cmdline contains "print" and (tgt.process.cmdline contains "/D" and tgt.process.cmdline contains ".exe")) and (not tgt.process.cmdline contains "print.exe")))
 ```
 

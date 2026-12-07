@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 07:02:57):
-event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\msra.exe" and src.process.cmdline contains "msra.exe" and (tgt.process.image.path contains "\\arp.exe" or tgt.process.image.path contains "\\cmd.exe" or tgt.process.image.path contains "\\net.exe" or tgt.process.image.path contains "\\netstat.exe" or tgt.process.image.path contains "\\nslookup.exe" or tgt.process.image.path contains "\\route.exe" or tgt.process.image.path contains "\\schtasks.exe" or tgt.process.image.path contains "\\whoami.exe")))
+// Translated content (automatically translated on 07-12-2026 07:40:23):
+event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\msra.exe" and (src.process.cmdline contains "msra.exe" or src.process.cmdline contains "msra.exe " or src.process.cmdline contains "msra.exe\"" or src.process.cmdline contains "msra.exe\" ") and (tgt.process.image.path contains "\\arp.exe" or tgt.process.image.path contains "\\cmd.exe" or tgt.process.image.path contains "\\net.exe" or tgt.process.image.path contains "\\netstat.exe" or tgt.process.image.path contains "\\nslookup.exe" or tgt.process.image.path contains "\\route.exe" or tgt.process.image.path contains "\\schtasks.exe" or tgt.process.image.path contains "\\whoami.exe")))
 ```
 
 
@@ -15,7 +15,7 @@ references:
     - https://www.fortinet.com/content/dam/fortinet/assets/analyst-reports/ar-qakbot.pdf
 author: Alexander McDonald
 date: 2022-06-24
-modified: 2023-02-03
+modified: 2026-12-01
 tags:
     - attack.privilege-escalation
     - attack.stealth
@@ -26,7 +26,11 @@ logsource:
 detection:
     selection:
         ParentImage|endswith: '\msra.exe'
-        ParentCommandLine|endswith: 'msra.exe'
+        ParentCommandLine|endswith:
+            - 'msra.exe'
+            - 'msra.exe '
+            - 'msra.exe"'
+            - 'msra.exe" '
         Image|endswith:
             - '\arp.exe'
             - '\cmd.exe'

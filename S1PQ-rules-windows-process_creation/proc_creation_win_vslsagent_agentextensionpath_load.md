@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 07:02:57):
+// Translated content (automatically translated on 07-12-2026 07:40:23):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\vsls-agent.exe" and tgt.process.cmdline contains "--agentExtensionPath") and (not tgt.process.cmdline contains "Microsoft.VisualStudio.LiveShare.Agent.")))
 ```
 

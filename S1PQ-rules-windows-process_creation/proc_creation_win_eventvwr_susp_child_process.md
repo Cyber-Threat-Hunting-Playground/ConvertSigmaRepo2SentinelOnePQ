@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 07:02:57):
+// Translated content (automatically translated on 07-12-2026 07:40:23):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\eventvwr.exe" and (not (tgt.process.image.path contains ":\\Windows\\System32\\mmc.exe" or tgt.process.image.path contains ":\\Windows\\System32\\WerFault.exe" or tgt.process.image.path contains ":\\Windows\\SysWOW64\\WerFault.exe"))))
 ```
 
