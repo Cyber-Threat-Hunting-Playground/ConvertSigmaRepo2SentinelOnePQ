@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 06:23:37):
+// Translated content (automatically translated on 07-12-2026 06:52:46):
 event.type="Module Load" and (endpoint.os="windows" and module.path contains "\\cdpsgshims.dll")
 ```
 

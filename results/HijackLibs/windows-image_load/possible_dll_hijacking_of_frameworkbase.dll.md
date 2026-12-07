@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 06:23:37):
+// Translated content (automatically translated on 07-12-2026 06:52:46):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\frameworkbase.dll" and (not (module.path="c:\\program files\\n-Track\\n-Track Studio *\\*" or module.path="c:\\program files (x86)\\n-Track\\n-Track Studio *\\*" or module.path="c:\\program files\\n-Track\\n-Track Studio *\\nBridge32\\*" or module.path="c:\\program files (x86)\\n-Track\\n-Track Studio *\\nBridge32\\*"))))
 ```
 
