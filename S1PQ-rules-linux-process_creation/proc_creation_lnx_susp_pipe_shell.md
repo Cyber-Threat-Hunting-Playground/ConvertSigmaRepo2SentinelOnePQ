@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 04:52:22):
-event.type="Process Creation" and (endpoint.os="linux" and ((tgt.process.cmdline contains "sh -c " or tgt.process.cmdline contains "bash -c ") and ((tgt.process.cmdline contains "| bash " or tgt.process.cmdline contains "| sh " or tgt.process.cmdline contains "|bash " or tgt.process.cmdline contains "|sh ") or (tgt.process.cmdline contains "| bash" or tgt.process.cmdline contains "| sh" or tgt.process.cmdline contains "|bash" or tgt.process.cmdline contains " |sh"))))
+// Translated content (automatically translated on 07-12-2026 05:13:10):
+event.type="Process Creation" and (endpoint.os="linux" and ((tgt.process.cmdline contains "/bin/bash -c " or tgt.process.cmdline contains "/bin/sh -c " or tgt.process.cmdline contains "bash -c " or tgt.process.cmdline contains "sh -c ") and ((tgt.process.cmdline contains "| \"/bin/bash" or tgt.process.cmdline contains "| \"/bin/sh" or tgt.process.cmdline contains "| /bin/bash" or tgt.process.cmdline contains "| /bin/sh" or tgt.process.cmdline contains "| bash " or tgt.process.cmdline contains "| sh " or tgt.process.cmdline contains "|\"/bin/bash" or tgt.process.cmdline contains "|\"/bin/sh" or tgt.process.cmdline contains "|/bin/bash" or tgt.process.cmdline contains "|/bin/sh" or tgt.process.cmdline contains "|bash " or tgt.process.cmdline contains "|sh ") or (tgt.process.cmdline contains " |sh" or tgt.process.cmdline contains "| bash" or tgt.process.cmdline contains "| bash\"" or tgt.process.cmdline contains "| sh" or tgt.process.cmdline contains "| sh\"" or tgt.process.cmdline contains "|bash" or tgt.process.cmdline contains "|bash\"" or tgt.process.cmdline contains "|sh\""))))
 ```
 
 
@@ -14,7 +14,7 @@ references:
     - Internal Research
 author: Florian Roth (Nextron Systems)
 date: 2022-03-14
-modified: 2022-07-26
+modified: 2026-12-01
 tags:
     - attack.stealth
     - attack.t1140
@@ -24,19 +24,33 @@ logsource:
 detection:
     selection:
         CommandLine|startswith:
-            - 'sh -c '
+            - '/bin/bash -c '
+            - '/bin/sh -c '
             - 'bash -c '
+            - 'sh -c '
     selection_exec:
         - CommandLine|contains:
+              - '| "/bin/bash'
+              - '| "/bin/sh'
+              - '| /bin/bash'
+              - '| /bin/sh'
               - '| bash '
               - '| sh '
+              - '|"/bin/bash'
+              - '|"/bin/sh'
+              - '|/bin/bash'
+              - '|/bin/sh'
               - '|bash '
               - '|sh '
         - CommandLine|endswith:
-              - '| bash'
-              - '| sh'
-              - '|bash'
               - ' |sh'
+              - '| bash'
+              - '| bash"'
+              - '| sh'
+              - '| sh"'
+              - '|bash'
+              - '|bash"'
+              - '|sh"'
     condition: all of selection*
 falsepositives:
     - Legitimate software that uses these patterns

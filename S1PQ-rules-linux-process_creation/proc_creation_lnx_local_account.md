@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 04:52:22):
-event.type="Process Creation" and (endpoint.os="linux" and (((tgt.process.image.path contains "/lastlog" or tgt.process.image.path contains "/last" or tgt.process.image.path contains "/lastb") or tgt.process.cmdline contains "x:0:" or ((tgt.process.image.path contains "/cat" or tgt.process.image.path contains "/ed" or tgt.process.image.path contains "/emacs" or tgt.process.image.path contains "/head" or tgt.process.image.path contains "/less" or tgt.process.image.path contains "/makemap" or tgt.process.image.path contains "/more" or tgt.process.image.path contains "/nano" or tgt.process.image.path contains "/sqlite3" or tgt.process.image.path contains "/tail" or tgt.process.image.path contains "/vi" or tgt.process.image.path contains "/vim") and (tgt.process.cmdline contains "/etc/passwd" or tgt.process.cmdline contains "/etc/shadow" or tgt.process.cmdline contains "/etc/sudoers" or tgt.process.cmdline contains "master.passwd" or tgt.process.cmdline contains "pwd.db")) or tgt.process.image.path contains "/id" or (tgt.process.image.path contains "/lsof" and tgt.process.cmdline contains "-u") or (tgt.process.image.path contains "/getent" and (tgt.process.cmdline contains " passwd" or tgt.process.cmdline contains " shadow")) or (tgt.process.image.path contains "/finger" or tgt.process.image.path contains "/users" or tgt.process.image.path contains "/w" or tgt.process.image.path contains "/who") or (tgt.process.image.path contains "/ypcat" and tgt.process.cmdline contains "passwd")) and (not (src.process.cmdline contains "/usr/bin/landscape-sysinfo" and tgt.process.image.path contains "/who"))))
+// Translated content (automatically translated on 07-12-2026 05:13:10):
+event.type="Process Creation" and (endpoint.os="linux" and (((tgt.process.image.path contains "/lastlog" or tgt.process.image.path contains "/last" or tgt.process.image.path contains "/lastb") or tgt.process.cmdline contains "x:0:" or ((tgt.process.image.path contains "/cat" or tgt.process.image.path contains "/ed" or tgt.process.image.path contains "/emacs" or tgt.process.image.path contains "/head" or tgt.process.image.path contains "/less" or tgt.process.image.path contains "/makemap" or tgt.process.image.path contains "/more" or tgt.process.image.path contains "/nano" or tgt.process.image.path contains "/sqlite3" or tgt.process.image.path contains "/tail" or tgt.process.image.path contains "/vi" or tgt.process.image.path contains "/vim" or tgt.process.image.path contains "/vim.basic" or tgt.process.image.path contains "/vim.tiny") and (tgt.process.cmdline contains "/etc/passwd" or tgt.process.cmdline contains "/etc/shadow" or tgt.process.cmdline contains "/etc/sudoers" or tgt.process.cmdline contains "master.passwd" or tgt.process.cmdline contains "pwd.db")) or tgt.process.image.path contains "/id" or (tgt.process.image.path contains "/lsof" and tgt.process.cmdline contains "-u") or (tgt.process.image.path contains "/getent" and (tgt.process.cmdline contains " passwd" or tgt.process.cmdline contains " shadow")) or (tgt.process.image.path contains "/finger" or tgt.process.image.path contains "/users" or tgt.process.image.path contains "/w" or tgt.process.image.path contains "/w.procps" or tgt.process.image.path contains "/who") or (tgt.process.image.path contains "/ypcat" and tgt.process.cmdline contains "passwd")) and (not (src.process.cmdline contains "/usr/bin/landscape-sysinfo" and tgt.process.image.path contains "/who"))))
 ```
 
 
@@ -21,7 +21,7 @@ references:
     - https://linux.die.net/man/1/finger
 author: Alejandro Ortuno, oscd.community, CheraghiMilad
 date: 2020-10-08
-modified: 2026-11-03
+modified: 2026-12-01
 tags:
     - attack.discovery
     - attack.t1087.001
@@ -50,6 +50,8 @@ detection:
             - '/tail'
             - '/vi'
             - '/vim'
+            - '/vim.basic'
+            - '/vim.tiny'
         CommandLine|contains:
             - '/etc/passwd'
             - '/etc/shadow'
@@ -71,6 +73,7 @@ detection:
             - '/finger'
             - '/users'
             - '/w'
+            - '/w.procps'
             - '/who'
     selection_ypcat:
         Image|endswith: '/ypcat'

@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 06-12-2026 04:52:22):
-event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.cmdline contains "base64 " and ((tgt.process.cmdline contains "| bash " or tgt.process.cmdline contains "| sh " or tgt.process.cmdline contains "|bash " or tgt.process.cmdline contains "|sh ") or (tgt.process.cmdline contains " |sh" or tgt.process.cmdline contains "| bash" or tgt.process.cmdline contains "| sh" or tgt.process.cmdline contains "|bash"))))
+// Translated content (automatically translated on 07-12-2026 05:13:10):
+event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.cmdline contains "base64 " and ((tgt.process.cmdline contains "| \"/bin/bash" or tgt.process.cmdline contains "| \"/bin/sh" or tgt.process.cmdline contains "| /bin/bash" or tgt.process.cmdline contains "| /bin/sh" or tgt.process.cmdline contains "| bash " or tgt.process.cmdline contains "| sh " or tgt.process.cmdline contains "|\"/bin/bash" or tgt.process.cmdline contains "|\"/bin/sh" or tgt.process.cmdline contains "|/bin/bash" or tgt.process.cmdline contains "|/bin/sh" or tgt.process.cmdline contains "|bash " or tgt.process.cmdline contains "|sh ") or (tgt.process.cmdline contains " |sh" or tgt.process.cmdline contains "| bash" or tgt.process.cmdline contains "| bash\"" or tgt.process.cmdline contains "| sh" or tgt.process.cmdline contains "| sh\"" or tgt.process.cmdline contains "|bash" or tgt.process.cmdline contains "|bash\"" or tgt.process.cmdline contains "|sh\""))))
 ```
 
 
@@ -15,7 +15,7 @@ references:
     - https://www.mandiant.com/resources/blog/barracuda-esg-exploited-globally
 author: pH-T (Nextron Systems)
 date: 2022-07-26
-modified: 2023-06-16
+modified: 2026-12-01
 tags:
     - attack.stealth
     - attack.t1140
@@ -27,15 +27,27 @@ detection:
         CommandLine|contains: 'base64 '
     selection_exec:
         - CommandLine|contains:
+              - '| "/bin/bash'
+              - '| "/bin/sh'
+              - '| /bin/bash'
+              - '| /bin/sh'
               - '| bash '
               - '| sh '
+              - '|"/bin/bash'
+              - '|"/bin/sh'
+              - '|/bin/bash'
+              - '|/bin/sh'
               - '|bash '
               - '|sh '
         - CommandLine|endswith:
               - ' |sh'
               - '| bash'
+              - '| bash"'
               - '| sh'
+              - '| sh"'
               - '|bash'
+              - '|bash"'
+              - '|sh"'
     condition: all of selection_*
 falsepositives:
     - Legitimate administration activities
