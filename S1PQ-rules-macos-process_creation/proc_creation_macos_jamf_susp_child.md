@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 06:02:59):
+// Translated content (automatically translated on 08-12-2026 09:43:10):
 event.type="Process Creation" and (endpoint.os="osx" and (src.process.image.path contains "/jamf" and (tgt.process.image.path contains "/bash" or tgt.process.image.path contains "/sh")))
 ```
 
