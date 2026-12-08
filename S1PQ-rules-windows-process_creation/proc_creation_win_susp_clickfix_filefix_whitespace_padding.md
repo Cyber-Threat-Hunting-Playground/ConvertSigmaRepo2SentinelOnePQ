@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 07:40:23):
+// Translated content (automatically translated on 08-12-2026 10:41:23):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\explorer.exe" and tgt.process.cmdline contains "#") and (tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            " or tgt.process.cmdline contains "            ")))
 ```
 

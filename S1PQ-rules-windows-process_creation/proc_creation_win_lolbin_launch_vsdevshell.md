@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 07:40:23):
+// Translated content (automatically translated on 08-12-2026 10:41:23):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "Launch-VsDevShell.ps1" and (tgt.process.cmdline contains "VsWherePath " or tgt.process.cmdline contains "VsInstallationPath ")))
 ```
 
