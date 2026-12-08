@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 06:52:46):
+// Translated content (automatically translated on 08-12-2026 10:12:32):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\oleacc.dll" and (not (module.path contains "c:\\windows\\system32\\" or module.path contains "c:\\windows\\syswow64\\"))))
 ```
 
