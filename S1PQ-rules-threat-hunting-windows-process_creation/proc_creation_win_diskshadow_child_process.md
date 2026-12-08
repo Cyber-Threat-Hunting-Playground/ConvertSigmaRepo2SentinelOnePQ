@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 04:57:59):
+// Translated content (automatically translated on 08-12-2026 08:53:32):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\diskshadow.exe" and (not tgt.process.image.path contains ":\\Windows\\System32\\WerFault.exe")))
 ```
 
