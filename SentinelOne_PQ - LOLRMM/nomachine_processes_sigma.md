@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\nomachine*.exe" or src.process.image.path="*\\nxservice*.exe" or src.process.image.path contains "\\nxd.exe") or (tgt.process.image.path="*\\nomachine*.exe" or tgt.process.image.path="*\\nxservice*.exe" or tgt.process.image.path contains "\\nxd.exe")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\pcvisit.exe" or src.process.image.path contains "\\pcvisit_client.exe" or src.process.image.path contains "\\pcvisit-easysupport.exe" or src.process.image.path contains "\\pcvisit_service_client.exe") or (tgt.process.image.path contains "\\pcvisit.exe" or tgt.process.image.path contains "\\pcvisit_client.exe" or tgt.process.image.path contains "\\pcvisit-easysupport.exe" or tgt.process.image.path contains "\\pcvisit_service_client.exe")))
 ```
 

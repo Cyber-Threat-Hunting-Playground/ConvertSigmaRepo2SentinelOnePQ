@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".api.rmmmax.com" or url.address contains ".api.rmmmax.com." or url.address="api.rmmmax.com" or url.address="api.rmmmax.com.") or (event.dns.request contains ".api.rmmmax.com" or event.dns.request contains ".api.rmmmax.com." or event.dns.request="api.rmmmax.com" or event.dns.request="api.rmmmax.com.")))
 ```
 

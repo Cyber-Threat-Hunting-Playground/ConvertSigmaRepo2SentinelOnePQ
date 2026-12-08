@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".parsec.app" or url.address contains ".parsec.app." or url.address contains ".parsec.gg" or url.address contains ".parsec.gg." or url.address="parsec.app" or url.address="parsec.app." or url.address="parsec.gg" or url.address="parsec.gg.") or (event.dns.request contains ".parsec.app" or event.dns.request contains ".parsec.app." or event.dns.request contains ".parsec.gg" or event.dns.request contains ".parsec.gg." or event.dns.request="parsec.app" or event.dns.request="parsec.app." or event.dns.request="parsec.gg" or event.dns.request="parsec.gg.")))
 ```
 

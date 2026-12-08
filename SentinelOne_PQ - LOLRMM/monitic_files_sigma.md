@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Program Files\\Monitic\\agent.exe" or tgt.file.path contains "C:\\Program Files\\Monitic\\amon.exe" or tgt.file.path contains "C:\\Program Files\\Monitic\\conf.json" or tgt.file.path contains "C:\\Program Files\\Monitic\*"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\fleetdeck_agent_svc.exe" or src.process.image.path contains "\\fleetdeck_agent.exe" or src.process.image.path contains "\\fleetdeck-agent.exe" or src.process.image.path contains "\\fleetdeck_commander_svc.exe" or src.process.image.path contains "\\fleetdeck_installer.exe" or src.process.image.path contains "\\fleetdeck_commander_launcher.exe") or (tgt.process.image.path contains "\\fleetdeck_agent_svc.exe" or tgt.process.image.path contains "\\fleetdeck_agent.exe" or tgt.process.image.path contains "\\fleetdeck-agent.exe" or tgt.process.image.path contains "\\fleetdeck_commander_svc.exe" or tgt.process.image.path contains "\\fleetdeck_installer.exe" or tgt.process.image.path contains "\\fleetdeck_commander_launcher.exe")))
 ```
 

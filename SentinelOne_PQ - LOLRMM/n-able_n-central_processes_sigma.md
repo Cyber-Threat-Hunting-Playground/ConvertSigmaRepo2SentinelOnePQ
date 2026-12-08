@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "C:\\Program Files (x86)\\N-able Technologies\\Windows Agent\\bin\\agent.exe" or src.process.image.path contains "\\AgentMaint.exe" or src.process.image.path contains "\\AgentMonitor.exe" or src.process.image.path contains "\\BASupTSHelper.exe" or src.process.image.path contains "\\msp-agent-core.exe") or (tgt.process.image.path contains "C:\\Program Files (x86)\\N-able Technologies\\Windows Agent\\bin\\agent.exe" or tgt.process.image.path contains "\\AgentMaint.exe" or tgt.process.image.path contains "\\AgentMonitor.exe" or tgt.process.image.path contains "\\BASupTSHelper.exe" or tgt.process.image.path contains "\\msp-agent-core.exe")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 07-12-2026 05:02:56):
+// Translated content (automatically translated on 08-12-2026 08:56:48):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\dwagsvc.exe" or src.process.image.path contains "\\dwagent.exe" or src.process.image.path contains "\\dwaglnc.exe") or (tgt.process.image.path contains "\\dwagsvc.exe" or tgt.process.image.path contains "\\dwagent.exe" or tgt.process.image.path contains "\\dwaglnc.exe")))
 ```
 
