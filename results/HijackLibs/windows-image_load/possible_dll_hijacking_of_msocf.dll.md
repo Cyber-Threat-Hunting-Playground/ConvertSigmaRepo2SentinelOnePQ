@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 10:12:32):
+// Translated content (automatically translated on 09-12-2026 10:13:20):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\msocf.dll" and (not (module.path contains "c:\\program files\\Microsoft Office\\Office14\\" or module.path contains "c:\\program files (x86)\\Microsoft Office\\Office14\\"))))
 ```
 
