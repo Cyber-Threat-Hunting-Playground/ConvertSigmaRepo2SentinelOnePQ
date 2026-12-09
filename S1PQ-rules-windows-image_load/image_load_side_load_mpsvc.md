@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 09:42:20):
+// Translated content (automatically translated on 09-12-2026 09:28:36):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\MpSvc.dll" and (not (module.path contains "C:\\Program Files\\Windows Defender\\" or module.path contains "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\" or module.path contains "C:\\Windows\\WinSxS\\"))))
 ```
 
