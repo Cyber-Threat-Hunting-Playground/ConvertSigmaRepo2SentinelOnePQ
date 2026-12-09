@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".kickidler.com" or url.address contains ".kickidler.com." or url.address contains ".my.kickidler.com" or url.address contains ".my.kickidler.com." or url.address="kickidler.com" or url.address="kickidler.com." or url.address="my.kickidler.com" or url.address="my.kickidler.com.") or (event.dns.request contains ".kickidler.com" or event.dns.request contains ".kickidler.com." or event.dns.request contains ".my.kickidler.com" or event.dns.request contains ".my.kickidler.com." or event.dns.request="kickidler.com" or event.dns.request="kickidler.com." or event.dns.request="my.kickidler.com" or event.dns.request="my.kickidler.com.")))
 ```
 

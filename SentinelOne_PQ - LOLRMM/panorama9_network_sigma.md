@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".changes.panorama9.com" or url.address contains ".changes.panorama9.com." or url.address contains ".panorama9.com" or url.address contains ".panorama9.com." or url.address contains ".trusted.panorama9.com" or url.address contains ".trusted.panorama9.com." or url.address="changes.panorama9.com" or url.address="changes.panorama9.com." or url.address="panorama9.com" or url.address="panorama9.com." or url.address="trusted.panorama9.com" or url.address="trusted.panorama9.com.") or (event.dns.request contains ".changes.panorama9.com" or event.dns.request contains ".changes.panorama9.com." or event.dns.request contains ".panorama9.com" or event.dns.request contains ".panorama9.com." or event.dns.request contains ".trusted.panorama9.com" or event.dns.request contains ".trusted.panorama9.com." or event.dns.request="changes.panorama9.com" or event.dns.request="changes.panorama9.com." or event.dns.request="panorama9.com" or event.dns.request="panorama9.com." or event.dns.request="trusted.panorama9.com" or event.dns.request="trusted.panorama9.com.")))
 ```
 

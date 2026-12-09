@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 event.category="file" and (endpoint.os="windows" and tgt.file.path contains "C:\\ProgramData\\PDQ\\PDQConnectAgent\\PDQConnectAgent.db-journal")
 ```
 

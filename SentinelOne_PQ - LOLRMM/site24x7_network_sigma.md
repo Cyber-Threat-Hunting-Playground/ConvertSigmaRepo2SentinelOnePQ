@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address="plus*.site24x7.cn" or url.address="plus*.site24x7.cn." or url.address="plus*.site24x7.com" or url.address="plus*.site24x7.com." or url.address="plus*.site24x7.eu" or url.address="plus*.site24x7.eu." or url.address="plus*.site24x7.in" or url.address="plus*.site24x7.in." or url.address="plus*.site24x7.net.au" or url.address="plus*.site24x7.net.au.") or (event.dns.request="plus*.site24x7.cn" or event.dns.request="plus*.site24x7.cn." or event.dns.request="plus*.site24x7.com" or event.dns.request="plus*.site24x7.com." or event.dns.request="plus*.site24x7.eu" or event.dns.request="plus*.site24x7.eu." or event.dns.request="plus*.site24x7.in" or event.dns.request="plus*.site24x7.in." or event.dns.request="plus*.site24x7.net.au" or event.dns.request="plus*.site24x7.net.au.")))
 ```
 

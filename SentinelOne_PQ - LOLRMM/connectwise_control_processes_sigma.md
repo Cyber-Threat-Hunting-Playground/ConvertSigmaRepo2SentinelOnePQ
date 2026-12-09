@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\connectwisechat-customer.exe" or src.process.image.path contains "\\connectwisecontrol.client.exe" or src.process.image.path contains "\\screenconnect.windowsclient.exe") or (tgt.process.image.path contains "\\connectwisechat-customer.exe" or tgt.process.image.path contains "\\connectwisecontrol.client.exe" or tgt.process.image.path contains "\\screenconnect.windowsclient.exe")))
 ```
 

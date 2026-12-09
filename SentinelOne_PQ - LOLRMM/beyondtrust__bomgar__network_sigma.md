@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".beyondtrustcloud.com" or url.address contains ".beyondtrustcloud.com." or url.address contains ".bomgarcloud.com" or url.address contains ".bomgarcloud.com." or url.address="bomgarcloud.com" or url.address="bomgarcloud.com.") or (event.dns.request contains ".beyondtrustcloud.com" or event.dns.request contains ".beyondtrustcloud.com." or event.dns.request contains ".bomgarcloud.com" or event.dns.request contains ".bomgarcloud.com." or event.dns.request="bomgarcloud.com" or event.dns.request="bomgarcloud.com.")))
 ```
 

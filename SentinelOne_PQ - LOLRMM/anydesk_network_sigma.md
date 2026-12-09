@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".boot.net.anydesk.com" or url.address contains ".boot.net.anydesk.com." or url.address="boot.net.anydesk.com" or url.address="boot.net.anydesk.com." or url.address="relay-*.net.anydesk.com" or url.address="relay-*.net.anydesk.com." or url.address contains ".net.anydesk.com" or url.address contains ".net.anydesk.com.") or (event.dns.request contains ".boot.net.anydesk.com" or event.dns.request contains ".boot.net.anydesk.com." or event.dns.request="boot.net.anydesk.com" or event.dns.request="boot.net.anydesk.com." or event.dns.request="relay-*.net.anydesk.com" or event.dns.request="relay-*.net.anydesk.com." or event.dns.request contains ".net.anydesk.com" or event.dns.request contains ".net.anydesk.com.")))
 ```
 

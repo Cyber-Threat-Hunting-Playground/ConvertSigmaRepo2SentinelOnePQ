@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 08:56:48):
+// Translated content (automatically translated on 09-12-2026 08:26:42):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\IvantiRemoteControl.exe" or src.process.image.path contains "\\ArcUI.exe" or src.process.image.path contains "\\AgentlessRC.exe") or (tgt.process.image.path contains "\\IvantiRemoteControl.exe" or tgt.process.image.path contains "\\ArcUI.exe" or tgt.process.image.path contains "\\AgentlessRC.exe")))
 ```
 
