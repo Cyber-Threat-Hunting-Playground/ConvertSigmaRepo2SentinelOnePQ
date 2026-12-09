@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 09:01:04):
+// Translated content (automatically translated on 09-12-2026 08:35:04):
 event.type="Process Creation" and (endpoint.os="linux" and ((tgt.process.image.path contains "/systemctl" and tgt.process.cmdline contains " mask") and (tgt.process.cmdline contains "suspend.target" or tgt.process.cmdline contains "hibernate.target" or tgt.process.cmdline contains "hybrid-sleep.target")))
 ```
 

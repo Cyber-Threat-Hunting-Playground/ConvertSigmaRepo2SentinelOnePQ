@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 09:01:04):
+// Translated content (automatically translated on 09-12-2026 08:35:04):
 event.type="Process Creation" and (endpoint.os="linux" and ((tgt.process.image.path contains "/file" and tgt.process.cmdline matches "(.){200,}") or (tgt.process.image.path contains "/ls" and tgt.process.cmdline contains "-R") or tgt.process.image.path contains "/find" or tgt.process.image.path contains "/tree" or tgt.process.image.path contains "/findmnt" or tgt.process.image.path contains "/mlocate"))
 ```
 

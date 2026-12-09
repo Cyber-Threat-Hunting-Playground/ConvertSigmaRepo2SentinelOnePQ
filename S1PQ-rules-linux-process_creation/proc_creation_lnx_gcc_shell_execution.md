@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 09:01:04):
+// Translated content (automatically translated on 09-12-2026 08:35:04):
 event.type="Process Creation" and (endpoint.os="linux" and (((tgt.process.image.path contains "/c89" or tgt.process.image.path contains "/c99" or tgt.process.image.path contains "/gcc") and tgt.process.cmdline contains "-wrapper") and (tgt.process.cmdline contains "/bin/bash,-s" or tgt.process.cmdline contains "/bin/dash,-s" or tgt.process.cmdline contains "/bin/fish,-s" or tgt.process.cmdline contains "/bin/sh,-s" or tgt.process.cmdline contains "/bin/zsh,-s")))
 ```
 
