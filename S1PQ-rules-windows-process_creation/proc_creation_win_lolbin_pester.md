@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 10:41:23):
+// Translated content (automatically translated on 09-12-2026 10:55:06):
 event.type="Process Creation" and (endpoint.os="windows" and (((src.process.image.path contains "\\powershell.exe" or src.process.image.path contains "\\pwsh.exe") and src.process.cmdline contains "\\WindowsPowerShell\\Modules\\Pester\\") and (src.process.cmdline contains "{ Invoke-Pester -EnableExit ;" or src.process.cmdline contains "{ Get-Help \"")))
 ```
 

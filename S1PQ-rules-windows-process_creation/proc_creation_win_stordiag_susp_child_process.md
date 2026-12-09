@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 10:41:23):
+// Translated content (automatically translated on 09-12-2026 10:55:06):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\stordiag.exe" and (tgt.process.image.path contains "\\schtasks.exe" or tgt.process.image.path contains "\\systeminfo.exe" or tgt.process.image.path contains "\\fltmc.exe")) and (not (src.process.image.path contains "c:\\windows\\system32\\" or src.process.image.path contains "c:\\windows\\syswow64\\"))))
 ```
 
