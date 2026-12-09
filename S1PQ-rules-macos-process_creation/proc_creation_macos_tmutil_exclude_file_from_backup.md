@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 08-12-2026 09:43:10):
+// Translated content (automatically translated on 09-12-2026 09:29:55):
 event.type="Process Creation" and (endpoint.os="osx" and ((tgt.process.image.path contains "/tmutil" or tgt.process.cmdline contains "tmutil") and tgt.process.cmdline contains "addexclusion"))
 ```
 
