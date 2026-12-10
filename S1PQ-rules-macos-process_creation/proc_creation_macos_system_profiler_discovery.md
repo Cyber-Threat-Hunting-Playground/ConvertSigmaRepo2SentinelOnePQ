@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 09:29:55):
+// Translated content (automatically translated on 10-12-2026 12:51:38):
 event.type="Process Creation" and (endpoint.os="osx" and ((tgt.process.image.path contains "/system_profiler" or tgt.process.cmdline contains "system_profiler") and (tgt.process.cmdline contains "SPApplicationsDataType" or tgt.process.cmdline contains "SPHardwareDataType" or tgt.process.cmdline contains "SPNetworkDataType" or tgt.process.cmdline contains "SPUSBDataType")))
 ```
 
