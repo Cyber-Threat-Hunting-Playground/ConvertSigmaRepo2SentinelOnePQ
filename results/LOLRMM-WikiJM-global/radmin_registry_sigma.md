@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 09:58:49):
+// Translated content (automatically translated on 10-12-2026 13:18:03):
 event.category="registry" and (endpoint.os="windows" and registry.keyPath contains "HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Radmin\\v3.0\\Server\\Parameters\\Radmin Security")
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 09:58:49):
+// Translated content (automatically translated on 10-12-2026 13:18:03):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "MEAgentHelper.exe" or src.process.image.path contains "MonitoringAgent.exe" or src.process.image.path contains "Site24x7WindowsAgentTrayIcon.exe" or src.process.image.path contains "Site24x7PluginAgent.exe"))
 ```
 

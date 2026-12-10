@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 09:58:49):
+// Translated content (automatically translated on 10-12-2026 13:18:03):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".spytech-web.com" or url.address contains "spyanywhere.com") or (event.dns.request contains ".spytech-web.com" or event.dns.request contains "spyanywhere.com")))
 ```
 
