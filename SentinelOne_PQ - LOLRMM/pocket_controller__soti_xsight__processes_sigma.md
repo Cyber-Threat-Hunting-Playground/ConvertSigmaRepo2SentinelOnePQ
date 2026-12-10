@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:26:42):
+// Translated content (automatically translated on 10-12-2026 11:57:18):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\pocketcontroller.exe" or src.process.image.path contains "\\wysebrowser.exe" or src.process.image.path contains "\\XSightService.exe") or (tgt.process.image.path contains "\\pocketcontroller.exe" or tgt.process.image.path contains "\\wysebrowser.exe" or tgt.process.image.path contains "\\XSightService.exe")))
 ```
 

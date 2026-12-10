@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:26:42):
+// Translated content (automatically translated on 10-12-2026 11:57:18):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".devtunnels.ms" or url.address contains ".devtunnels.ms." or url.address contains ".global.rel.tunnels.api.visualstudio.com" or url.address contains ".global.rel.tunnels.api.visualstudio.com." or url.address contains ".rel.tunnels.api.visualstudio.com" or url.address contains ".rel.tunnels.api.visualstudio.com." or url.address="global.rel.tunnels.api.visualstudio.com" or url.address="global.rel.tunnels.api.visualstudio.com.") or (event.dns.request contains ".devtunnels.ms" or event.dns.request contains ".devtunnels.ms." or event.dns.request contains ".global.rel.tunnels.api.visualstudio.com" or event.dns.request contains ".global.rel.tunnels.api.visualstudio.com." or event.dns.request contains ".rel.tunnels.api.visualstudio.com" or event.dns.request contains ".rel.tunnels.api.visualstudio.com." or event.dns.request="global.rel.tunnels.api.visualstudio.com" or event.dns.request="global.rel.tunnels.api.visualstudio.com.")))
 ```
 

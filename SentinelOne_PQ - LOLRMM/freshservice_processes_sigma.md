@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:26:42):
+// Translated content (automatically translated on 10-12-2026 11:57:18):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\Freshservice.DiscoveryProbe.ScanService.exe" or src.process.image.path contains "\\Freshservice.DiscoveryProbe.Window.exe" or src.process.image.path contains "\\plink.exe" or src.process.image.path contains "\\FSAgentService.exe" or src.process.image.path contains "\\FSAgentAutoUpdate.exe" or src.process.image.path contains "\\FSWmiScanner.exe") or (tgt.process.image.path contains "\\Freshservice.DiscoveryProbe.ScanService.exe" or tgt.process.image.path contains "\\Freshservice.DiscoveryProbe.Window.exe" or tgt.process.image.path contains "\\plink.exe" or tgt.process.image.path contains "\\FSAgentService.exe" or tgt.process.image.path contains "\\FSAgentAutoUpdate.exe" or tgt.process.image.path contains "\\FSWmiScanner.exe")))
 ```
 

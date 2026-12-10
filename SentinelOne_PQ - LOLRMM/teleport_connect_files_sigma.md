@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:26:42):
+// Translated content (automatically translated on 10-12-2026 11:57:18):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Program Files\\Teleport Connect\\Teleport Connect.exe" or tgt.file.path contains "C:\\Program Files\\Teleport Connect\\resources\\bin\\tsh.exe" or tgt.file.path contains "C:\\Users\*\\AppData\\Local\\Programs\\Teleport Connect\\Teleport Connect.exe" or tgt.file.path contains "C:\\Users\*\\AppData\\Local\\Programs\\Teleport Connect\\resources\\bin\\tsh.exe" or tgt.file.path contains "C:\\Users\*\\AppData\\Roaming\\Teleport Connect\\app_state.json" or tgt.file.path contains "C:\\Users\*\\AppData\\Roaming\\Teleport Connect\\app_config.json" or tgt.file.path contains "C:\\Users\*\\AppData\\Roaming\\Teleport Connect\\certs\\tshd.crt" or tgt.file.path contains "C:\\Users\*\\AppData\\Roaming\\Teleport Connect\\logs\*" or tgt.file.path contains "C:\\ProgramData\\TeleportConnectUpdater\*"))
 ```
 

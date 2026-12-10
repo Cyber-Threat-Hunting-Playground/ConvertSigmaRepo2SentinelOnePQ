@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:26:42):
+// Translated content (automatically translated on 10-12-2026 11:57:18):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\remote-it-installer.exe" or src.process.image.path contains "\\remote.it.exe" or src.process.image.path contains "\\remoteit.exe") or (tgt.process.image.path contains "\\remote-it-installer.exe" or tgt.process.image.path contains "\\remote.it.exe" or tgt.process.image.path contains "\\remoteit.exe")))
 ```
 

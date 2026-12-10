@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:26:42):
+// Translated content (automatically translated on 10-12-2026 11:57:18):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".zerotier.com" or url.address contains ".zerotier.com." or url.address="zerotier.com" or url.address="zerotier.com.") or (event.dns.request contains ".zerotier.com" or event.dns.request contains ".zerotier.com." or event.dns.request="zerotier.com" or event.dns.request="zerotier.com.")))
 ```
 
