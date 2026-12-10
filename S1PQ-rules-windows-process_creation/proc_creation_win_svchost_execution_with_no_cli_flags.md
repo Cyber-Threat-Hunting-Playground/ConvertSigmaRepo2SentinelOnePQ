@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 10:55:06):
+// Translated content (automatically translated on 10-12-2026 14:07:52):
 event.type="Process Creation" and (endpoint.os="windows" and (((tgt.process.cmdline contains "svchost.exe" or tgt.process.cmdline contains "svchost.exe " or tgt.process.cmdline contains "svchost.exe\"" or tgt.process.cmdline contains "svchost.exe\" ") and tgt.process.image.path contains "\\svchost.exe") and (not (((src.process.image.path contains "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\" or src.process.image.path contains "C:\\Program Files\\Windows Defender\\" or src.process.image.path contains "C:\\Program Files (x86)\\Windows Defender\\") and src.process.image.path contains "\\MsMpEng.exe") or ((src.process.image.path contains "C:\\Windows\\System32\\" or src.process.image.path contains "C:\\Windows\\SysWOW64\\") and (src.process.image.path contains "\\rpcnet.exe" or src.process.image.path contains "\\rpcnetp.exe"))))))
 ```
 
