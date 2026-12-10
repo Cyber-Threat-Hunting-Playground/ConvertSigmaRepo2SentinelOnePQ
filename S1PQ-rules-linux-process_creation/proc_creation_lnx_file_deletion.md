@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:35:04):
+// Translated content (automatically translated on 10-12-2026 12:03:27):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "/rm" or tgt.process.image.path contains "/shred" or tgt.process.image.path contains "/unlink"))
 ```
 

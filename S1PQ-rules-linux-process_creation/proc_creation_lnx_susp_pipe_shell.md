@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:35:04):
+// Translated content (automatically translated on 10-12-2026 12:03:27):
 event.type="Process Creation" and (endpoint.os="linux" and ((tgt.process.cmdline contains "/bin/bash -c " or tgt.process.cmdline contains "/bin/sh -c " or tgt.process.cmdline contains "bash -c " or tgt.process.cmdline contains "sh -c ") and ((tgt.process.cmdline contains "| \"/bin/bash" or tgt.process.cmdline contains "| \"/bin/sh" or tgt.process.cmdline contains "| /bin/bash" or tgt.process.cmdline contains "| /bin/sh" or tgt.process.cmdline contains "| bash " or tgt.process.cmdline contains "| sh " or tgt.process.cmdline contains "|\"/bin/bash" or tgt.process.cmdline contains "|\"/bin/sh" or tgt.process.cmdline contains "|/bin/bash" or tgt.process.cmdline contains "|/bin/sh" or tgt.process.cmdline contains "|bash " or tgt.process.cmdline contains "|sh ") or (tgt.process.cmdline contains " |sh" or tgt.process.cmdline contains "| bash" or tgt.process.cmdline contains "| bash\"" or tgt.process.cmdline contains "| sh" or tgt.process.cmdline contains "| sh\"" or tgt.process.cmdline contains "|bash" or tgt.process.cmdline contains "|bash\"" or tgt.process.cmdline contains "|sh\""))))
 ```
 
