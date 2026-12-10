@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 09-12-2026 08:20:16):
+// Translated content (automatically translated on 10-12-2026 11:53:25):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\action1_agent.exe" and tgt.process.image.path contains "\\Windows\\Action1\\package_downloads\\") or ((src.process.image.path contains "\\cmd.exe" or src.process.image.path contains "\\powershell.exe") and (src.process.cmdline contains "\\Action1\\scripts\\Run_Command_" or src.process.cmdline contains "\\Action1\\scripts\\Run_PowerShell_")) or tgt.process.image.path contains "\\agent1_remote.exe"))
 ```
 
