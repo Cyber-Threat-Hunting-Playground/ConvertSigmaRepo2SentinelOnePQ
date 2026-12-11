@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 12:03:27):
+// Translated content (automatically translated on 11-12-2026 12:49:16):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "/mount" and (tgt.process.cmdline contains "hidepid=2" and tgt.process.cmdline contains " -o ")))
 ```
 
