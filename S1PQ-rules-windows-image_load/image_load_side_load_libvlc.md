@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 12:50:30):
+// Translated content (automatically translated on 11-12-2026 13:32:26):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\libvlc.dll" and (not (module.path contains "C:\\Program Files (x86)\\VideoLAN\\VLC\\" or module.path contains "C:\\Program Files\\VideoLAN\\VLC\\"))))
 ```
 

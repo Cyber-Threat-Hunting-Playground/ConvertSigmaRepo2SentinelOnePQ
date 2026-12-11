@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 12:50:30):
+// Translated content (automatically translated on 11-12-2026 13:32:26):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\offreg.dll" and (not ((src.process.image.path contains "C:\\Windows\\System32\\" or src.process.image.path contains "C:\\Windows\\SysWOW64\\" or src.process.image.path contains "C:\\Windows\\WinSxS\\") or (src.process.image.path contains "C:\\Program Files\\" or src.process.image.path contains "C:\\Program Files (x86)\\") or (src.process.image.path contains "C:\\Users\\" and src.process.image.path contains "\\AppData\\Local\\Programs\\") or (src.process.image.path contains "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\" and src.process.image.path contains "\\MsMpEng.exe")))))
 ```
 

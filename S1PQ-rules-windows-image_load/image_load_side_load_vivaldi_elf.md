@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 12:50:30):
+// Translated content (automatically translated on 11-12-2026 13:32:26):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\vivaldi_elf.dll" and (not (src.process.image.path contains "\\Vivaldi\\Application\\vivaldi.exe" and module.path contains "\\Vivaldi\\Application\\"))))
 ```
 

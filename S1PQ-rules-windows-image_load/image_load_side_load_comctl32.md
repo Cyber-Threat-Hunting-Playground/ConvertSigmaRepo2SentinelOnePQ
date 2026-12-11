@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 12:50:30):
+// Translated content (automatically translated on 11-12-2026 13:32:26):
 event.type="Module Load" and (endpoint.os="windows" and ((module.path contains "C:\\Windows\\System32\\logonUI.exe.local\\" or module.path contains "C:\\Windows\\System32\\werFault.exe.local\\" or module.path contains "C:\\Windows\\System32\\consent.exe.local\\" or module.path contains "C:\\Windows\\System32\\narrator.exe.local\\" or module.path contains "C:\\windows\\system32\\wermgr.exe.local\\") and module.path contains "\\comctl32.dll"))
 ```
 
