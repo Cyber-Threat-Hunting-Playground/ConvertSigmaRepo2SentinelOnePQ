@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\gp3.exe" or src.process.image.path contains "\\gp4.exe" or src.process.image.path contains "\\gp5.exe") or (tgt.process.image.path contains "\\gp3.exe" or tgt.process.image.path contains "\\gp4.exe" or tgt.process.image.path contains "\\gp5.exe")))
 ```
 

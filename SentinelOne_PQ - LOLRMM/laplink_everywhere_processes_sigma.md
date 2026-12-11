@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\laplink.exe" or src.process.image.path="*\\laplink-everywhere-setup*.exe" or src.process.image.path contains "\\laplinkeverywhere.exe" or src.process.image.path contains "\\llrcservice.exe" or src.process.image.path contains "\\serverproxyservice.exe" or src.process.image.path contains "\\OOSysAgent.exe") or (tgt.process.image.path contains "\\laplink.exe" or tgt.process.image.path="*\\laplink-everywhere-setup*.exe" or tgt.process.image.path contains "\\laplinkeverywhere.exe" or tgt.process.image.path contains "\\llrcservice.exe" or tgt.process.image.path contains "\\serverproxyservice.exe" or tgt.process.image.path contains "\\OOSysAgent.exe")))
 ```
 

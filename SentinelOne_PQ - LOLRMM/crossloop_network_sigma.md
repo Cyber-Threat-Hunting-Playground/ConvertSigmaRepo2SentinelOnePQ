@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".crossloop.com" or url.address contains ".crossloop.com." or url.address contains ".crossloop.en.softonic.com" or url.address contains ".crossloop.en.softonic.com." or url.address="crossloop.en.softonic.com" or url.address="crossloop.en.softonic.com.") or (event.dns.request contains ".crossloop.com" or event.dns.request contains ".crossloop.com." or event.dns.request contains ".crossloop.en.softonic.com" or event.dns.request contains ".crossloop.en.softonic.com." or event.dns.request="crossloop.en.softonic.com" or event.dns.request="crossloop.en.softonic.com.")))
 ```
 

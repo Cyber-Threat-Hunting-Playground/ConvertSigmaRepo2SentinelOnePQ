@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "\\RG-Supervision\\RG_Supervision.exe" or tgt.file.path contains "\\AppData\\Local\\Temp\\rgsupv\\cache\\prepared"))
 ```
 

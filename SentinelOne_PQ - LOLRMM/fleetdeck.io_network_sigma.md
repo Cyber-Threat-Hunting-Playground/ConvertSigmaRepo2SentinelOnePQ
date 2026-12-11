@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".agentmqtt.fleetdeck.io" or url.address contains ".agentmqtt.fleetdeck.io." or url.address contains ".checkip.zmazonaws.com" or url.address contains ".checkip.zmazonaws.com." or url.address contains ".fleetdeck.io" or url.address contains ".fleetdeck.io." or url.address="agentmqtt.fleetdeck.io" or url.address="agentmqtt.fleetdeck.io." or url.address="checkip.zmazonaws.com" or url.address="checkip.zmazonaws.com." or url.address="fleetdeck.io" or url.address="fleetdeck.io.") or (event.dns.request contains ".agentmqtt.fleetdeck.io" or event.dns.request contains ".agentmqtt.fleetdeck.io." or event.dns.request contains ".checkip.zmazonaws.com" or event.dns.request contains ".checkip.zmazonaws.com." or event.dns.request contains ".fleetdeck.io" or event.dns.request contains ".fleetdeck.io." or event.dns.request="agentmqtt.fleetdeck.io" or event.dns.request="agentmqtt.fleetdeck.io." or event.dns.request="checkip.zmazonaws.com" or event.dns.request="checkip.zmazonaws.com." or event.dns.request="fleetdeck.io" or event.dns.request="fleetdeck.io.")))
 ```
 

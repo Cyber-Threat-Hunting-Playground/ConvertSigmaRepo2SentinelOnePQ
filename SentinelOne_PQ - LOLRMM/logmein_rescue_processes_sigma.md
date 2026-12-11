@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\support-logmeinrescue*.exe" or src.process.image.path contains "\\support-logmeinrescue.exe" or src.process.image.path contains "\\lmi_rescue.exe" or src.process.image.path contains "\\lmi_rescue_srv.exe") or (tgt.process.image.path="*\\support-logmeinrescue*.exe" or tgt.process.image.path contains "\\support-logmeinrescue.exe" or tgt.process.image.path contains "\\lmi_rescue.exe" or tgt.process.image.path contains "\\lmi_rescue_srv.exe")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\AppData\\Roaming\\Microsoft\\DeviceSync\\svchost.exe" or src.process.image.path="*\\ovd_*.exe" or src.process.image.path contains "\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\svchost.exe" or src.process.image.path contains "\\AppData\\Roaming\\Overlord\\agent.exe" or src.process.image.path="*\\svchost-windows-amd64-*.exe" or src.process.image.path="*\\agent-windows-amd64-*.exe") or (tgt.process.image.path contains "\\AppData\\Roaming\\Microsoft\\DeviceSync\\svchost.exe" or tgt.process.image.path="*\\ovd_*.exe" or tgt.process.image.path contains "\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\svchost.exe" or tgt.process.image.path contains "\\AppData\\Roaming\\Overlord\\agent.exe" or tgt.process.image.path="*\\svchost-windows-amd64-*.exe" or tgt.process.image.path="*\\agent-windows-amd64-*.exe")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 11:57:18):
+// Translated content (automatically translated on 11-12-2026 12:42:24):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\SolarWinds-Dameware-DRS*.exe" or src.process.image.path="*\\DameWare Mini Remote Control*.exe" or src.process.image.path="*\\dntus*.exe" or src.process.image.path contains "\\dwrcs.exe" or src.process.image.path contains "\\dwrcst.exe" or src.process.image.path contains "\\DameWare Remote Support.exe" or src.process.image.path="*\\SolarWinds-Dameware-MRC*.exe") or (tgt.process.image.path="*\\SolarWinds-Dameware-DRS*.exe" or tgt.process.image.path="*\\DameWare Mini Remote Control*.exe" or tgt.process.image.path="*\\dntus*.exe" or tgt.process.image.path contains "\\dwrcs.exe" or tgt.process.image.path contains "\\dwrcst.exe" or tgt.process.image.path contains "\\DameWare Remote Support.exe" or tgt.process.image.path="*\\SolarWinds-Dameware-MRC*.exe")))
 ```
 
