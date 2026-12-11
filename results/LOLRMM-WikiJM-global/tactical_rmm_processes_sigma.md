@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 13:18:03):
+// Translated content (automatically translated on 11-12-2026 13:54:55):
 event.type="Process Creation" and (endpoint.os="windows" and src.process.image.path contains "tacticalrmm.exe")
 ```
 
