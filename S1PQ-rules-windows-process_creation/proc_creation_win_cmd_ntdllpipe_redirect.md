@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 14:07:52):
+// Translated content (automatically translated on 11-12-2026 14:43:22):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "type %windir%\\system32\\ntdll.dll" or tgt.process.cmdline contains "type %systemroot%\\system32\\ntdll.dll" or tgt.process.cmdline contains "type c:\\windows\\system32\\ntdll.dll" or tgt.process.cmdline contains "\\ntdll.dll > \\\\.\\pipe\\"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 14:07:52):
+// Translated content (automatically translated on 11-12-2026 14:43:22):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\ITSMService.exe" and tgt.process.image.path contains "\\ssh-shellhost.exe" and tgt.process.cmdline contains "--pty") and (tgt.process.cmdline contains "bash" or tgt.process.cmdline contains "cmd" or tgt.process.cmdline contains "powershell" or tgt.process.cmdline contains "pwsh")))
 ```
 

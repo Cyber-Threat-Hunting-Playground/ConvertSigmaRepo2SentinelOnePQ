@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 14:07:52):
+// Translated content (automatically translated on 11-12-2026 14:43:22):
 event.type="Process Creation" and (endpoint.os="windows" and (((tgt.process.image.path contains "\\gpg.exe" or tgt.process.image.path contains "\\gpg2.exe") or tgt.process.displayName="GnuPG’s OpenPGP tool") and (tgt.process.cmdline contains " -c " and tgt.process.cmdline contains "passphrase")))
 ```
 

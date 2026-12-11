@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 14:07:52):
+// Translated content (automatically translated on 11-12-2026 14:43:22):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains ":\\Windows\\Sysnative\\" or tgt.process.image.path contains ":\\Windows\\Sysnative\\") and (not ((tgt.process.image.path contains "C:\\Windows\\Microsoft.NET\\Framework64\\v" or tgt.process.image.path contains "C:\\Windows\\Microsoft.NET\\Framework\\v" or tgt.process.image.path contains "C:\\Windows\\Microsoft.NET\\FrameworkArm\\v" or tgt.process.image.path contains "C:\\Windows\\Microsoft.NET\\FrameworkArm64\\v") and tgt.process.image.path contains "\\ngen.exe" and tgt.process.cmdline contains "install")) and (not (tgt.process.cmdline contains "\"C:\\Windows\\sysnative\\cmd.exe\"" and tgt.process.cmdline contains "\\xampp\\" and tgt.process.cmdline contains "\\catalina_start.bat"))))
 ```
 
