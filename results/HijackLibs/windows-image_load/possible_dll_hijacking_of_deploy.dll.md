@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 10-12-2026 13:33:29):
+// Translated content (automatically translated on 11-12-2026 14:03:43):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\deploy.dll" and (not (module.path="c:\\program files\\Java\\*\\bin\\*" or module.path="c:\\program files (x86)\\Java\\*\\bin\\*"))))
 ```
 
