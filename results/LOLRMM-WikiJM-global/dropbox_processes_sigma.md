@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 13:54:55):
+// Translated content (automatically translated on 12-12-2026 13:52:54):
 event.type="Process Creation" and (endpoint.os="windows" and src.process.image.path contains "\\Dropbox.exe")
 ```
 
