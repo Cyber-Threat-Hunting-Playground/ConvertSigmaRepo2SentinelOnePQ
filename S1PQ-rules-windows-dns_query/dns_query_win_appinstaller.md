@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 14:40:39):
+// Translated content (automatically translated on 12-12-2026 14:29:51):
 event.category="dns" and (endpoint.os="windows" and (src.process.image.path contains "C:\\Program Files\\WindowsApps\\Microsoft.DesktopAppInstaller_" and src.process.image.path contains "\\AppInstaller.exe"))
 ```
 

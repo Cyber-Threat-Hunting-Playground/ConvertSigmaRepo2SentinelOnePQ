@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 14:40:39):
+// Translated content (automatically translated on 12-12-2026 14:29:51):
 event.category="dns" and (endpoint.os="windows" and (event.dns.request="update.onelaunch.com" and src.process.image.path contains "\\OneLaunch.exe"))
 ```
 
