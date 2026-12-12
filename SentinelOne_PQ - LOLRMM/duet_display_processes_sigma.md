@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 12:42:24):
+// Translated content (automatically translated on 12-12-2026 12:52:53):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\duet.exe" or src.process.image.path contains "\\DuetSetup.exe" or src.process.image.path contains "\\DuetDisp.exe") or (tgt.process.image.path contains "\\duet.exe" or tgt.process.image.path contains "\\DuetSetup.exe" or tgt.process.image.path contains "\\DuetDisp.exe")))
 ```
 

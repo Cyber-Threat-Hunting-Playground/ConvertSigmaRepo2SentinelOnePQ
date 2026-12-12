@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 12:42:24):
+// Translated content (automatically translated on 12-12-2026 12:52:53):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".rport.io" or url.address contains ".rport.io." or url.address="rport.io" or url.address="rport.io.") or (event.dns.request contains ".rport.io" or event.dns.request contains ".rport.io." or event.dns.request="rport.io" or event.dns.request="rport.io.")))
 ```
 

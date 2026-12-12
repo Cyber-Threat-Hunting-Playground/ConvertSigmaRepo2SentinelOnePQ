@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 12:42:24):
+// Translated content (automatically translated on 12-12-2026 12:52:53):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKCU\\Software\\99ac595d-36d0-5122-a860-22a3443073cb" or registry.keyPath contains "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\99ac595d-36d0-5122-a860-22a3443073cb"))
 ```
 

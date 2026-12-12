@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 12:42:24):
+// Translated content (automatically translated on 12-12-2026 12:52:53):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".basecamp.com" or url.address contains ".basecamp.com." or url.address="basecamp.com" or url.address="basecamp.com.") or (event.dns.request contains ".basecamp.com" or event.dns.request contains ".basecamp.com." or event.dns.request="basecamp.com" or event.dns.request="basecamp.com.")))
 ```
 
