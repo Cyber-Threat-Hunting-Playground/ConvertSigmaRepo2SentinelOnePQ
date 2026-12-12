@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 13:32:26):
+// Translated content (automatically translated on 12-12-2026 13:34:05):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\mfdetours.dll" and (not module.path contains ":\\Program Files (x86)\\Windows Kits\\10\\bin\\")))
 ```
 

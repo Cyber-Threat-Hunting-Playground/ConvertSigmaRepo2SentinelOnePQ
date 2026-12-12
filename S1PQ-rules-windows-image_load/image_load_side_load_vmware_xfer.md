@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 11-12-2026 13:32:26):
+// Translated content (automatically translated on 12-12-2026 13:34:05):
 event.type="Module Load" and (endpoint.os="windows" and ((src.process.image.path contains "\\VMwareXferlogs.exe" and module.path contains "\\glib-2.0.dll") and (not module.path contains "C:\\Program Files\\VMware\\")))
 ```
 
