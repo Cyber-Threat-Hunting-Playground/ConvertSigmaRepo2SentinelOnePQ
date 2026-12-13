@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 12-12-2026 13:59:57):
+// Translated content (automatically translated on 13-12-2026 12:11:53):
 event.type="Module Load" and (endpoint.os="windows" and module.path contains "\\microsoft.ui.xaml.xamltypeinfo.dll")
 ```
 
