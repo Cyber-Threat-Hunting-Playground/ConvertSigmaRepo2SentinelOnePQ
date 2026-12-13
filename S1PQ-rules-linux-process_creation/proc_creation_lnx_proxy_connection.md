@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 12-12-2026 12:58:19):
+// Translated content (automatically translated on 13-12-2026 10:49:08):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.cmdline contains "http_proxy=" or tgt.process.cmdline contains "https_proxy="))
 ```
 
