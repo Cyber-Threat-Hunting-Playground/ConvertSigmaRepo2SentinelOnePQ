@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 12-12-2026 14:31:27):
+// Translated content (automatically translated on 13-12-2026 12:59:48):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "Offline_Winpwn" or tgt.process.cmdline contains "WinPwn " or tgt.process.cmdline contains "WinPwn.exe" or tgt.process.cmdline contains "WinPwn.ps1"))
 ```
 

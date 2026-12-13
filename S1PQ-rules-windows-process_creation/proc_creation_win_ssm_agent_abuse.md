@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 12-12-2026 14:31:27):
+// Translated content (automatically translated on 13-12-2026 12:59:48):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\amazon-ssm-agent.exe" and (tgt.process.cmdline contains "-register " and tgt.process.cmdline contains "-code " and tgt.process.cmdline contains "-id " and tgt.process.cmdline contains "-region ")))
 ```
 
