@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 12-12-2026 12:52:53):
+// Translated content (automatically translated on 13-12-2026 10:42:06):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKCU\\Software\\Microsoft\\Terminal Server Client\\Default" or registry.keyPath contains "HKCU\\Software\\Microsoft\\Terminal Server Client\\Servers"))
 ```
 

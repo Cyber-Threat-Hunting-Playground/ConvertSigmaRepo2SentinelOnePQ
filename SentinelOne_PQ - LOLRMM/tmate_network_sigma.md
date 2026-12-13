@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 12-12-2026 12:52:53):
+// Translated content (automatically translated on 13-12-2026 10:42:06):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".tmate.io" or url.address contains ".tmate.io." or url.address="tmate.io" or url.address="tmate.io.") or (event.dns.request contains ".tmate.io" or event.dns.request contains ".tmate.io." or event.dns.request="tmate.io" or event.dns.request="tmate.io.")))
 ```
 
