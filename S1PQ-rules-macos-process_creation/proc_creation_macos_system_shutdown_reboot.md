@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 12-12-2026 13:35:05):
+// Translated content (automatically translated on 13-12-2026 11:32:55):
 event.type="Process Creation" and (endpoint.os="osx" and (tgt.process.image.path contains "/shutdown" or tgt.process.image.path contains "/reboot" or tgt.process.image.path contains "/halt"))
 ```
 
