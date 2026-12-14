@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 13-12-2026 10:42:06):
+// Translated content (automatically translated on 14-12-2026 11:26:53):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\OpenDesk-RMM-Agent.exe" or tgt.process.image.path contains "\\OpenDesk-RMM-Agent.exe"))
 ```
 

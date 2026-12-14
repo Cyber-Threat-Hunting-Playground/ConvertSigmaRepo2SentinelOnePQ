@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 13-12-2026 10:42:06):
+// Translated content (automatically translated on 14-12-2026 11:26:53):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".ivanti.com" or url.address contains ".ivanti.com." or url.address contains ".ivanticloud.com" or url.address contains ".ivanticloud.com." or url.address="ivanti.com" or url.address="ivanti.com.") or (event.dns.request contains ".ivanti.com" or event.dns.request contains ".ivanti.com." or event.dns.request contains ".ivanticloud.com" or event.dns.request contains ".ivanticloud.com." or event.dns.request="ivanti.com" or event.dns.request="ivanti.com.")))
 ```
 
