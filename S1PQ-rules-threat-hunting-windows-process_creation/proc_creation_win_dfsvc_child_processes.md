@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 13-12-2026 10:37:07):
+// Translated content (automatically translated on 14-12-2026 11:20:43):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\dfsvc.exe" and tgt.process.image.path contains "\\AppData\\Local\\Apps\\2.0\\"))
 ```
 
