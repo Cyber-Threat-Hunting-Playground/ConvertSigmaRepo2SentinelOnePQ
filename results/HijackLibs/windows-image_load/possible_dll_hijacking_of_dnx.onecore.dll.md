@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 13-12-2026 12:11:53):
+// Translated content (automatically translated on 14-12-2026 12:59:42):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\dnx.onecore.dll" and (not (module.path contains "c:\\program files\\Microsoft Web Tools\\DNX\\" or module.path contains "c:\\program files (x86)\\Microsoft Web Tools\\DNX\\" or module.path="C:\\Users\\*\\.dnx\\runtimes\\*\\bin\\*"))))
 ```
 

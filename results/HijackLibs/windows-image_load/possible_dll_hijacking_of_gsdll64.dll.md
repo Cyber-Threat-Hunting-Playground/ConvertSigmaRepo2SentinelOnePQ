@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 13-12-2026 12:11:53):
+// Translated content (automatically translated on 14-12-2026 12:59:42):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\gsdll64.dll" and (not (module.path="c:\\program files\\gs\\gs*\\bin\\*" or module.path="c:\\program files (x86)\\gs\\gs*\\bin\\*"))))
 ```
 
