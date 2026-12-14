@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 13-12-2026 12:59:48):
+// Translated content (automatically translated on 14-12-2026 13:40:03):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\tshark.exe" and tgt.process.cmdline contains "-i") or tgt.process.image.path contains "\\windump.exe"))
 ```
 
