@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 13:40:03):
+// Translated content (automatically translated on 15-12-2026 19:17:30):
 event.type="Process Creation" and (endpoint.os="windows" and (((tgt.process.cmdline contains "localgroup " and tgt.process.cmdline contains " /add") or (tgt.process.cmdline contains "Add-LocalGroupMember " and tgt.process.cmdline contains " -Group ")) and (tgt.process.cmdline contains "Group Policy Creator Owners" or tgt.process.cmdline contains "Schema Admins")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 13:40:03):
+// Translated content (automatically translated on 15-12-2026 19:17:30):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains " /lockscreenurl:" and (not (tgt.process.cmdline contains ".jpg" or tgt.process.cmdline contains ".jpeg" or tgt.process.cmdline contains ".png"))) or (tgt.process.cmdline contains "reg delete" and tgt.process.cmdline contains "\\PersonalizationCSP")))
 ```
 

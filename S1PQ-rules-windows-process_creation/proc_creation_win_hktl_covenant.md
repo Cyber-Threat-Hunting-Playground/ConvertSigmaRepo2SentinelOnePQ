@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 13:40:03):
-event.type="Process Creation" and (endpoint.os="windows" and (((tgt.process.cmdline contains "-Sta" and tgt.process.cmdline contains "-Nop" and tgt.process.cmdline contains "-Window" and tgt.process.cmdline contains "Hidden") and (tgt.process.cmdline contains "-Command" or tgt.process.cmdline contains "-EncodedCommand")) or (tgt.process.cmdline contains "sv o (New-Object IO.MemorySteam);sv d " or tgt.process.cmdline contains "mshta file.hta" or tgt.process.cmdline contains "GruntHTTP" or tgt.process.cmdline contains "-EncodedCommand cwB2ACAAbwAgA")))
+// Translated content (automatically translated on 15-12-2026 19:17:30):
+event.type="Process Creation" and (endpoint.os="windows" and (((tgt.process.cmdline contains "-Sta" and tgt.process.cmdline contains "-Nop" and tgt.process.cmdline contains "-Window" and tgt.process.cmdline contains "Hidden") and (tgt.process.cmdline contains "-Command" or tgt.process.cmdline contains "-EncodedCommand")) or (tgt.process.cmdline contains "sv o (New-Object IO.MemoryStream);sv d " or tgt.process.cmdline contains "mshta file.hta" or tgt.process.cmdline contains "GruntHTTP" or tgt.process.cmdline contains "-EncodedCommand cwB2ACAAbwAgA")))
 ```
 
 
@@ -12,9 +12,10 @@ status: test
 description: Detects suspicious command lines used in Covenant luanchers
 references:
     - https://specterops.io/blog/2020/06/04/covenant-v0-5/
+    - https://github.com/cobbr/Covenant/blob/5decc3ccfab04e6e881ed00c9de649740dac8ad1/Covenant/Models/Launchers/PowerShellLauncher.cs
 author: Florian Roth (Nextron Systems), Jonhnathan Ribeiro, oscd.community
 date: 2020-06-04
-modified: 2023-02-21
+modified: 2026-12-15
 tags:
     - attack.execution
     - attack.stealth
@@ -35,7 +36,7 @@ detection:
             - '-EncodedCommand'
     selection_2:
         CommandLine|contains:
-            - 'sv o (New-Object IO.MemorySteam);sv d '
+            - 'sv o (New-Object IO.MemoryStream);sv d '
             - 'mshta file.hta'
             - 'GruntHTTP'
             - '-EncodedCommand cwB2ACAAbwAgA'
