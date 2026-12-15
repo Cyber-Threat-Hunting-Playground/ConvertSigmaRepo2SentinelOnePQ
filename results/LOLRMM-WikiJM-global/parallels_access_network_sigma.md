@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 12:45:15):
+// Translated content (automatically translated on 15-12-2026 18:36:30):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".parallels.com" or url.address contains "parallels.com/products/ras/try") or (event.dns.request contains ".parallels.com" or event.dns.request contains "parallels.com/products/ras/try")))
 ```
 
