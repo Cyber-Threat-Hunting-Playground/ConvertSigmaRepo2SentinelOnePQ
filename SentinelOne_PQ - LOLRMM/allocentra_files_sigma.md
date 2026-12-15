@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 11:26:53):
+// Translated content (automatically translated on 15-12-2026 17:30:43):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "\\allocentra\\agent\\allocentra-agent.exe" or tgt.file.path contains "\\allocentra-update.bat"))
 ```
 

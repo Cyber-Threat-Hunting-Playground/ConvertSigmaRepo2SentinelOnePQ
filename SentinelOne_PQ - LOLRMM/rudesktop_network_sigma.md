@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 11:26:53):
+// Translated content (automatically translated on 15-12-2026 17:30:43):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".rudesktop.ru" or url.address contains ".rudesktop.ru." or url.address="rudesktop.ru" or url.address="rudesktop.ru.") or (event.dns.request contains ".rudesktop.ru" or event.dns.request contains ".rudesktop.ru." or event.dns.request="rudesktop.ru" or event.dns.request="rudesktop.ru.")))
 ```
 

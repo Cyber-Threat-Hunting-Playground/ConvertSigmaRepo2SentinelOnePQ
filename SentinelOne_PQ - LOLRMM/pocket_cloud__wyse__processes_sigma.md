@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 11:26:53):
+// Translated content (automatically translated on 15-12-2026 17:30:43):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\pocketcloud*.exe" or src.process.image.path contains "\\pocketcloudservice.exe") or (tgt.process.image.path="*\\pocketcloud*.exe" or tgt.process.image.path contains "\\pocketcloudservice.exe")))
 ```
 

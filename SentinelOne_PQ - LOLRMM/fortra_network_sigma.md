@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 11:26:53):
+// Translated content (automatically translated on 15-12-2026 17:30:43):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".fortra.com" or url.address contains ".fortra.com." or url.address="fortra.com" or url.address="fortra.com.") or (event.dns.request contains ".fortra.com" or event.dns.request contains ".fortra.com." or event.dns.request="fortra.com" or event.dns.request="fortra.com.")))
 ```
 
