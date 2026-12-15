@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 12:17:54):
+// Translated content (automatically translated on 15-12-2026 18:09:53):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\wwlib.dll" and (not ((src.process.image.path contains "C:\\Program Files (x86)\\Microsoft Office\\" or src.process.image.path contains "C:\\Program Files\\Microsoft Office\\") and src.process.image.path contains "\\winword.exe" and (module.path contains "C:\\Program Files (x86)\\Microsoft Office\\" or module.path contains "C:\\Program Files\\Microsoft Office\\")))))
 ```
 
