@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 12:59:42):
+// Translated content (automatically translated on 15-12-2026 18:49:42):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\hpqhvsei.dll" and (not (module.path contains "c:\\program files\\HP\\" or module.path contains "c:\\program files (x86)\\HP\\"))))
 ```
 
