@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 11:20:43):
-event.type="Process Creation" and (endpoint.os="windows" and (((src.process.image.path="*\\7z*.exe" and tgt.process.cmdline="*\\AppData\\local\\temp\\7z*\\*") or (src.process.image.path contains "\\winrar.exe" and tgt.process.cmdline="*\\AppData\\local\\temp\\rar*\\*") or (src.process.image.path contains "\\explorer.exe" and (tgt.process.cmdline contains "\\AppData\\local\\temp\*.rar\\" or tgt.process.cmdline contains "\\AppData\\local\\temp\*.zip\\"))) and ((tgt.process.image.path contains "\\cscript.exe" or tgt.process.image.path contains "\\mshta.exe" or tgt.process.image.path contains "\\powershell.exe" or tgt.process.image.path contains "\\pwsh.exe" or tgt.process.image.path contains "\\wscript.exe") and (tgt.process.cmdline contains ".hta" or tgt.process.cmdline contains ".js" or tgt.process.cmdline contains ".jse" or tgt.process.cmdline contains ".ps1" or tgt.process.cmdline contains ".vbe" or tgt.process.cmdline contains ".vbs" or tgt.process.cmdline contains ".wsf" or tgt.process.cmdline contains ".wsh"))))
+// Translated content (automatically translated on 15-12-2026 17:24:07):
+event.type="Process Creation" and (endpoint.os="windows" and (((src.process.image.path="*\\7z*.exe" and tgt.process.cmdline="*\\AppData\\local\\temp\\7z*\\*") or (src.process.image.path contains "\\winrar.exe" and tgt.process.cmdline="*\\AppData\\local\\temp\\rar*\\*") or (src.process.image.path contains "\\explorer.exe" and (tgt.process.cmdline="*\\AppData\\local\\temp\\*.rar\\*" or tgt.process.cmdline="*\\AppData\\local\\temp\\*.zip\\*"))) and ((tgt.process.image.path contains "\\cscript.exe" or tgt.process.image.path contains "\\mshta.exe" or tgt.process.image.path contains "\\powershell.exe" or tgt.process.image.path contains "\\pwsh.exe" or tgt.process.image.path contains "\\wscript.exe") and (tgt.process.cmdline contains ".hta" or tgt.process.cmdline contains ".js" or tgt.process.cmdline contains ".jse" or tgt.process.cmdline contains ".ps1" or tgt.process.cmdline contains ".vbe" or tgt.process.cmdline contains ".vbs" or tgt.process.cmdline contains ".wsf" or tgt.process.cmdline contains ".wsh"))))
 ```
 
 
@@ -23,7 +23,7 @@ references:
     - https://app.any.run/tasks/fa99cedc-9d2f-4115-a08e-291429ce3692
 author: '@kostastsale'
 date: 2023-02-15
-modified: 2024-08-13
+modified: 2026-12-15
 tags:
     - attack.execution
     - attack.t1059
@@ -41,8 +41,8 @@ detection:
     selection_parent_explorer:
         ParentImage|endswith: '\explorer.exe'
         CommandLine|contains:
-            - '\AppData\local\temp\*.rar\'
-            - '\AppData\local\temp\*.zip\'
+            - '\\AppData\\local\\temp\\*.rar\\'
+            - '\\AppData\\local\\temp\\*.zip\\'
     selection_child:
         Image|endswith:
             - '\cscript.exe'
