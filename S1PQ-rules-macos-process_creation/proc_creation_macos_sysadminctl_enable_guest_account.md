@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 14-12-2026 12:18:47):
+// Translated content (automatically translated on 15-12-2026 18:11:01):
 event.type="Process Creation" and (endpoint.os="osx" and (tgt.process.image.path contains "/sysadminctl" and (tgt.process.cmdline contains " -guestAccount" and tgt.process.cmdline contains " on")))
 ```
 
