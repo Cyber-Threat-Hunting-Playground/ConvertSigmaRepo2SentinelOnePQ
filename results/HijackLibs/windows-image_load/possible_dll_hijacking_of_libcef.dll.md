@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 18:49:42):
+// Translated content (automatically translated on 16-12-2026 11:17:35):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\libcef.dll" and (not (module.path contains "c:\\program files\\NVIDIA Corporation\\NVIDIA GeForce Experience\\" or module.path contains "c:\\program files (x86)\\NVIDIA Corporation\\NVIDIA GeForce Experience\\"))))
 ```
 
