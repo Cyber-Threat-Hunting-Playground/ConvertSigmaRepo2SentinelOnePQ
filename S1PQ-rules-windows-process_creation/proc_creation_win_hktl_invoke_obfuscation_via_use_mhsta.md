@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 19:17:30):
+// Translated content (automatically translated on 16-12-2026 11:36:10):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "set" and tgt.process.cmdline contains "&&" and tgt.process.cmdline contains "mshta" and tgt.process.cmdline contains "vbscript:createobject" and tgt.process.cmdline contains ".run" and tgt.process.cmdline contains "(window.close)"))
 ```
 

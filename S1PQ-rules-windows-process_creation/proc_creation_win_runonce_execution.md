@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 19:17:30):
+// Translated content (automatically translated on 16-12-2026 11:36:10):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\runonce.exe" or tgt.process.displayName="Run Once Wrapper") and (tgt.process.cmdline contains "/AlternateShellStartup" or tgt.process.cmdline contains "/r")))
 ```
 
