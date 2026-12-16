@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 17:30:43):
+// Translated content (automatically translated on 16-12-2026 10:30:37):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKLM\\SOFTWARE\\Policies\\Teleport\\TeleportConnect" or registry.keyPath contains "HKCU\\SOFTWARE\\Policies\\Teleport\\TeleportConnect"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 17:30:43):
+// Translated content (automatically translated on 16-12-2026 10:30:37):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKLM\\SOFTWARE\\Veyon Solutions" or registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\VeyonService"))
 ```
 

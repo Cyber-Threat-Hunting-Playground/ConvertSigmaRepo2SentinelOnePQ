@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 17:30:43):
+// Translated content (automatically translated on 16-12-2026 10:30:37):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\psexec.exe" or src.process.image.path contains "\\psexec64.exe" or src.process.image.path contains "\\psexecsvc.exe") or (tgt.process.image.path contains "\\psexec.exe" or tgt.process.image.path contains "\\psexec64.exe" or tgt.process.image.path contains "\\psexecsvc.exe")))
 ```
 

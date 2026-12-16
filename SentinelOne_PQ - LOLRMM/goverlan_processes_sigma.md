@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 17:30:43):
+// Translated content (automatically translated on 16-12-2026 10:30:37):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\goverrmc.exe" or src.process.image.path="*\\govsrv*.exe" or src.process.image.path contains "\\GovAgentInstallHelper.exe" or src.process.image.path contains "\\GovAgentx64.exe" or src.process.image.path contains "\\GovReachClient.exe" or src.process.image.path contains "\\GovSrv.exe") or (tgt.process.image.path contains "\\goverrmc.exe" or tgt.process.image.path="*\\govsrv*.exe" or tgt.process.image.path contains "\\GovAgentInstallHelper.exe" or tgt.process.image.path contains "\\GovAgentx64.exe" or tgt.process.image.path contains "\\GovReachClient.exe" or tgt.process.image.path contains "\\GovSrv.exe")))
 ```
 

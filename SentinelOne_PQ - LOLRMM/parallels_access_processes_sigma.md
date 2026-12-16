@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 17:30:43):
+// Translated content (automatically translated on 16-12-2026 10:30:37):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\parallelsaccess-*.exe" or src.process.image.path contains "\\TSClient.exe" or src.process.image.path contains "\\prl_deskctl_agent.exe" or src.process.image.path contains "\\prl_deskctl_wizard.exe" or src.process.image.path contains "\\prl_pm_service.exe") or (tgt.process.image.path="*\\parallelsaccess-*.exe" or tgt.process.image.path contains "\\TSClient.exe" or tgt.process.image.path contains "\\prl_deskctl_agent.exe" or tgt.process.image.path contains "\\prl_deskctl_wizard.exe" or tgt.process.image.path contains "\\prl_pm_service.exe")))
 ```
 

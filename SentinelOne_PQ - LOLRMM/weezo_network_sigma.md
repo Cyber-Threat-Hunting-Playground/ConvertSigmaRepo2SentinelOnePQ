@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 17:30:43):
+// Translated content (automatically translated on 16-12-2026 10:30:37):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".weezo.en.softonic.com" or url.address contains ".weezo.en.softonic.com." or url.address contains ".weezo.me" or url.address contains ".weezo.me." or url.address contains ".weezo.net" or url.address contains ".weezo.net." or url.address="weezo.en.softonic.com" or url.address="weezo.en.softonic.com." or url.address="weezo.net" or url.address="weezo.net.") or (event.dns.request contains ".weezo.en.softonic.com" or event.dns.request contains ".weezo.en.softonic.com." or event.dns.request contains ".weezo.me" or event.dns.request contains ".weezo.me." or event.dns.request contains ".weezo.net" or event.dns.request contains ".weezo.net." or event.dns.request="weezo.en.softonic.com" or event.dns.request="weezo.en.softonic.com." or event.dns.request="weezo.net" or event.dns.request="weezo.net.")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 15-12-2026 17:30:43):
+// Translated content (automatically translated on 16-12-2026 10:30:37):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".api.splashtop.com" or url.address contains ".api.splashtop.com." or url.address contains ".api.splashtop.eu" or url.address contains ".api.splashtop.eu." or url.address contains ".relay.splashtop.com" or url.address contains ".relay.splashtop.com." or url.address contains ".splashtop.com" or url.address contains ".splashtop.com." or url.address="splashtop.com" or url.address="splashtop.com.") or (event.dns.request contains ".api.splashtop.com" or event.dns.request contains ".api.splashtop.com." or event.dns.request contains ".api.splashtop.eu" or event.dns.request contains ".api.splashtop.eu." or event.dns.request contains ".relay.splashtop.com" or event.dns.request contains ".relay.splashtop.com." or event.dns.request contains ".splashtop.com" or event.dns.request contains ".splashtop.com." or event.dns.request="splashtop.com" or event.dns.request="splashtop.com.")))
 ```
 
