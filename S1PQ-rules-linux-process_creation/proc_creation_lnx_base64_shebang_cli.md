@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:35:35):
+// Translated content (automatically translated on 17-12-2026 03:54:51):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.cmdline contains "IyEvYmluL2Jhc2" or tgt.process.cmdline contains "IyEvYmluL2Rhc2" or tgt.process.cmdline contains "IyEvYmluL3pza" or tgt.process.cmdline contains "IyEvYmluL2Zpc2" or tgt.process.cmdline contains "IyEvYmluL3No"))
 ```
 
