@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 11:17:35):
+// Translated content (automatically translated on 17-12-2026 05:00:04):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\calibre-launcher.dll" and (not (module.path contains "c:\\program files\\Calibre2\\" or module.path contains "c:\\program files (x86)\\Calibre2\\"))))
 ```
 
