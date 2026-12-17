@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 11:10:47):
+// Translated content (automatically translated on 17-12-2026 04:52:02):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "TaniumClient.exe" or src.process.image.path contains "TaniumCX.exe" or src.process.image.path contains "TaniumExecWrapper.exe" or src.process.image.path contains "TaniumFileInfo.exe" or src.process.image.path contains "TPowerShell.exe"))
 ```
 
