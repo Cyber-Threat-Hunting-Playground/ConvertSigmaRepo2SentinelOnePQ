@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".client-api.aweray.com" or url.address contains ".client-api.aweray.com." or url.address="asapi*.aweray.net" or url.address="asapi*.aweray.net." or url.address="client-api.aweray.com" or url.address="client-api.aweray.com.") or (event.dns.request contains ".client-api.aweray.com" or event.dns.request contains ".client-api.aweray.com." or event.dns.request="asapi*.aweray.net" or event.dns.request="asapi*.aweray.net." or event.dns.request="client-api.aweray.com" or event.dns.request="client-api.aweray.com.")))
 ```
 

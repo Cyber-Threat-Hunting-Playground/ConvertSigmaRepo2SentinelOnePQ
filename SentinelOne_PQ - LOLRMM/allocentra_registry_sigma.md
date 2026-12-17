@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKLM\\SOFTWARE\\Allocentra\\Agent" or registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\AllocentraAgent"))
 ```
 

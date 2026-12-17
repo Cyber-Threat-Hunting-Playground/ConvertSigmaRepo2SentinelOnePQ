@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\ddsystem.exe" or src.process.image.path contains "\\dd.exe" or src.process.image.path contains "\\distant-desktop.exe") or (tgt.process.image.path contains "\\ddsystem.exe" or tgt.process.image.path contains "\\dd.exe" or tgt.process.image.path contains "\\distant-desktop.exe")))
 ```
 

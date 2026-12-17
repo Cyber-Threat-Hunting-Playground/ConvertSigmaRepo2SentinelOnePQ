@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\NetLock_RMM_Agent_Installer.exe" or src.process.image.path contains "\\NetLock_RMM_User_Process.exe" or src.process.image.path contains "\\NetLock_RMM_User_UAC.exe") or (tgt.process.image.path contains "\\NetLock_RMM_Agent_Installer.exe" or tgt.process.image.path contains "\\NetLock_RMM_User_Process.exe" or tgt.process.image.path contains "\\NetLock_RMM_User_UAC.exe")))
 ```
 

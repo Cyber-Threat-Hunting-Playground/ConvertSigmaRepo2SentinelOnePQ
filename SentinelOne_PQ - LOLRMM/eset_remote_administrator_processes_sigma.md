@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\era.exe" or src.process.image.path contains "\\einstaller.exe" or src.process.image.path="*\\ezhelp*.exe" or src.process.image.path contains "\\eratool.exe" or src.process.image.path contains "\\ERAAgent.exe") or (tgt.process.image.path contains "\\era.exe" or tgt.process.image.path contains "\\einstaller.exe" or tgt.process.image.path="*\\ezhelp*.exe" or tgt.process.image.path contains "\\eratool.exe" or tgt.process.image.path contains "\\ERAAgent.exe")))
 ```
 

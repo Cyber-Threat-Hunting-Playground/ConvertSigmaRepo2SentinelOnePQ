@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\winvnc*.exe" or src.process.image.path contains "\\vncserver.exe" or src.process.image.path contains "\\winwvc.exe" or src.process.image.path contains "\\winvncsc.exe" or src.process.image.path contains "\\vncserverui.exe" or src.process.image.path contains "\\vncviewer.exe" or src.process.image.path contains "\\winvnc.exe") or (tgt.process.image.path="*\\winvnc*.exe" or tgt.process.image.path contains "\\vncserver.exe" or tgt.process.image.path contains "\\winwvc.exe" or tgt.process.image.path contains "\\winvncsc.exe" or tgt.process.image.path contains "\\vncserverui.exe" or tgt.process.image.path contains "\\vncviewer.exe" or tgt.process.image.path contains "\\winvnc.exe")))
 ```
 

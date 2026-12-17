@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".guacamole.apache.org" or url.address contains ".guacamole.apache.org." or url.address="guacamole.apache.org" or url.address="guacamole.apache.org.") or (event.dns.request contains ".guacamole.apache.org" or event.dns.request contains ".guacamole.apache.org." or event.dns.request="guacamole.apache.org" or event.dns.request="guacamole.apache.org.")))
 ```
 

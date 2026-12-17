@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 16-12-2026 10:30:37):
+// Translated content (automatically translated on 17-12-2026 03:50:17):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".dataplicity.com" or url.address contains ".dataplicity.com." or url.address contains ".wormhole.dataplicity.com" or url.address contains ".wormhole.dataplicity.com." or url.address contains ".www.dataplicity.com" or url.address contains ".www.dataplicity.com." or url.address="dataplicity.com" or url.address="dataplicity.com." or url.address="www.dataplicity.com" or url.address="www.dataplicity.com.") or (event.dns.request contains ".dataplicity.com" or event.dns.request contains ".dataplicity.com." or event.dns.request contains ".wormhole.dataplicity.com" or event.dns.request contains ".wormhole.dataplicity.com." or event.dns.request contains ".www.dataplicity.com" or event.dns.request contains ".www.dataplicity.com." or event.dns.request="dataplicity.com" or event.dns.request="dataplicity.com." or event.dns.request="www.dataplicity.com" or event.dns.request="www.dataplicity.com.")))
 ```
 
