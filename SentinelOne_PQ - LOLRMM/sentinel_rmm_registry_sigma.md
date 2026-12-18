@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 03:50:17):
+// Translated content (automatically translated on 18-12-2026 03:04:59):
 event.category="registry" and (endpoint.os="windows" and registry.keyPath contains "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\SentinelAgent")
 ```
 

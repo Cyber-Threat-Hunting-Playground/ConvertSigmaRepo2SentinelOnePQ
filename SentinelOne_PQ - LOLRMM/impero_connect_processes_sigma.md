@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 03:50:17):
+// Translated content (automatically translated on 18-12-2026 03:04:59):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\ImperoClientSVC.exe" or tgt.process.image.path contains "\\ImperoClientSVC.exe"))
 ```
 

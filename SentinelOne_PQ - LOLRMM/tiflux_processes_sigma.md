@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 03:50:17):
+// Translated content (automatically translated on 18-12-2026 03:04:59):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\TiService.exe" or src.process.image.path contains "\\TiUpdateService.exe" or src.process.image.path contains "\\si.exe" or src.process.image.path contains "\\TiAgent.exe") or (tgt.process.image.path contains "\\TiService.exe" or tgt.process.image.path contains "\\TiUpdateService.exe" or tgt.process.image.path contains "\\si.exe" or tgt.process.image.path contains "\\TiAgent.exe")))
 ```
 

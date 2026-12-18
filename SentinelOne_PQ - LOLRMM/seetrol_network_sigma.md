@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 03:50:17):
+// Translated content (automatically translated on 18-12-2026 03:04:59):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".seetrol.co.kr" or url.address contains ".seetrol.co.kr." or url.address="seetrol.co.kr" or url.address="seetrol.co.kr.") or (event.dns.request contains ".seetrol.co.kr" or event.dns.request contains ".seetrol.co.kr." or event.dns.request="seetrol.co.kr" or event.dns.request="seetrol.co.kr.")))
 ```
 
