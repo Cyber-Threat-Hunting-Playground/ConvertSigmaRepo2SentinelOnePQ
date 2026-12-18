@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 04:41:14):
+// Translated content (automatically translated on 18-12-2026 03:57:32):
 (event.category in ("dns","url","ip")) and (endpoint.os="linux" and (src.process.image.path contains "/bin/bash" and (not (dst.ip.address in ("127.0.0.1","0.0.0.0")))))
 ```
 
