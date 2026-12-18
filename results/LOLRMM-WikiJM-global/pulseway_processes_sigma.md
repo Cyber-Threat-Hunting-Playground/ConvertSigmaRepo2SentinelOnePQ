@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 04:52:02):
+// Translated content (automatically translated on 18-12-2026 04:11:38):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "PCMonitorManager.exe" or src.process.image.path contains "pcmonitorsrv.exe"))
 ```
 
