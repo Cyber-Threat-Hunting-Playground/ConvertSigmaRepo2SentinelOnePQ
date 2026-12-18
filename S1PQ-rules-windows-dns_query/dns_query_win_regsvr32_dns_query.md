@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 05:29:38):
+// Translated content (automatically translated on 18-12-2026 04:54:59):
 event.category="dns" and (endpoint.os="windows" and src.process.image.path contains "\\regsvr32.exe")
 ```
 
