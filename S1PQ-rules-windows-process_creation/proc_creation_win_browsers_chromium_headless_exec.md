@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 05:31:03):
+// Translated content (automatically translated on 18-12-2026 04:56:48):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\brave.exe" or tgt.process.image.path contains "\\chrome.exe" or tgt.process.image.path contains "\\msedge.exe" or tgt.process.image.path contains "\\opera.exe" or tgt.process.image.path contains "\\vivaldi.exe") and tgt.process.cmdline contains "--headless"))
 ```
 

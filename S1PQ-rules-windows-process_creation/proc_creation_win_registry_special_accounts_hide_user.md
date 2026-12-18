@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 17-12-2026 05:31:03):
+// Translated content (automatically translated on 18-12-2026 04:56:48):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\reg.exe" and (tgt.process.cmdline contains "\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\SpecialAccounts\\UserList" and tgt.process.cmdline contains "add" and tgt.process.cmdline contains "/v" and tgt.process.cmdline contains "/d 0")))
 ```
 
