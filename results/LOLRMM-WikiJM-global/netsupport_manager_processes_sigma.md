@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 04:11:38):
+// Translated content (automatically translated on 19-12-2026 04:06:13):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "pcictlui.exe" or src.process.image.path contains "client32.exe" or src.process.image.path contains "pcicfgui.exe"))
 ```
 

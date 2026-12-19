@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 04:11:38):
+// Translated content (automatically translated on 19-12-2026 04:06:13):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "rdp.exe" or src.process.image.path="*Pilixo_Installer*.exe"))
 ```
 
