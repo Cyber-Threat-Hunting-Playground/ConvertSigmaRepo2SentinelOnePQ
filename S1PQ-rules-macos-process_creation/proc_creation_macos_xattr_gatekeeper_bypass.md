@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 03:51:10):
+// Translated content (automatically translated on 19-12-2026 03:46:40):
 event.type="Process Creation" and (endpoint.os="osx" and (tgt.process.image.path contains "/xattr" and (tgt.process.cmdline contains "-d" and tgt.process.cmdline contains "com.apple.quarantine")))
 ```
 
