@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 03:04:59):
+// Translated content (automatically translated on 19-12-2026 02:59:28):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Program Files (x86)\\N-able Technologies\\Windows Agent\\bin\\agent.exe" or tgt.file.path contains "C:\\Program Files (x86)\\Msp Agent\\msp-agent-core.exe"))
 ```
 

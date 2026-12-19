@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 03:04:59):
+// Translated content (automatically translated on 19-12-2026 02:59:28):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\helpwire.exe" or src.process.image.path contains "\\HelpWire Quick.exe") or (tgt.process.image.path contains "\\helpwire.exe" or tgt.process.image.path contains "\\HelpWire Quick.exe")))
 ```
 

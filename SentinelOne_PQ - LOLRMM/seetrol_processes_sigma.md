@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 03:04:59):
+// Translated content (automatically translated on 19-12-2026 02:59:28):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\seetrolcenter.exe" or src.process.image.path contains "\\seetrolclient.exe" or src.process.image.path contains "\\seetrolmyservice.exe" or src.process.image.path contains "\\seetrolremote.exe" or src.process.image.path contains "\\seetrolsetting.exe") or (tgt.process.image.path contains "\\seetrolcenter.exe" or tgt.process.image.path contains "\\seetrolclient.exe" or tgt.process.image.path contains "\\seetrolmyservice.exe" or tgt.process.image.path contains "\\seetrolremote.exe" or tgt.process.image.path contains "\\seetrolsetting.exe")))
 ```
 
