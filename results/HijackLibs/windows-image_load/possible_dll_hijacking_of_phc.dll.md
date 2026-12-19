@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 04:27:04):
+// Translated content (automatically translated on 19-12-2026 04:20:57):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\phc.dll" and (not module.path="c:\\users\\*\\appdata\\roaming\\Foxit Software\\Classic\\Addon\\Foxit PDF Editor\\plugins\\*")))
 ```
 
