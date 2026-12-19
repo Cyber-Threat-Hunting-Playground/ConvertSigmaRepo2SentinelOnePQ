@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 18-12-2026 03:13:14):
+// Translated content (automatically translated on 19-12-2026 03:06:37):
 event.type="Process Creation" and (endpoint.os="linux" and tgt.process.image.path contains "/doas")
 ```
 
