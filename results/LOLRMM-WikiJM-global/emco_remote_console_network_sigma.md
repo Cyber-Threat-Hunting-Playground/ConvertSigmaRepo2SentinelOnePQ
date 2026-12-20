@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 04:06:13):
+// Translated content (automatically translated on 20-12-2026 03:52:49):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains "user_managed" or url.address contains "emcosoftware.com") or (event.dns.request contains "user_managed" or event.dns.request contains "emcosoftware.com")))
 ```
 
