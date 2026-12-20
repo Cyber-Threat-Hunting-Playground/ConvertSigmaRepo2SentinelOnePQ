@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 04:20:57):
+// Translated content (automatically translated on 20-12-2026 04:01:02):
 event.type="Module Load" and (endpoint.os="windows" and module.path contains "\\dsp_bridge_x64.dll")
 ```
 
