@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 04:49:29):
+// Translated content (automatically translated on 20-12-2026 04:38:43):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\runonce.exe" and src.process.image.path contains "\\rundll32.exe" and (src.process.cmdline contains "setupapi.dll" and src.process.cmdline contains "InstallHinfSection")))
 ```
 

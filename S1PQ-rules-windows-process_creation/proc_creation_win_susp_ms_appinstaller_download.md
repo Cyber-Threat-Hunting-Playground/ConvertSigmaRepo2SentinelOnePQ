@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 04:49:29):
-event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline="*ms-appinstaller://*source=*" and tgt.process.cmdline contains "http"))
+// Translated content (automatically translated on 20-12-2026 04:38:43):
+event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "ms-appinstaller://?source=" and tgt.process.cmdline contains "http"))
 ```
 
 
@@ -19,6 +19,7 @@ references:
     - https://lolbas-project.github.io/lolbas/Binaries/AppInstaller/
 author: Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel
 date: 2023-11-09
+modified: 2026-12-18
 tags:
     - attack.execution
     - attack.stealth
@@ -29,7 +30,7 @@ logsource:
 detection:
     selection:
         CommandLine|contains|all:
-            - 'ms-appinstaller://?source='
+            - 'ms-appinstaller://\?source='
             - 'http'
     condition: selection
 falsepositives:
