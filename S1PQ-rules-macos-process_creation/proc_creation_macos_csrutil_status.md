@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 03:46:40):
+// Translated content (automatically translated on 20-12-2026 03:33:40):
 event.type="Process Creation" and (endpoint.os="osx" and (tgt.process.image.path contains "/csrutil" and tgt.process.cmdline contains "status"))
 ```
 
