@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 02:59:28):
+// Translated content (automatically translated on 20-12-2026 02:45:04):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\ITAgentRMMSender.exe" or src.process.image.path contains "\\ITAgentRMMSenderSL.exe" or src.process.image.path contains "\\ITAgentRMMSenderUpdater.exe") or (tgt.process.image.path contains "\\ITAgentRMMSender.exe" or tgt.process.image.path contains "\\ITAgentRMMSenderSL.exe" or tgt.process.image.path contains "\\ITAgentRMMSenderUpdater.exe")))
 ```
 

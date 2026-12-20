@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 02:59:28):
+// Translated content (automatically translated on 20-12-2026 02:45:04):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "C:\\Program Files\\Monitic\\agent.exe" or src.process.image.path contains "\\amon.exe") or (tgt.process.image.path contains "C:\\Program Files\\Monitic\\agent.exe" or tgt.process.image.path contains "\\amon.exe")))
 ```
 

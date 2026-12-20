@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 02:59:28):
+// Translated content (automatically translated on 20-12-2026 02:45:04):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".remotepulse.io" or url.address contains ".remotepulse.io." or url.address contains ".www.remotepulse.io" or url.address contains ".www.remotepulse.io." or url.address="remotepulse.io" or url.address="remotepulse.io." or url.address="www.remotepulse.io" or url.address="www.remotepulse.io.") or (event.dns.request contains ".remotepulse.io" or event.dns.request contains ".remotepulse.io." or event.dns.request contains ".www.remotepulse.io" or event.dns.request contains ".www.remotepulse.io." or event.dns.request="remotepulse.io" or event.dns.request="remotepulse.io." or event.dns.request="www.remotepulse.io" or event.dns.request="www.remotepulse.io.")))
 ```
 

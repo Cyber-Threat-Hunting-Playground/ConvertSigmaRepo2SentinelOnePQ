@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 02:59:28):
+// Translated content (automatically translated on 20-12-2026 02:45:04):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".distantdesktop.com" or url.address contains ".distantdesktop.com." or url.address contains ".signalserver.xyz" or url.address contains ".signalserver.xyz." or url.address="signalserver.xyz" or url.address="signalserver.xyz.") or (event.dns.request contains ".distantdesktop.com" or event.dns.request contains ".distantdesktop.com." or event.dns.request contains ".signalserver.xyz" or event.dns.request contains ".signalserver.xyz." or event.dns.request="signalserver.xyz" or event.dns.request="signalserver.xyz.")))
 ```
 

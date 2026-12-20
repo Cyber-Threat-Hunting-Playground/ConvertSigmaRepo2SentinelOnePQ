@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 02:59:28):
+// Translated content (automatically translated on 20-12-2026 02:45:04):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".client.oray.net" or url.address contains ".client.oray.net." or url.address contains ".sunlogin.oray.com" or url.address contains ".sunlogin.oray.com." or url.address="client.oray.net" or url.address="client.oray.net." or url.address="sunlogin.oray.com" or url.address="sunlogin.oray.com.") or (event.dns.request contains ".client.oray.net" or event.dns.request contains ".client.oray.net." or event.dns.request contains ".sunlogin.oray.com" or event.dns.request contains ".sunlogin.oray.com." or event.dns.request="client.oray.net" or event.dns.request="client.oray.net." or event.dns.request="sunlogin.oray.com" or event.dns.request="sunlogin.oray.com.")))
 ```
 
