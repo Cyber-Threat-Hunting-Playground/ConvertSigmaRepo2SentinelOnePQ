@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 03:06:37):
+// Translated content (automatically translated on 20-12-2026 02:51:13):
 event.type="Process Creation" and (endpoint.os="linux" and tgt.process.cmdline matches "-(W|R)\\s?(\\s|"|')([0-9a-fA-F]{2}\\s?){2,20}(\\s|"|')")
 ```
 

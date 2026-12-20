@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 19-12-2026 03:06:37):
+// Translated content (automatically translated on 20-12-2026 02:51:13):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "/esxcli" and tgt.process.cmdline contains "system" and (tgt.process.cmdline contains " permission " and tgt.process.cmdline contains " set" and tgt.process.cmdline contains "Admin")))
 ```
 
