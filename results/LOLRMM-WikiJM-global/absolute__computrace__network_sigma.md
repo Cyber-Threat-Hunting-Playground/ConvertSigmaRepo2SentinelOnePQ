@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 03:52:49):
+// Translated content (automatically translated on 21-12-2026 04:17:37):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains "search.namequery.com" or url.address contains "server.absolute.com") or (event.dns.request contains "search.namequery.com" or event.dns.request contains "server.absolute.com")))
 ```
 

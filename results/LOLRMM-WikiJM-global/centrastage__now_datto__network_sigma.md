@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 03:52:49):
+// Translated content (automatically translated on 21-12-2026 04:17:37):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".rmm.datto.com" or url.address contains "cc.centrastage.net" or url.address contains "datto.com/au/products/rmm/") or (event.dns.request contains ".rmm.datto.com" or event.dns.request contains "cc.centrastage.net" or event.dns.request contains "datto.com/au/products/rmm/")))
 ```
 
