@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 02:45:04):
+// Translated content (automatically translated on 21-12-2026 03:00:08):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".cloud.nsecsoft.com" or url.address contains ".cloud.nsecsoft.com." or url.address="cloud.nsecsoft.com" or url.address="cloud.nsecsoft.com.") or (event.dns.request contains ".cloud.nsecsoft.com" or event.dns.request contains ".cloud.nsecsoft.com." or event.dns.request="cloud.nsecsoft.com" or event.dns.request="cloud.nsecsoft.com.")))
 ```
 

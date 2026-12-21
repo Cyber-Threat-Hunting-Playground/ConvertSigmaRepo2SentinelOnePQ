@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 02:45:04):
+// Translated content (automatically translated on 21-12-2026 03:00:08):
 event.type="Process Creation" and (endpoint.os="windows" and src.process.image.path contains "\\airexplorer.exe")
 ```
 
