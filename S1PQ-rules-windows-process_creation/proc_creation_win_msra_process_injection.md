@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 04:38:43):
+// Translated content (automatically translated on 21-12-2026 05:05:38):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\msra.exe" and (src.process.cmdline contains "msra.exe" or src.process.cmdline contains "msra.exe " or src.process.cmdline contains "msra.exe\"" or src.process.cmdline contains "msra.exe\" ") and (tgt.process.image.path contains "\\arp.exe" or tgt.process.image.path contains "\\cmd.exe" or tgt.process.image.path contains "\\net.exe" or tgt.process.image.path contains "\\netstat.exe" or tgt.process.image.path contains "\\nslookup.exe" or tgt.process.image.path contains "\\route.exe" or tgt.process.image.path contains "\\schtasks.exe" or tgt.process.image.path contains "\\whoami.exe")))
 ```
 

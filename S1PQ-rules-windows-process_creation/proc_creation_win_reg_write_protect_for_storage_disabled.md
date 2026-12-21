@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 04:38:43):
+// Translated content (automatically translated on 21-12-2026 05:05:38):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "\\System\\CurrentControlSet\\Control" and tgt.process.cmdline contains "Write Protection" and tgt.process.cmdline contains "0" and tgt.process.cmdline contains "storage"))
 ```
 
