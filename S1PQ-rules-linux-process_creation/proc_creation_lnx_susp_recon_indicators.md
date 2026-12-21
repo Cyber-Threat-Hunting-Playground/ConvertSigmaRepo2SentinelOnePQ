@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 02:51:13):
+// Translated content (automatically translated on 21-12-2026 03:08:21):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.cmdline contains " -name .htpasswd" or tgt.process.cmdline contains " -perm -4000 "))
 ```
 
