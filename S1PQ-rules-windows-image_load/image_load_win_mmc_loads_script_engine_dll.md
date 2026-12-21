@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 20-12-2026 03:32:22):
+// Translated content (automatically translated on 21-12-2026 03:51:32):
 event.type="Module Load" and (endpoint.os="windows" and (src.process.image.path contains "\\mmc.exe" and (module.path contains "\\vbscript.dll" or module.path contains "\\jscript.dll" or module.path contains "\\jscript9.dll")))
 ```
 
