@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 04:34:28):
+// Translated content (automatically translated on 22-12-2026 05:53:58):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\libglib-2.0-0.dll" and (not (module.path contains "c:\\program files\\Wireshark\\" or module.path contains "c:\\program files (x86)\\Wireshark\\"))))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 04:34:28):
+// Translated content (automatically translated on 22-12-2026 05:53:58):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\opcservices.dll" and (not (module.path contains "c:\\windows\\system32\\" or module.path contains "c:\\windows\\syswow64\\"))))
 ```
 
