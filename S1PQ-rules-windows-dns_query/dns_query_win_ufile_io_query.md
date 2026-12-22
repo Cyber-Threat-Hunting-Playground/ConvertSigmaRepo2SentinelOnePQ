@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 05:02:44):
+// Translated content (automatically translated on 22-12-2026 06:21:32):
 event.category="dns" and (endpoint.os="windows" and event.dns.request contains "ufile.io")
 ```
 
