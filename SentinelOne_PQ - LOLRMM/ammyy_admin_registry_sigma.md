@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 03:00:08):
+// Translated content (automatically translated on 22-12-2026 04:46:09):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKU\\.DEFAULT\\Software\\Ammyy\\Admin" or registry.keyPath contains "HKLM\\SYSTEM\\ControlSet001\\Control\\SafeBoot\\Network\\AmmyyAdmin"))
 ```
 

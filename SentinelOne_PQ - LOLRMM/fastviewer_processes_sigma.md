@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 03:00:08):
+// Translated content (automatically translated on 22-12-2026 04:46:09):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\fastclient.exe" or src.process.image.path contains "\\fastmaster.exe" or src.process.image.path contains "\\FastViewer.exe") or (tgt.process.image.path contains "\\fastclient.exe" or tgt.process.image.path contains "\\fastmaster.exe" or tgt.process.image.path contains "\\FastViewer.exe")))
 ```
 
