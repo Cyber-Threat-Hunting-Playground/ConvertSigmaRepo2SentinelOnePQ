@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 02:56:58):
+// Translated content (automatically translated on 22-12-2026 04:42:00):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\curl.exe" or tgt.process.displayName="The curl executable") and (tgt.process.cmdline contains " -O" or tgt.process.cmdline contains "--remote-name" or tgt.process.cmdline contains "--output")))
 ```
 

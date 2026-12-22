@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 02:56:58):
+// Translated content (automatically translated on 22-12-2026 04:42:00):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\AVCore.exe" and src.process.cmdline contains "AVCore.exe\" -d" and tgt.process.image.path contains "\\cmd.exe"))
 ```
 

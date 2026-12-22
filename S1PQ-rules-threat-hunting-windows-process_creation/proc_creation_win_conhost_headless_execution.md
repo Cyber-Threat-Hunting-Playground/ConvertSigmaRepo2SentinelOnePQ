@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 02:56:58):
+// Translated content (automatically translated on 22-12-2026 04:42:00):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\conhost.exe" and src.process.cmdline contains "--headless"))
 ```
 
