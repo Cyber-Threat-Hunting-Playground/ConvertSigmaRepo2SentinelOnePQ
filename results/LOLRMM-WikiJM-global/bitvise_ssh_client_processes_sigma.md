@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 04:17:37):
+// Translated content (automatically translated on 22-12-2026 05:45:44):
 event.type="Process Creation" and (endpoint.os="windows" and src.process.image.path contains "\\BvSshClient-Inst.exe")
 ```
 

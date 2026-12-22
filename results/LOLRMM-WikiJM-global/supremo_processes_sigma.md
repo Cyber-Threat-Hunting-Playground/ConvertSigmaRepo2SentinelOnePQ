@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 21-12-2026 04:17:37):
+// Translated content (automatically translated on 22-12-2026 05:45:44):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "supremo.exe" or src.process.image.path contains "supremoservice.exe" or src.process.image.path contains "supremosystem.exe" or src.process.image.path contains "supremohelper.exe"))
 ```
 
