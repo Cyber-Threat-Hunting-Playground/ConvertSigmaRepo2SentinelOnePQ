@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 06:23:32):
+// Translated content (automatically translated on 23-12-2026 05:43:12):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\netscan.exe" or tgt.process.displayName="Network Scanner" or tgt.process.displayName="Application for scanning networks"))
 ```
 
