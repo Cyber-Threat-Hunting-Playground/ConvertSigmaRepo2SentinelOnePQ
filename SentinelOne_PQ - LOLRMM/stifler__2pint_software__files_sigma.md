@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 04:46:09):
+// Translated content (automatically translated on 23-12-2026 03:56:52):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "StifleR.ClientApp.exe" or tgt.file.path contains "StifleR.ClientApp.exe.Config" or tgt.file.path contains "C:\\Program Files\\2Pint Software\\StifleR Client\\TwoPint.ConfigEditor.Wpf\\TwoPint.ConfigEditor.Wpf.exe"))
 ```
 

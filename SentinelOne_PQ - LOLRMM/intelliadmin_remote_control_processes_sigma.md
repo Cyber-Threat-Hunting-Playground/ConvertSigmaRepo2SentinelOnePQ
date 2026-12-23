@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 04:46:09):
+// Translated content (automatically translated on 23-12-2026 03:56:52):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\iadmin.exe" or src.process.image.path contains "\\intelliadmin.exe" or src.process.image.path contains "\\agent32.exe" or src.process.image.path contains "\\agent64.exe" or src.process.image.path contains "\\agent_setup_5.exe") or (tgt.process.image.path contains "\\iadmin.exe" or tgt.process.image.path contains "\\intelliadmin.exe" or tgt.process.image.path contains "\\agent32.exe" or tgt.process.image.path contains "\\agent64.exe" or tgt.process.image.path contains "\\agent_setup_5.exe")))
 ```
 

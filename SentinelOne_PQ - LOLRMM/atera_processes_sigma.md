@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 04:46:09):
+// Translated content (automatically translated on 23-12-2026 03:56:52):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\AgentPackageNetworkDiscovery.exe" or src.process.image.path contains "\\AgentPackageTaskScheduler.exe" or src.process.image.path contains "\\AteraAgent.exe" or src.process.image.path contains "\\atera_agent.exe" or src.process.image.path contains "\\syncrosetup.exe") or (tgt.process.image.path contains "\\AgentPackageNetworkDiscovery.exe" or tgt.process.image.path contains "\\AgentPackageTaskScheduler.exe" or tgt.process.image.path contains "\\AteraAgent.exe" or tgt.process.image.path contains "\\atera_agent.exe" or tgt.process.image.path contains "\\syncrosetup.exe")))
 ```
 

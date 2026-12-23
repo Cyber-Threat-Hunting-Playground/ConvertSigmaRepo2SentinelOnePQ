@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 04:46:09):
+// Translated content (automatically translated on 23-12-2026 03:56:52):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\RDConsole.exe" or src.process.image.path contains "\\RocketRemoteDesktop_Setup.exe") or (tgt.process.image.path contains "\\RDConsole.exe" or tgt.process.image.path contains "\\RocketRemoteDesktop_Setup.exe")))
 ```
 

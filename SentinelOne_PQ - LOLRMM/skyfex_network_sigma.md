@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 04:46:09):
+// Translated content (automatically translated on 23-12-2026 03:56:52):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".deskroll.com" or url.address contains ".deskroll.com." or url.address contains ".skyfex.com" or url.address contains ".skyfex.com." or url.address="deskroll.com" or url.address="deskroll.com." or url.address="skyfex.com" or url.address="skyfex.com.") or (event.dns.request contains ".deskroll.com" or event.dns.request contains ".deskroll.com." or event.dns.request contains ".skyfex.com" or event.dns.request contains ".skyfex.com." or event.dns.request="deskroll.com" or event.dns.request="deskroll.com." or event.dns.request="skyfex.com" or event.dns.request="skyfex.com.")))
 ```
 
