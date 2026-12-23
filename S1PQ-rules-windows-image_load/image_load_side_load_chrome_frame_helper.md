@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 05:26:20):
+// Translated content (automatically translated on 23-12-2026 04:41:37):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\chrome_frame_helper.dll" and (not (module.path contains "C:\\Program Files\\Google\\Chrome\\Application\\" or module.path contains "C:\\Program Files (x86)\\Google\\Chrome\\Application\\")) and (not module.path contains "\\AppData\\local\\Google\\Chrome\\Application\\")))
 ```
 
