@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 22-12-2026 05:45:44):
+// Translated content (automatically translated on 23-12-2026 04:58:50):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "pcvisit.exe" or src.process.image.path contains "pcvisit_client.exe" or src.process.image.path contains "pcvisit-easysupport.exe" or src.process.image.path contains "pcvisit_service_client.exe"))
 ```
 
