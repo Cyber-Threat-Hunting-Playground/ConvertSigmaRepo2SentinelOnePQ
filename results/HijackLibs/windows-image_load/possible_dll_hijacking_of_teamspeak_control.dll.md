@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 05:11:48):
+// Translated content (automatically translated on 24-12-2026 05:18:05):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\teamspeak_control.dll" and (not (module.path contains "c:\\program files\\Common Files\\Overwolf\\Teamspeak\\" or module.path contains "c:\\program files (x86)\\Common Files\\Overwolf\\Teamspeak\\"))))
 ```
 
