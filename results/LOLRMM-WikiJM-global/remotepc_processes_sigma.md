@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 04:58:50):
+// Translated content (automatically translated on 24-12-2026 05:05:33):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "remotepcservice.exe" or src.process.image.path contains "RemotePC.exe" or src.process.image.path contains "remotepchost.exe" or src.process.image.path contains "rpcsuite.exe" or src.process.image.path contains "\\RemotePCService.exe" or src.process.image.path contains "RemotePCService.exe"))
 ```
 
