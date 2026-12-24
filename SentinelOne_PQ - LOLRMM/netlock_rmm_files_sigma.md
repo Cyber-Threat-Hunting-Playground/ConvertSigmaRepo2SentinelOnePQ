@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 03:56:52):
+// Translated content (automatically translated on 24-12-2026 03:59:55):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\temp\\netlock rmm\\installer\\logs\*" or tgt.file.path contains "C:\\ProgramData\\0x101 Cyber Security\\NetLock RMM\\Comm Agent\\server_config.json"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 03:56:52):
+// Translated content (automatically translated on 24-12-2026 03:59:55):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".api.allocentra.co.za" or url.address contains ".api.allocentra.co.za." or url.address="api.allocentra.co.za" or url.address="api.allocentra.co.za.") or (event.dns.request contains ".api.allocentra.co.za" or event.dns.request contains ".api.allocentra.co.za." or event.dns.request="api.allocentra.co.za" or event.dns.request="api.allocentra.co.za.")))
 ```
 

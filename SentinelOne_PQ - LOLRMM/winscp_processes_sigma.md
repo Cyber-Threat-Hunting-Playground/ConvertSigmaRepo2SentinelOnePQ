@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 03:56:52):
+// Translated content (automatically translated on 24-12-2026 03:59:55):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\WinSCP.exe" or tgt.process.image.path contains "\\WinSCP.exe"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 03:56:52):
+// Translated content (automatically translated on 24-12-2026 03:59:55):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".neturo.uplus.co.kr" or url.address contains ".neturo.uplus.co.kr." or url.address="neturo.uplus.co.kr" or url.address="neturo.uplus.co.kr.") or (event.dns.request contains ".neturo.uplus.co.kr" or event.dns.request contains ".neturo.uplus.co.kr." or event.dns.request="neturo.uplus.co.kr" or event.dns.request="neturo.uplus.co.kr.")))
 ```
 
