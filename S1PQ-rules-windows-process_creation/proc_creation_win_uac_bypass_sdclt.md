@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 05:43:12):
+// Translated content (automatically translated on 24-12-2026 05:46:15):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "sdclt.exe" and (tgt.process.integrityLevel in ("High","S-1-16-12288"))))
 ```
 

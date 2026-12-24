@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 05:43:12):
+// Translated content (automatically translated on 24-12-2026 05:46:15):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains " -NoP -NonI -w Hidden -c $x=$((gp HKCU:Software\\Microsoft\\Windows Update).Update)" or tgt.process.cmdline contains " -NoP -NonI -c $x=$((gp HKCU:Software\\Microsoft\\Windows Update).Update);"))
 ```
 

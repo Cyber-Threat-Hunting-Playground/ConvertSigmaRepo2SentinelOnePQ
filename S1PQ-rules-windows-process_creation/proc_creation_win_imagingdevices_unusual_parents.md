@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 05:43:12):
+// Translated content (automatically translated on 24-12-2026 05:46:15):
 event.type="Process Creation" and (endpoint.os="windows" and (((src.process.image.path contains "\\WmiPrvSE.exe" or src.process.image.path contains "\\svchost.exe" or src.process.image.path contains "\\dllhost.exe") and tgt.process.image.path contains "\\ImagingDevices.exe") or src.process.image.path contains "\\ImagingDevices.exe"))
 ```
 

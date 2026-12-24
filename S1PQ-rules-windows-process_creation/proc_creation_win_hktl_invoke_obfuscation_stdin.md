@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 23-12-2026 05:43:12):
+// Translated content (automatically translated on 24-12-2026 05:46:15):
 event.type="Process Creation" and (endpoint.os="windows" and tgt.process.cmdline matches "cmd.{0,5}(?:/c|/r).+powershell.+(?:\\$\\{?input\\}?|noexit).+\\"")
 ```
 
