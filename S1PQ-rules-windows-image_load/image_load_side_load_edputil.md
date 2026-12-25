@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 04:47:11):
+// Translated content (automatically translated on 25-12-2026 04:31:38):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\edputil.dll" and (not (module.path contains "C:\\Windows\\System32\\" or module.path contains "C:\\Windows\\SysWOW64\\" or module.path contains "C:\\Windows\\WinSxS\\"))))
 ```
 
