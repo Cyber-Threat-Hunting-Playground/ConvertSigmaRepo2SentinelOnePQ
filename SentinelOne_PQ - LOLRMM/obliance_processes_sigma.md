@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 03:59:55):
+// Translated content (automatically translated on 25-12-2026 03:47:00):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\obliance-agent.exe" or src.process.image.path contains "\\obliance-tray.exe" or src.process.image.path contains "\\obliance-watchdog.exe") or (tgt.process.image.path contains "\\obliance-agent.exe" or tgt.process.image.path contains "\\obliance-tray.exe" or tgt.process.image.path contains "\\obliance-watchdog.exe")))
 ```
 

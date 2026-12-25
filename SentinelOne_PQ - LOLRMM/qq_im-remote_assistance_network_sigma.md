@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 03:59:55):
+// Translated content (automatically translated on 25-12-2026 03:47:00):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".desktop.qq.com" or url.address contains ".desktop.qq.com." or url.address contains ".mdt.qq.com" or url.address contains ".mdt.qq.com." or url.address contains ".qq-messenger.en.softonic.com" or url.address contains ".qq-messenger.en.softonic.com." or url.address contains ".upload_data.qq.com" or url.address contains ".upload_data.qq.com." or url.address="qq-messenger.en.softonic.com" or url.address="qq-messenger.en.softonic.com." or url.address="upload_data.qq.com" or url.address="upload_data.qq.com.") or (event.dns.request contains ".desktop.qq.com" or event.dns.request contains ".desktop.qq.com." or event.dns.request contains ".mdt.qq.com" or event.dns.request contains ".mdt.qq.com." or event.dns.request contains ".qq-messenger.en.softonic.com" or event.dns.request contains ".qq-messenger.en.softonic.com." or event.dns.request contains ".upload_data.qq.com" or event.dns.request contains ".upload_data.qq.com." or event.dns.request="qq-messenger.en.softonic.com" or event.dns.request="qq-messenger.en.softonic.com." or event.dns.request="upload_data.qq.com" or event.dns.request="upload_data.qq.com.")))
 ```
 

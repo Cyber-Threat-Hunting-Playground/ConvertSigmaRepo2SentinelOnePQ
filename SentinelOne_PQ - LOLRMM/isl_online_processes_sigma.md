@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 03:59:55):
+// Translated content (automatically translated on 25-12-2026 03:47:00):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\ISLLight.exe" or src.process.image.path contains "\\ISLLightClient.exe" or src.process.image.path contains "\\isllightservice.exe" or src.process.image.path contains "\\islalwaysonmonitor.exe") or (tgt.process.image.path contains "\\ISLLight.exe" or tgt.process.image.path contains "\\ISLLightClient.exe" or tgt.process.image.path contains "\\isllightservice.exe" or tgt.process.image.path contains "\\islalwaysonmonitor.exe")))
 ```
 

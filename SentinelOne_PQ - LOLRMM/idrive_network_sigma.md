@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 03:59:55):
+// Translated content (automatically translated on 25-12-2026 03:47:00):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".api.idrive.com" or url.address contains ".api.idrive.com." or url.address contains ".idrive.com" or url.address contains ".idrive.com." or url.address="api.idrive.com" or url.address="api.idrive.com." or url.address="idrive.com" or url.address="idrive.com.") or (event.dns.request contains ".api.idrive.com" or event.dns.request contains ".api.idrive.com." or event.dns.request contains ".idrive.com" or event.dns.request contains ".idrive.com." or event.dns.request="api.idrive.com" or event.dns.request="api.idrive.com." or event.dns.request="idrive.com" or event.dns.request="idrive.com.")))
 ```
 

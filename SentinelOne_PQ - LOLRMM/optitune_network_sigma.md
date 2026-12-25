@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 03:59:55):
+// Translated content (automatically translated on 25-12-2026 03:47:00):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".opti-tune.com" or url.address contains ".opti-tune.com." or url.address contains ".optitune.us" or url.address contains ".optitune.us.") or (event.dns.request contains ".opti-tune.com" or event.dns.request contains ".opti-tune.com." or event.dns.request contains ".optitune.us" or event.dns.request contains ".optitune.us.")))
 ```
 
