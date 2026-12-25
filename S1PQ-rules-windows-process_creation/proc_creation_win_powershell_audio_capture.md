@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 05:46:15):
+// Translated content (automatically translated on 25-12-2026 05:36:49):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "WindowsAudioDevice-Powershell-Cmdlet" or tgt.process.cmdline contains "Toggle-AudioDevice" or tgt.process.cmdline contains "Get-AudioDevice " or tgt.process.cmdline contains "Set-AudioDevice " or tgt.process.cmdline contains "Write-AudioDevice "))
 ```
 
