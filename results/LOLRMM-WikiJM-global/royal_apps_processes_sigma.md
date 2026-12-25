@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 05:05:33):
+// Translated content (automatically translated on 25-12-2026 04:52:47):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "royalserver.exe" or src.process.image.path contains "royalts.exe"))
 ```
 

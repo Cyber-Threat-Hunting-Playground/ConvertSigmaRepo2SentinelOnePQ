@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 05:05:33):
+// Translated content (automatically translated on 25-12-2026 04:52:47):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains "atled.syspectr.com" or url.address contains "app.syspectr.com") or (event.dns.request contains "atled.syspectr.com" or event.dns.request contains "app.syspectr.com")))
 ```
 
