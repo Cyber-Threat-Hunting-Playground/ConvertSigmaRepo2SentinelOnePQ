@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 24-12-2026 04:55:12):
+// Translated content (automatically translated on 25-12-2026 04:41:36):
 event.category="file" and (endpoint.os="osx" and ((tgt.file.path contains "/Library/StartupItems/" or tgt.file.path contains "/System/Library/StartupItems") and tgt.file.path contains ".plist"))
 ```
 
