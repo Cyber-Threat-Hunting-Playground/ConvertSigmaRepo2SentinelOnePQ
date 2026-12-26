@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 03:47:00):
+// Translated content (automatically translated on 26-12-2026 03:44:36):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".app.deskday.ai" or url.address contains ".app.deskday.ai." or url.address contains ".deskday.ai" or url.address contains ".deskday.ai." or url.address="app.deskday.ai" or url.address="app.deskday.ai." or url.address="deskday.ai" or url.address="deskday.ai.") or (event.dns.request contains ".app.deskday.ai" or event.dns.request contains ".app.deskday.ai." or event.dns.request contains ".deskday.ai" or event.dns.request contains ".deskday.ai." or event.dns.request="app.deskday.ai" or event.dns.request="app.deskday.ai." or event.dns.request="deskday.ai" or event.dns.request="deskday.ai.")))
 ```
 

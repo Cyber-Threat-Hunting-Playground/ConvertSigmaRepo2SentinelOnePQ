@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 03:47:00):
+// Translated content (automatically translated on 26-12-2026 03:44:36):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKEY_LOCAL_MACHINE\\WOW6432Node\\Citrix\\GoToMyPc" or registry.keyPath contains "HKEY_LOCAL_MACHINE\\WOW6432Node\\Citrix\\GoToMyPc\\GuestInvite" or registry.keyPath contains "HKEY_CURRENT_USER\\SOFTWARE\\Citrix\\GoToMyPc\\FileTransfer\\history"))
 ```
 

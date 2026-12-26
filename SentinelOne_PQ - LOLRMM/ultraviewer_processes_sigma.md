@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 03:47:00):
+// Translated content (automatically translated on 26-12-2026 03:44:36):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\UltraViewer_Service.exe" or src.process.image.path contains "\\UltraViewer_Desktop.exe" or src.process.image.path contains "\\ultraviewer.exe") or (tgt.process.image.path contains "\\UltraViewer_Service.exe" or tgt.process.image.path contains "\\UltraViewer_Desktop.exe" or tgt.process.image.path contains "\\ultraviewer.exe")))
 ```
 

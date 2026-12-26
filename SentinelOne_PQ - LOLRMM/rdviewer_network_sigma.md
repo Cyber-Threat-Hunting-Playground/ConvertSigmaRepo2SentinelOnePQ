@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 03:47:00):
+// Translated content (automatically translated on 26-12-2026 03:44:36):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".rdviewer.oss-cn-hangzhou.aliyuncs.com" or url.address contains ".rdviewer.oss-cn-hangzhou.aliyuncs.com." or url.address="rdviewer.oss-cn-hangzhou.aliyuncs.com" or url.address="rdviewer.oss-cn-hangzhou.aliyuncs.com.") or (event.dns.request contains ".rdviewer.oss-cn-hangzhou.aliyuncs.com" or event.dns.request contains ".rdviewer.oss-cn-hangzhou.aliyuncs.com." or event.dns.request="rdviewer.oss-cn-hangzhou.aliyuncs.com" or event.dns.request="rdviewer.oss-cn-hangzhou.aliyuncs.com.")))
 ```
 

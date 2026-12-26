@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 03:47:00):
+// Translated content (automatically translated on 26-12-2026 03:44:36):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".litemanager.com" or url.address contains ".litemanager.com." or url.address contains ".litemanager.ru" or url.address contains ".litemanager.ru." or url.address="litemanager.com" or url.address="litemanager.com.") or (event.dns.request contains ".litemanager.com" or event.dns.request contains ".litemanager.com." or event.dns.request contains ".litemanager.ru" or event.dns.request contains ".litemanager.ru." or event.dns.request="litemanager.com" or event.dns.request="litemanager.com.")))
 ```
 
