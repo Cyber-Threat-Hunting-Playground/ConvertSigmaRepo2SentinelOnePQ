@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 04:31:38):
+// Translated content (automatically translated on 26-12-2026 04:29:33):
 event.type="Module Load" and (endpoint.os="windows" and ((src.process.image.path="C:\\Windows\\SysWOW64\\iscsicpl.exe" and module.path contains "\\iscsiexe.dll") and (not (module.path contains "C:\\Windows\\" and module.path contains "iscsiexe.dll"))))
 ```
 
