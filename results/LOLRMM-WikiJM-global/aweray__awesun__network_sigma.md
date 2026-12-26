@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 04:52:47):
+// Translated content (automatically translated on 26-12-2026 04:50:10):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains "asapi-us.aweray.net" or url.address contains "asapi.aweray.net") or (event.dns.request contains "asapi-us.aweray.net" or event.dns.request contains "asapi.aweray.net")))
 ```
 
