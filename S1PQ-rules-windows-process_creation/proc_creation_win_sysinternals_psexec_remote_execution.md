@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 05:36:49):
+// Translated content (automatically translated on 26-12-2026 05:31:06):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains "accepteula" and tgt.process.cmdline contains " -u " and tgt.process.cmdline contains " -p " and tgt.process.cmdline contains " \\\\") and (not (tgt.process.cmdline contains "\\\\localhost" or tgt.process.cmdline contains "\\\\127."))))
 ```
 

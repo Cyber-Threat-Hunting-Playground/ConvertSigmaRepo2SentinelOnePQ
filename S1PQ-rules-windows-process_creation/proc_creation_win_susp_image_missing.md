@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 05:36:49):
+// Translated content (automatically translated on 26-12-2026 05:31:06):
 event.type="Process Creation" and (endpoint.os="windows" and ((not tgt.process.image.path contains "\\") and (not (not (tgt.process.image.path matches "\.*") or (tgt.process.image.path in ("-","")) or ((tgt.process.image.path in ("MemCompression","Registry","System","vmmem","vmmemWSL")) or (tgt.process.cmdline in ("MemCompression","Registry","vmmem","vmmemWSL")))))))
 ```
 

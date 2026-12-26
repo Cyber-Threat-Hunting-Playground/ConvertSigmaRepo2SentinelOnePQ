@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 25-12-2026 05:36:49):
+// Translated content (automatically translated on 26-12-2026 05:31:06):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\sqlcmd.exe" and (tgt.process.cmdline contains "SELECT" and tgt.process.cmdline contains "TOP" and tgt.process.cmdline contains "[VeeamBackup].[dbo].[Credentials]")))
 ```
 
