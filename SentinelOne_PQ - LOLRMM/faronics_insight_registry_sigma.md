@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 26-12-2026 03:44:36):
+// Translated content (automatically translated on 27-12-2026 03:18:24):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKLM\\SOFTWARE\\Faronics" or registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\FIStudentSvc"))
 ```
 

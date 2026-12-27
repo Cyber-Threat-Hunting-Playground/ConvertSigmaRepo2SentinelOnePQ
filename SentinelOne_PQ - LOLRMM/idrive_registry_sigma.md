@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 26-12-2026 03:44:36):
+// Translated content (automatically translated on 27-12-2026 03:18:24):
 event.category="registry" and (endpoint.os="windows" and (registry.keyPath contains "HKEY_LOCAL_MACHINE\\SOFTWARE\\IDrive\*" or registry.keyPath contains "HKEY_CURRENT_USER\\SOFTWARE\\IDrive\*"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 26-12-2026 03:44:36):
+// Translated content (automatically translated on 27-12-2026 03:18:24):
 event.category="file" and (endpoint.os="windows" and tgt.file.path contains "C:\\Program Files\\Rodex\\RodexAgent.exe")
 ```
 
