@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 26-12-2026 05:31:06):
+// Translated content (automatically translated on 27-12-2026 05:21:28):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\GfxDownloadWrapper.exe" and (tgt.process.cmdline contains "http://" or tgt.process.cmdline contains "https://")) and (not tgt.process.cmdline contains "https://gameplayapi.intel.com/")))
 ```
 

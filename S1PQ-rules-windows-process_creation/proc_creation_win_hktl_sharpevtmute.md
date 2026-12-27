@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 26-12-2026 05:31:06):
+// Translated content (automatically translated on 27-12-2026 05:21:28):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\SharpEvtMute.exe" or tgt.process.displayName="SharpEvtMute" or (tgt.process.cmdline contains "--Filter \"rule " or tgt.process.cmdline contains "--Encoded --Filter \\\"")))
 ```
 

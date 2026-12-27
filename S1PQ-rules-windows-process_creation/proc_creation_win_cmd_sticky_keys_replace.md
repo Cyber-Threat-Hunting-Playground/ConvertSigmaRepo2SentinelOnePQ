@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 26-12-2026 05:31:06):
+// Translated content (automatically translated on 27-12-2026 05:21:28):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.cmdline contains "copy " and tgt.process.cmdline contains "/y " and tgt.process.cmdline contains "C:\\windows\\system32\\cmd.exe C:\\windows\\system32\\sethc.exe"))
 ```
 
