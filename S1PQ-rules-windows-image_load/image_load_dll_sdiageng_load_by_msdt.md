@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 26-12-2026 04:29:33):
+// Translated content (automatically translated on 27-12-2026 04:09:41):
 event.type="Module Load" and (endpoint.os="windows" and (src.process.image.path contains "\\msdt.exe" and module.path contains "\\sdiageng.dll"))
 ```
 
