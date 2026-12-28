@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 03:18:24):
+// Translated content (automatically translated on 28-12-2026 03:48:56):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Program Files\\Roster\\agent.exe" or tgt.file.path contains "C:\\ProgramData\\Roster\\agent.yaml" or tgt.file.path contains "C:\\ProgramData\\Roster\\agent-state.json"))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 03:18:24):
+// Translated content (automatically translated on 28-12-2026 03:48:56):
 event.category="registry" and (endpoint.os="windows" and registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\proxiport")
 ```
 
