@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 04:09:41):
+// Translated content (automatically translated on 28-12-2026 04:38:42):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\amsi.dll" and (src.process.image.path contains "\\ExtExport.exe" or src.process.image.path contains "\\odbcconf.exe" or src.process.image.path contains "\\rundll32.exe")))
 ```
 
