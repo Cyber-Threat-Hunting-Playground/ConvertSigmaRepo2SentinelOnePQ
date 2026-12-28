@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 04:38:00):
+// Translated content (automatically translated on 28-12-2026 05:00:17):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "mwcliun.exe" or src.process.image.path contains "pcnmgr.exe" or src.process.image.path contains "webexpcnow.exe"))
 ```
 
