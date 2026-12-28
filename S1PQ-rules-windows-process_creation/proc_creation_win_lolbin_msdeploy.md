@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 05:21:28):
+// Translated content (automatically translated on 28-12-2026 05:51:26):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains "verb:sync" and tgt.process.cmdline contains "-source:RunCommand" and tgt.process.cmdline contains "-dest:runCommand") and tgt.process.image.path contains "\\msdeploy.exe"))
 ```
 

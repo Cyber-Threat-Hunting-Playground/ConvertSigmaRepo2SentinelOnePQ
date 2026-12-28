@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 05:21:28):
+// Translated content (automatically translated on 28-12-2026 05:51:26):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains " tunnel " and tgt.process.cmdline contains " run ") and (tgt.process.cmdline contains "-config " or tgt.process.cmdline contains "-credentials-contents " or tgt.process.cmdline contains "-credentials-file " or tgt.process.cmdline contains "-token ")))
 ```
 

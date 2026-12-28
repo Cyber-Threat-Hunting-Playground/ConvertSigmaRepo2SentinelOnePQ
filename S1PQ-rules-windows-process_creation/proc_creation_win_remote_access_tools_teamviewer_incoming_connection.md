@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 05:21:28):
+// Translated content (automatically translated on 28-12-2026 05:51:26):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\TeamViewer_Desktop.exe" and src.process.image.path contains "\\TeamViewer_Service.exe" and tgt.process.cmdline contains "TeamViewer_Desktop.exe --IPCport 5939 --Module 1"))
 ```
 
