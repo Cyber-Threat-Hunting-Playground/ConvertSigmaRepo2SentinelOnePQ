@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 04:48:21):
+// Translated content (automatically translated on 28-12-2026 05:14:46):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\vsodscpl.dll" and (not (module.path contains "c:\\program files\\McAfee\\VirusScan Enterprise\\" or module.path contains "c:\\program files (x86)\\McAfee\\VirusScan Enterprise\\"))))
 ```
 
