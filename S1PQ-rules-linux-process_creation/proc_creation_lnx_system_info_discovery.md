@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 03:27:09):
+// Translated content (automatically translated on 28-12-2026 03:54:39):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "/uname" or tgt.process.image.path contains "/hostname" or tgt.process.image.path contains "/uptime" or tgt.process.image.path contains "/lspci" or tgt.process.image.path contains "/dmidecode" or tgt.process.image.path contains "/lscpu" or tgt.process.image.path contains "/lsmod"))
 ```
 

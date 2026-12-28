@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 03:27:09):
+// Translated content (automatically translated on 28-12-2026 03:54:39):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "/esxcli" and (tgt.process.cmdline contains "vm process" and tgt.process.cmdline contains "kill")))
 ```
 
