@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 27-12-2026 05:18:36):
+// Translated content (automatically translated on 28-12-2026 05:49:40):
 event.category="dns" and (endpoint.os="windows" and ((event.dns.request contains "aaa.stage." or event.dns.request contains "post.1") or event.dns.request contains ".stage.123456."))
 ```
 
