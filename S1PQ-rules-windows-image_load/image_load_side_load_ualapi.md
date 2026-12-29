@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-12-2026 04:38:42):
+// Translated content (automatically translated on 29-12-2026 05:49:32):
 event.type="Module Load" and (endpoint.os="windows" and ((src.process.image.path contains "\\fxssvc.exe" and module.path contains "ualapi.dll") and (not module.path contains "C:\\Windows\\WinSxS\\")))
 ```
 

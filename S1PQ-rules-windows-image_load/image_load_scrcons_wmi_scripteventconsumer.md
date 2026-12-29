@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-12-2026 04:38:42):
+// Translated content (automatically translated on 29-12-2026 05:49:32):
 event.type="Module Load" and (endpoint.os="windows" and (src.process.image.path contains "\\scrcons.exe" and (module.path contains "\\vbscript.dll" or module.path contains "\\wbemdisp.dll" or module.path contains "\\wshom.ocx" or module.path contains "\\scrrun.dll")))
 ```
 
