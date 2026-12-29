@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-12-2026 04:50:51):
+// Translated content (automatically translated on 29-12-2026 05:57:39):
 event.category="file" and (endpoint.os="osx" and ((tgt.file.path contains "/etc/emond.d/rules/" and tgt.file.path contains ".plist") or tgt.file.path contains "/private/var/db/emondClients/"))
 ```
 
