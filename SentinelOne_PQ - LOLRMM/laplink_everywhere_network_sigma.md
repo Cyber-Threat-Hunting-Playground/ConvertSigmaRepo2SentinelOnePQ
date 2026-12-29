@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-12-2026 03:48:56):
+// Translated content (automatically translated on 29-12-2026 05:13:24):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".atled.syspectr.com" or url.address contains ".atled.syspectr.com." or url.address contains ".everywhere.laplink.com" or url.address contains ".everywhere.laplink.com." or url.address contains ".le.laplink.com" or url.address contains ".le.laplink.com." or url.address="atled.syspectr.com" or url.address="atled.syspectr.com." or url.address="everywhere.laplink.com" or url.address="everywhere.laplink.com." or url.address="le.laplink.com" or url.address="le.laplink.com.") or (event.dns.request contains ".atled.syspectr.com" or event.dns.request contains ".atled.syspectr.com." or event.dns.request contains ".everywhere.laplink.com" or event.dns.request contains ".everywhere.laplink.com." or event.dns.request contains ".le.laplink.com" or event.dns.request contains ".le.laplink.com." or event.dns.request="atled.syspectr.com" or event.dns.request="atled.syspectr.com." or event.dns.request="everywhere.laplink.com" or event.dns.request="everywhere.laplink.com." or event.dns.request="le.laplink.com" or event.dns.request="le.laplink.com.")))
 ```
 

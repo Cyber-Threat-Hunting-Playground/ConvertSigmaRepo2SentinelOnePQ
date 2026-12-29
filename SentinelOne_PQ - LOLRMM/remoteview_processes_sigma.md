@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-12-2026 03:48:56):
+// Translated content (automatically translated on 29-12-2026 05:13:24):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\remoteview.exe" or src.process.image.path contains "\\rv.exe" or src.process.image.path contains "\\rvagent.exe" or src.process.image.path contains "\\rvagtray.exe") or (tgt.process.image.path contains "\\remoteview.exe" or tgt.process.image.path contains "\\rv.exe" or tgt.process.image.path contains "\\rvagent.exe" or tgt.process.image.path contains "\\rvagtray.exe")))
 ```
 
