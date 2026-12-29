@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-12-2026 05:00:17):
+// Translated content (automatically translated on 29-12-2026 06:07:29):
 event.category="registry" and (endpoint.os="windows" and registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\AlpemixSrvcx")
 ```
 
