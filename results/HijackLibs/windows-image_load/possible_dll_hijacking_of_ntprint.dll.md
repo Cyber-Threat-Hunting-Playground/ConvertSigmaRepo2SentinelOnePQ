@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 28-12-2026 05:14:46):
+// Translated content (automatically translated on 29-12-2026 06:20:26):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\ntprint.dll" and (not (module.path contains "c:\\windows\\system32\\" or module.path contains "c:\\windows\\syswow64\\"))))
 ```
 
