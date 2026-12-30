@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:17:31):
+// Translated content (automatically translated on 30-12-2026 04:09:54):
 event.type="Process Creation" and (endpoint.os="linux" and ((tgt.process.image.path contains "/ufw-init" and (tgt.process.cmdline contains " force-stop" or tgt.process.cmdline contains " stop" or tgt.process.cmdline contains " flush")) or (tgt.process.cmdline contains "ufw " and tgt.process.cmdline contains "disable")))
 ```
 

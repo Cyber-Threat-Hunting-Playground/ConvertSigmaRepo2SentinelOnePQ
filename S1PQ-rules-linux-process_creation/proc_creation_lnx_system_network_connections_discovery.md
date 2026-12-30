@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:17:31):
+// Translated content (automatically translated on 30-12-2026 04:09:54):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "/lsof" or tgt.process.image.path contains "/netstat" or tgt.process.image.path contains "/sockstat" or tgt.process.image.path contains "/ss"))
 ```
 
