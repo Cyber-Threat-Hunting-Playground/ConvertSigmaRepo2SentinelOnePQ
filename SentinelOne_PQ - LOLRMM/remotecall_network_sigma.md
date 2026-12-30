@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:13:24):
+// Translated content (automatically translated on 30-12-2026 04:01:56):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".remotecall.com" or url.address contains ".remotecall.com." or url.address contains ".startsupport.com" or url.address contains ".startsupport.com." or url.address="remotecall.com" or url.address="remotecall.com.") or (event.dns.request contains ".remotecall.com" or event.dns.request contains ".remotecall.com." or event.dns.request contains ".startsupport.com" or event.dns.request contains ".startsupport.com." or event.dns.request="remotecall.com" or event.dns.request="remotecall.com.")))
 ```
 

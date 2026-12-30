@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:13:24):
+// Translated content (automatically translated on 30-12-2026 04:01:56):
 event.category="file" and (endpoint.os="windows" and tgt.file.path contains "C:\\temp_phw")
 ```
 

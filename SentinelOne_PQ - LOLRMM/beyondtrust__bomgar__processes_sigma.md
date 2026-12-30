@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:13:24):
+// Translated content (automatically translated on 30-12-2026 04:01:56):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path="*\\bomgar-scc-*.exe" or src.process.image.path contains "\\bomgar-scc.exe" or src.process.image.path="*\\bomgar-pac-*.exe" or src.process.image.path contains "\\bomgar-pac.exe" or src.process.image.path contains "\\bomgar-rdp.exe") or (tgt.process.image.path="*\\bomgar-scc-*.exe" or tgt.process.image.path contains "\\bomgar-scc.exe" or tgt.process.image.path="*\\bomgar-pac-*.exe" or tgt.process.image.path contains "\\bomgar-pac.exe" or tgt.process.image.path contains "\\bomgar-rdp.exe")))
 ```
 

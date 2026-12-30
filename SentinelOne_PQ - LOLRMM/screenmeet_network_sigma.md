@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:13:24):
+// Translated content (automatically translated on 30-12-2026 04:01:56):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".screenmeet.com" or url.address contains ".screenmeet.com." or url.address contains ".scrn.mt" or url.address contains ".scrn.mt.") or (event.dns.request contains ".screenmeet.com" or event.dns.request contains ".screenmeet.com." or event.dns.request contains ".scrn.mt" or event.dns.request contains ".scrn.mt.")))
 ```
 

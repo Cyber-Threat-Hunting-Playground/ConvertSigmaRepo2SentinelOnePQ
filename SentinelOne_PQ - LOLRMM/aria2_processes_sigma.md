@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:13:24):
+// Translated content (automatically translated on 30-12-2026 04:01:56):
 event.type="Process Creation" and (endpoint.os="windows" and src.process.image.path contains "\\aria2c.exe")
 ```
 

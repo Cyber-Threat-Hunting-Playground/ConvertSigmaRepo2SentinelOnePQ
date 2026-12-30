@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 05:13:24):
+// Translated content (automatically translated on 30-12-2026 04:01:56):
 (event.category in ("dns","url","ip")) and (endpoint.os="windows" and ((url.address contains ".royalapps.com" or url.address contains ".royalapps.com." or url.address="royalapps.com" or url.address="royalapps.com.") or (event.dns.request contains ".royalapps.com" or event.dns.request contains ".royalapps.com." or event.dns.request="royalapps.com" or event.dns.request="royalapps.com.")))
 ```
 
