@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 29-12-2026 06:07:29):
+// Translated content (automatically translated on 30-12-2026 05:13:02):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\MEGAsyncSetup64.exe" or src.process.image.path contains "\\MEGAupdater.exe"))
 ```
 
