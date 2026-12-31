@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-12-2026 05:27:17):
+// Translated content (automatically translated on 31-12-2026 05:28:49):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\avupdate.dll" and (not (module.path contains "c:\\program files\\Confer\\scanner\\upd.exe\\" or module.path contains "c:\\program files (x86)\\Confer\\scanner\\upd.exe\\"))))
 ```
 
