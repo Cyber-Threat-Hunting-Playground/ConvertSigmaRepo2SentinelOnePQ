@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-12-2026 04:09:54):
+// Translated content (automatically translated on 31-12-2026 04:21:00):
 event.type="Process Creation" and (endpoint.os="linux" and (tgt.process.image.path contains "/wget" and (tgt.process.cmdline matches "\\s-O\\s" or tgt.process.cmdline contains "--output-document") and tgt.process.cmdline contains "/tmp/"))
 ```
 
