@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-12-2026 03:58:41):
+// Translated content (automatically translated on 31-12-2026 04:07:51):
 event.type="Process Creation" and (endpoint.os="windows" and src.process.image.path contains "\\ScreenConnect.ClientService.exe")
 ```
 
