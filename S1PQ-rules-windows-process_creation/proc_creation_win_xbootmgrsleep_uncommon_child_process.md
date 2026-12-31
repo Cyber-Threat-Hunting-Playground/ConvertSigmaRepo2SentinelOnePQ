@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-12-2026 05:53:55):
+// Translated content (automatically translated on 31-12-2026 05:55:48):
 event.type="Process Creation" and (endpoint.os="windows" and (src.process.image.path contains "\\xbootmgrsleep.exe" and (not tgt.process.image.path="C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\xbootmgr.exe")))
 ```
 

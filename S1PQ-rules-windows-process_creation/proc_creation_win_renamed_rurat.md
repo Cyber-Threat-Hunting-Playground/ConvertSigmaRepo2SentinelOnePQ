@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-12-2026 05:53:55):
+// Translated content (automatically translated on 31-12-2026 05:55:48):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.displayName="Remote Utilities" and (not (tgt.process.image.path contains "\\rutserv.exe" or tgt.process.image.path contains "\\rfusclient.exe"))))
 ```
 

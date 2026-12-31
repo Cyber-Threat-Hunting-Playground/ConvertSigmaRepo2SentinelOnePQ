@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 30-12-2026 05:53:55):
+// Translated content (automatically translated on 31-12-2026 05:55:48):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\QuarksPwDump.exe" or (tgt.process.cmdline contains " -dhl" or tgt.process.cmdline contains " --dump-hash-local" or tgt.process.cmdline contains " -dhdc" or tgt.process.cmdline contains " --dump-hash-domain-cached" or tgt.process.cmdline contains " --dump-bitlocker" or tgt.process.cmdline contains " -dhd " or tgt.process.cmdline contains " --dump-hash-domain " or tgt.process.cmdline contains "--ntds-file")))
 ```
 
