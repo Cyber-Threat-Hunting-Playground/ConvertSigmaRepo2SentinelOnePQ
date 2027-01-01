@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 05:55:48):
+// Translated content (automatically translated on 01-01-2027 06:22:06):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\shutdown.exe" and (tgt.process.cmdline contains "/r " or tgt.process.cmdline contains "/s ")))
 ```
 
