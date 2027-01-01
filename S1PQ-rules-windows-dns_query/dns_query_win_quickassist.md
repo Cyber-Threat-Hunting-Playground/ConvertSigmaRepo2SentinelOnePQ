@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 05:53:57):
+// Translated content (automatically translated on 01-01-2027 06:19:05):
 event.category="dns" and (endpoint.os="windows" and (src.process.image.path contains "\\QuickAssist.exe" and event.dns.request contains "remoteassistance.support.services.microsoft.com"))
 ```
 
