@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 04:54:58):
+// Translated content (automatically translated on 01-01-2027 05:14:45):
 event.type="Module Load" and (endpoint.os="windows" and (src.process.image.path contains "\\excel.exe" and (module.path contains "\\Desktop\\" or module.path contains "\\Downloads\\" or module.path contains "\\Perflogs\\" or module.path contains "\\Temp\\" or module.path contains "\\Users\\Public\\" or module.path contains "\\Windows\\Tasks\\") and module.path contains ".xll"))
 ```
 
