@@ -1,6 +1,6 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 04:13:45):
-event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\simplehelpcustomer.exe" or src.process.image.path contains "\\simpleservice.exe" or src.process.image.path contains "\\simplegatewayservice.exe" or src.process.image.path contains "\\remote access.exe" or src.process.image.path contains "\\windowslauncher.exe" or src.process.image.path contains "\\spsrv.exe") or (tgt.process.image.path contains "\\simplehelpcustomer.exe" or tgt.process.image.path contains "\\simpleservice.exe" or tgt.process.image.path contains "\\simplegatewayservice.exe" or tgt.process.image.path contains "\\remote access.exe" or tgt.process.image.path contains "\\windowslauncher.exe" or tgt.process.image.path contains "\\spsrv.exe")))
+// Translated content (automatically translated on 01-01-2027 04:32:22):
+event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\simplehelpcustomer.exe" or src.process.image.path contains "\\simpleservice.exe" or src.process.image.path contains "\\simplegatewayservice.exe" or src.process.image.path contains "\\remote access.exe" or src.process.image.path contains "\\windowslauncher.exe" or src.process.image.path contains "\\spsrv.exe" or src.process.image.path contains "\\vhost.exe") or (tgt.process.image.path contains "\\simplehelpcustomer.exe" or tgt.process.image.path contains "\\simpleservice.exe" or tgt.process.image.path contains "\\simplegatewayservice.exe" or tgt.process.image.path contains "\\remote access.exe" or tgt.process.image.path contains "\\windowslauncher.exe" or tgt.process.image.path contains "\\spsrv.exe" or tgt.process.image.path contains "\\vhost.exe")))
 ```
 
 
@@ -15,7 +15,7 @@ references:
     - https://github.com/magicsword-io/LOLRMM
 author: LOLRMM Project
 date: 2025-12-01
-modified: 2026-10-28
+modified: 2026-12-31
 tags:
     - attack.command-and-control
     - attack.t1219
@@ -31,6 +31,7 @@ detection:
             - '\\remote access.exe'
             - '\\windowslauncher.exe'
             - '\\spsrv.exe'
+            - '\\vhost.exe'
     selection_image:
         Image|endswith:
             - '\\simplehelpcustomer.exe'
@@ -39,6 +40,7 @@ detection:
             - '\\remote access.exe'
             - '\\windowslauncher.exe'
             - '\\spsrv.exe'
+            - '\\vhost.exe'
     condition: 1 of selection_*
 falsepositives:
     - Legitimate use of SimpleHelp

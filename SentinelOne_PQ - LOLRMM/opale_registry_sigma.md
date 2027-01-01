@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 04:13:45):
+// Translated content (automatically translated on 01-01-2027 04:32:22):
 event.category="registry" and (endpoint.os="windows" and registry.keyPath contains "HKLM\\SYSTEM\\CurrentControlSet\\Services\\Opale-Agent")
 ```
 

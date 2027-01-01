@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 04:13:45):
+// Translated content (automatically translated on 01-01-2027 04:32:22):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "C:\\Program Files\\OpenUEM Agent\\config\\openuem.ini" or tgt.file.path contains "C:\\Program Files\\OpenUEM Agent\\logs\\openuem-log.txt"))
 ```
 
