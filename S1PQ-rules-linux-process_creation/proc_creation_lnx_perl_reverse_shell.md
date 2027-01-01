@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 04:21:00):
+// Translated content (automatically translated on 01-01-2027 04:39:20):
 event.type="Process Creation" and (endpoint.os="linux" and ((tgt.process.image.path contains "/perl" and tgt.process.cmdline contains " -e ") and ((tgt.process.cmdline contains "fdopen(" and tgt.process.cmdline contains "::Socket::INET") or (tgt.process.cmdline contains "Socket" and tgt.process.cmdline contains "connect" and tgt.process.cmdline contains "open" and tgt.process.cmdline contains "exec"))))
 ```
 

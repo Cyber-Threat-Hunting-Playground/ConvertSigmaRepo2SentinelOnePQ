@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 04:21:00):
+// Translated content (automatically translated on 01-01-2027 04:39:20):
 event.type="Process Creation" and (endpoint.os="linux" and (src.process.image.path contains "/git" and (src.process.cmdline contains " -p " and src.process.cmdline contains "help") and (tgt.process.cmdline contains "bash 0<&1" or tgt.process.cmdline contains "dash 0<&1" or tgt.process.cmdline contains "sh 0<&1")))
 ```
 
