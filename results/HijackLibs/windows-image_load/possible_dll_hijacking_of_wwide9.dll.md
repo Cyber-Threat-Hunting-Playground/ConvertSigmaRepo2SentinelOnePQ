@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 31-12-2026 05:28:49):
+// Translated content (automatically translated on 01-01-2027 05:49:50):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\wwide9.dll" and (not (module.path="c:\\program files\\IBM\\SPSS\\Statistics\\*\\*" or module.path="c:\\program files (x86)\\IBM\\SPSS\\Statistics\\*\\*"))))
 ```
 
