@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 05:14:45):
+// Translated content (automatically translated on 02-01-2027 04:45:06):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\EACore.dll" and (not ((src.process.image.path contains "C:\\Program Files\\Electronic Arts\\EA Desktop\\" and src.process.image.path contains "\\EACoreServer.exe") and module.path contains "C:\\Program Files\\Electronic Arts\\EA Desktop\\"))))
 ```
 
