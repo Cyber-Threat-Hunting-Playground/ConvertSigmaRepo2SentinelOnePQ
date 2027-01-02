@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 04:32:22):
+// Translated content (automatically translated on 02-01-2027 03:58:15):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "helpwire.exe" or tgt.file.path contains "HelpWire Quick.exe" or tgt.file.path contains "HelpWire.lnk" or tgt.file.path contains "HelpWire Unattended Access.lnk"))
 ```
 

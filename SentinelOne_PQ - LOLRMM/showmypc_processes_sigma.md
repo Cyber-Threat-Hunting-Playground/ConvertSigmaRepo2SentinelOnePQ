@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 04:32:22):
+// Translated content (automatically translated on 02-01-2027 03:58:15):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\SMPCSetup.exe" or src.process.image.path="*\\showmypc*.exe" or src.process.image.path contains "\\showmypc.exe") or (tgt.process.image.path contains "\\SMPCSetup.exe" or tgt.process.image.path="*\\showmypc*.exe" or tgt.process.image.path contains "\\showmypc.exe")))
 ```
 

@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 04:32:22):
+// Translated content (automatically translated on 02-01-2027 03:58:15):
 event.type="Process Creation" and (endpoint.os="windows" and ((src.process.image.path contains "\\AnyDesk.exe" or src.process.image.path="*\\AnyDesk-*.exe") or (tgt.process.image.path contains "\\AnyDesk.exe" or tgt.process.image.path="*\\AnyDesk-*.exe")))
 ```
 

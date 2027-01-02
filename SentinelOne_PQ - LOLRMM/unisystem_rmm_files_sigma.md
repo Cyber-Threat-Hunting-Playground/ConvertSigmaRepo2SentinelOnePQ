@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 04:32:22):
+// Translated content (automatically translated on 02-01-2027 03:58:15):
 event.category="file" and (endpoint.os="windows" and (tgt.file.path contains "UniRMM.exe" or tgt.file.path contains "UniRMM.msi"))
 ```
 
