@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 06:22:06):
+// Translated content (automatically translated on 02-01-2027 05:45:54):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.cmdline contains "new-object" and tgt.process.cmdline contains "text.encoding]::ascii") and (tgt.process.cmdline contains "system.io.compression.deflatestream" or tgt.process.cmdline contains "system.io.streamreader" or tgt.process.cmdline contains "readtoend(")))
 ```
 

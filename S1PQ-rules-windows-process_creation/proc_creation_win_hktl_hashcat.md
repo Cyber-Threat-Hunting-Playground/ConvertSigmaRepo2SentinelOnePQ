@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 06:22:06):
+// Translated content (automatically translated on 02-01-2027 05:45:54):
 event.type="Process Creation" and (endpoint.os="windows" and (tgt.process.image.path contains "\\hashcat.exe" or (tgt.process.cmdline contains "-a " and tgt.process.cmdline contains "-m 1000 " and tgt.process.cmdline contains "-r ")))
 ```
 

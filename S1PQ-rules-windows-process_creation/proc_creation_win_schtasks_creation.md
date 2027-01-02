@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 06:22:06):
+// Translated content (automatically translated on 02-01-2027 05:45:54):
 event.type="Process Creation" and (endpoint.os="windows" and ((tgt.process.image.path contains "\\schtasks.exe" and tgt.process.cmdline contains " /create ") and (not (tgt.process.user contains "AUTHORI" or tgt.process.user contains "AUTORI")) and (not ((src.process.image.path in ("C:\\Program Files\\Microsoft Office\\root\\integration\\integrator.exe","C:\\Program Files (x86)\\Microsoft Office\\root\\integration\\integrator.exe")) and (tgt.process.image.path in ("C:\\Windows\\System32\\schtasks.exe","C:\\Windows\\SysWOW64\\schtasks.exe")) and tgt.process.cmdline contains "Microsoft\\Office\\Office Performance Monitor"))))
 ```
 
