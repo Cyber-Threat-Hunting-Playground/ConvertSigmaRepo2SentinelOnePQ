@@ -1,5 +1,5 @@
 ```sql
-// Translated content (automatically translated on 01-01-2027 05:49:50):
+// Translated content (automatically translated on 02-01-2027 05:16:27):
 event.type="Module Load" and (endpoint.os="windows" and (module.path contains "\\launcher.dll" and (not (module.path contains "c:\\program files\\SQL Developer\\ide\\bin\\" or module.path contains "c:\\program files (x86)\\SQL Developer\\ide\\bin\\" or module.path contains "c:\\program files\\sqldeveloper\\ide\\bin\\" or module.path contains "c:\\program files (x86)\\sqldeveloper\\ide\\bin\\"))))
 ```
 
